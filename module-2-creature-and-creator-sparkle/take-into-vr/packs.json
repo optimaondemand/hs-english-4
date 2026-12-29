@@ -1,0 +1,3266 @@
+{
+ "module": "The Creature and the Creator",
+ "lessons": [
+  {
+   "page": "w1-lesson1-the-dream-and-the-want.html",
+   "week": 1,
+   "lesson": 1,
+   "folder": "W1/L1",
+   "title": "The Dream and the Want",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "arctic",
+       "label": "Ice and Light",
+       "caption": "Find the ship. What is happening to it?",
+       "credit": "Charles Hamilton Smith, “The Doreathea Nipped in the Ice off Spitzbergen,” watercolour from the album Views of Polar Regions (undated). The ship is HMS Dorothea. Yale Center for British Art, Paul Mellon Collection (CC0)."
+      }
+     ]
+    },
+    {
+     "name": "Two Things Inside One Man",
+     "folder": "A1",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The dream"
+      },
+      {
+       "type": "sign",
+       "label": "The want"
+      },
+      {
+       "type": "moment",
+       "text": "“I have no friend”",
+       "short": "I have",
+       "cite": "(Shelley, letter 2)",
+       "place": "Two Things Inside One Man"
+      },
+      {
+       "type": "moment",
+       "text": "“a country of eternal light”",
+       "short": "country",
+       "cite": "(Shelley, letter 1)",
+       "place": "Two Things Inside One Man"
+      },
+      {
+       "type": "moment",
+       "text": "“none to participate my joy”",
+       "short": "none",
+       "cite": "(Shelley, letter 2)",
+       "place": "Two Things Inside One Man"
+      },
+      {
+       "type": "moment",
+       "text": "“confer on all mankind”",
+       "short": "confer",
+       "cite": "(Shelley, letter 1)",
+       "place": "Two Things Inside One Man"
+      },
+      {
+       "type": "moment",
+       "text": "“a man who could sympathise with me”",
+       "short": "man",
+       "cite": "(Shelley, letter 2)",
+       "place": "Two Things Inside One Man"
+      },
+      {
+       "type": "moment",
+       "text": "“I preferred glory”",
+       "short": "I",
+       "cite": "(Shelley, letter 1)",
+       "place": "Two Things Inside One Man"
+      },
+      {
+       "type": "moment",
+       "text": "“no one will endeavour to sustain me in dejection”",
+       "short": "no will",
+       "cite": "(Shelley, letter 2)",
+       "place": "Two Things Inside One Man"
+      },
+      {
+       "type": "moment",
+       "text": "“a land never before imprinted by the foot of man”",
+       "short": "land",
+       "cite": "(Shelley, letter 1)",
+       "place": "Two Things Inside One Man"
+      }
+     ]
+    },
+    {
+     "name": "Letters Inside Letters",
+     "folder": "A2",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Who writes"
+      },
+      {
+       "type": "sign",
+       "label": "Who reads"
+      },
+      {
+       "type": "moment",
+       "text": "Who will speak inside the letters",
+       "short": "will",
+       "bin": true,
+       "place": "Letters Inside Letters"
+      },
+      {
+       "type": "moment",
+       "text": "Robert Walton",
+       "short": "Robert",
+       "place": "Letters Inside Letters"
+      },
+      {
+       "type": "moment",
+       "text": "the stranger from the ice",
+       "short": "stranger",
+       "place": "Letters Inside Letters"
+      },
+      {
+       "type": "moment",
+       "text": "Mrs. Saville, his sister",
+       "short": "Mrs",
+       "place": "Letters Inside Letters"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-how-dangerous-is-knowledge.html",
+   "week": 1,
+   "lesson": 2,
+   "folder": "W1/L2",
+   "title": "How Dangerous Is Knowledge?",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "plate",
+       "label": "A Look at the Apparatus",
+       "caption": "Find Fig. 4. What are the two hands doing?",
+       "credit": "The same plate from Aldini’s book, Paris, 1804. Wellcome Collection (public domain)."
+      }
+     ]
+    },
+    {
+     "name": "What the Work Cost",
+     "folder": "A1",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "What Victor gains"
+      },
+      {
+       "type": "sign",
+       "label": "What he lets go"
+      },
+      {
+       "type": "moment",
+       "text": "“My cheek had grown pale with study”",
+       "short": "My cheek",
+       "cite": "(Shelley, ch. 4)",
+       "place": "What the Work Cost"
+      },
+      {
+       "type": "moment",
+       "text": "“the cause of generation and life”",
+       "short": "cause",
+       "cite": "(Shelley, ch. 4)",
+       "place": "What the Work Cost"
+      },
+      {
+       "type": "moment",
+       "text": "“insensible to the charms of nature”",
+       "short": "insensib",
+       "cite": "(Shelley, ch. 4)",
+       "place": "What the Work Cost"
+      },
+      {
+       "type": "moment",
+       "text": "“animation upon lifeless matter”",
+       "short": "animatio",
+       "cite": "(Shelley, ch. 4)",
+       "place": "What the Work Cost"
+      },
+      {
+       "type": "moment",
+       "text": "“forget those friends”",
+       "short": "forget",
+       "cite": "(Shelley, ch. 4)",
+       "place": "What the Work Cost"
+      },
+      {
+       "type": "moment",
+       "text": "“great esteem and admiration”",
+       "short": "great",
+       "cite": "(Shelley, ch. 4)",
+       "place": "What the Work Cost"
+      },
+      {
+       "type": "moment",
+       "text": "“I shunned my fellow creatures”",
+       "short": "I",
+       "cite": "(Shelley, ch. 4)",
+       "place": "What the Work Cost"
+      },
+      {
+       "type": "moment",
+       "text": "“now within my grasp”",
+       "short": "now",
+       "cite": "(Shelley, ch. 4)",
+       "place": "What the Work Cost"
+      }
+     ]
+    },
+    {
+     "name": "Walton Beside Victor",
+     "folder": "A2",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Victor: “pour a torrent of light into our dark world”",
+       "short": "Victor",
+       "cite": "(Shelley, ch. 4)",
+       "bin": true,
+       "place": "Walton Beside Victor"
+      },
+      {
+       "type": "moment",
+       "text": "Victor: “I read with ardour those works”",
+       "short": "Victor I",
+       "cite": "(Shelley, ch. 4)",
+       "bin": true,
+       "place": "Walton Beside Victor"
+      },
+      {
+       "type": "moment",
+       "text": "Victor: “so completely as I should deserve theirs”",
+       "short": "Victor",
+       "cite": "(Shelley, ch. 4)",
+       "bin": true,
+       "place": "Walton Beside Victor"
+      },
+      {
+       "type": "moment",
+       "text": "Victor: “forced to spend days and nights in vaults”",
+       "short": "Victor",
+       "cite": "(Shelley, ch. 4)",
+       "bin": true,
+       "place": "Walton Beside Victor"
+      },
+      {
+       "type": "moment",
+       "text": "“I have read with ardour the accounts”",
+       "short": "I have",
+       "cite": "(Shelley, letter 1)",
+       "place": "Walton Beside Victor"
+      },
+      {
+       "type": "moment",
+       "text": "“These volumes were my study day and night”",
+       "short": "These",
+       "cite": "(Shelley, letter 1)",
+       "place": "Walton Beside Victor"
+      },
+      {
+       "type": "moment",
+       "text": "“the inestimable benefit which I shall confer on all mankind”",
+       "short": "inestima",
+       "cite": "(Shelley, letter 1)",
+       "place": "Walton Beside Victor"
+      },
+      {
+       "type": "moment",
+       "text": "“do I not deserve to accomplish some great purpose?”",
+       "short": "do I not",
+       "cite": "(Shelley, letter 1)",
+       "place": "Walton Beside Victor"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-the-creator-runs.html",
+   "week": 1,
+   "lesson": 4,
+   "folder": "W1/L4",
+   "title": "The Creator Runs",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "holst",
+       "label": "What the Artist Saw",
+       "credit": "Engraving by W. Chevalier after Th. von Holst, frontispiece to Frankenstein (London: H. Colburn and R. Bentley, 1831). Wellcome Collection (public domain)."
+      }
+     ]
+    },
+    {
+     "name": "Book or Film?",
+     "folder": "A1",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "In the book"
+      },
+      {
+       "type": "sign",
+       "label": "Not in the book"
+      },
+      {
+       "type": "moment",
+       "text": "Lightning at a watchtower brings the body to life",
+       "short": "Lightnin",
+       "place": "Book or Film?"
+      },
+      {
+       "type": "moment",
+       "text": "An assistant named Fritz helps with the work",
+       "short": "assistan",
+       "place": "Book or Film?"
+      },
+      {
+       "type": "moment",
+       "text": "The eye opens while a candle burns low",
+       "short": "eye",
+       "place": "Book or Film?"
+      }
+     ]
+    },
+    {
+     "name": "The Rooms",
+     "folder": "Walk",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "It was already one in the morning; the rain pattered dismally against the panes, and my candle was nearly burnt out, when, by the glimmer of the half-extinguished light, I saw the dull yellow eye of the creature open; it breathed hard, and a convulsive motion agitated its limbs.",
+       "short": "Candle",
+       "cite": "(Shelley, ch. 5)",
+       "prompt": "What does Victor see by the light of the candle?",
+       "place": "The candle"
+      },
+      {
+       "type": "moment",
+       "text": "but now that I had finished, the beauty of the dream vanished, and breathless horror and disgust filled my heart. Unable to endure the aspect of the being I had created, I rushed out of the room and continued a long time traversing my bed-chamber, unable to compose my mind to sleep.",
+       "short": "Door",
+       "cite": "(Shelley, ch. 5)",
+       "prompt": "The work is finished. What does Victor do next?",
+       "place": "The door"
+      },
+      {
+       "type": "moment",
+       "text": "I started from my sleep with horror; a cold dew covered my forehead, my teeth chattered, and every limb became convulsed; when, by the dim and yellow light of the moon, as it forced its way through the window shutters, I beheld the wretch—the miserable monster whom I had created. He held up the curtain of the bed; and his eyes, if eyes they may be called, were fixed on me. His jaws opened, and he muttered some inarticulate sounds, while a grin wrinkled his cheeks. He might have spoken, but I did not hear; one hand was stretched out, seemingly to detain me, but I escaped and rushed downstairs.",
+       "short": "Bed",
+       "cite": "(Shelley, ch. 5)",
+       "prompt": "What does the Creature do at the bedside?",
+       "place": "The bed curtain"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-the-murderer.html",
+   "week": 2,
+   "lesson": 1,
+   "folder": "W2/L1",
+   "title": "The Murderer",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "saleve",
+       "label": "The Mountain He Names",
+       "caption": "Victor asks, “Who could arrest a creature capable of scaling the overhanging sides of Mont Salêve?” (Shelley, ch. 7). What in the painting helps you see his point?",
+       "credit": "Théodore Rousseau, “View of Saleve, near Geneva,” 1834, oil on paper mounted to canvas. Painted after the novel appeared. Art Institute of Chicago (CC0)."
+      }
+     ]
+    },
+    {
+     "name": "What He Sees, What He Decides",
+     "folder": "A1",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "What he sees"
+      },
+      {
+       "type": "sign",
+       "label": "What he decides"
+      },
+      {
+       "type": "moment",
+       "text": "“a figure which stole from behind a clump of trees”",
+       "short": "figure",
+       "cite": "(Shelley, ch. 7)",
+       "place": "What He Sees, What He Decides"
+      },
+      {
+       "type": "moment",
+       "text": "“He was the murderer!”",
+       "short": "murderer",
+       "cite": "(Shelley, ch. 7)",
+       "place": "What He Sees, What He Decides"
+      },
+      {
+       "type": "moment",
+       "text": "“its gigantic stature”",
+       "short": "its",
+       "cite": "(Shelley, ch. 7)",
+       "place": "What He Sees, What He Decides"
+      },
+      {
+       "type": "moment",
+       "text": "“an irresistible proof of the fact”",
+       "short": "irresist",
+       "cite": "(Shelley, ch. 7)",
+       "place": "What He Sees, What He Decides"
+      },
+      {
+       "type": "moment",
+       "text": "“hanging among the rocks”",
+       "short": "hanging",
+       "cite": "(Shelley, ch. 7)",
+       "place": "What He Sees, What He Decides"
+      },
+      {
+       "type": "moment",
+       "text": "“Nothing in human shape could have destroyed that fair child.”",
+       "short": "Nothing",
+       "cite": "(Shelley, ch. 7)",
+       "place": "What He Sees, What He Decides"
+      },
+      {
+       "type": "moment",
+       "text": "“The figure passed me quickly”",
+       "short": "figure",
+       "cite": "(Shelley, ch. 7)",
+       "place": "What He Sees, What He Decides"
+      },
+      {
+       "type": "moment",
+       "text": "“had he not murdered my brother?”",
+       "short": "had not",
+       "cite": "(Shelley, ch. 7)",
+       "place": "What He Sees, What He Decides"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-justine.html",
+   "week": 2,
+   "lesson": 2,
+   "folder": "W2/L2",
+   "title": "Justine",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "mini",
+       "label": "A Picture in a Pocket",
+       "caption": "Find the tiny portrait the woman wears. How does she wear it?",
+       "credit": "Thomas Hazlehurst, “Portrait of a Woman Wearing a Miniature,” about 1780, watercolour on ivory, 7.5 × 6 cm. Cleveland Museum of Art (CC0)."
+      }
+     ]
+    },
+    {
+     "name": "For and Against",
+     "folder": "A1",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Counts against her"
+      },
+      {
+       "type": "sign",
+       "label": "Speaks for her"
+      },
+      {
+       "type": "moment",
+       "text": "“out the whole of the night”",
+       "short": "whole",
+       "cite": "(Shelley, ch. 8)",
+       "place": "For and Against"
+      },
+      {
+       "type": "moment",
+       "text": "“at the house of an aunt at Chêne”",
+       "short": "house",
+       "cite": "(Shelley, ch. 8)",
+       "place": "For and Against"
+      },
+      {
+       "type": "moment",
+       "text": "“perceived by a market-woman”",
+       "short": "perceive",
+       "cite": "(Shelley, ch. 8)",
+       "place": "For and Against"
+      },
+      {
+       "type": "moment",
+       "text": "“passed several hours in looking for him”",
+       "short": "passed",
+       "cite": "(Shelley, ch. 8)",
+       "place": "For and Against"
+      },
+      {
+       "type": "moment",
+       "text": "“kept her bed for several days”",
+       "short": "kept bed",
+       "cite": "(Shelley, ch. 8)",
+       "place": "For and Against"
+      },
+      {
+       "type": "moment",
+       "text": "“the gates of Geneva were shut”",
+       "short": "gates",
+       "cite": "(Shelley, ch. 8)",
+       "place": "For and Against"
+      },
+      {
+       "type": "moment",
+       "text": "“found in her pocket”",
+       "short": "found",
+       "cite": "(Shelley, ch. 8)",
+       "place": "For and Against"
+      },
+      {
+       "type": "moment",
+       "text": "“they spoke well of her”",
+       "short": "they",
+       "cite": "(Shelley, ch. 8)",
+       "place": "For and Against"
+      }
+     ]
+    },
+    {
+     "name": "How a Confession Happens",
+     "folder": "A2",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "“I had none to support me”",
+       "short": "I had",
+       "cite": "(Shelley, ch. 8)",
+       "place": "How a Confession Happens"
+      },
+      {
+       "type": "moment",
+       "text": "“my confessor has besieged me”",
+       "short": "my",
+       "cite": "(Shelley, ch. 8)",
+       "place": "How a Confession Happens"
+      },
+      {
+       "type": "moment",
+       "text": "“I subscribed to a lie”",
+       "short": "I",
+       "cite": "(Shelley, ch. 8)",
+       "place": "How a Confession Happens"
+      },
+      {
+       "type": "moment",
+       "text": "“I almost began to think that I was the monster”",
+       "short": "I almost",
+       "cite": "(Shelley, ch. 8)",
+       "place": "How a Confession Happens"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson3-i-know-the-murderer.html",
+   "week": 2,
+   "lesson": 3,
+   "folder": "W2/L3",
+   "title": "I Know the Murderer",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "title",
+       "label": "Primary or Secondary?",
+       "credit": "Mary Shelley, Frankenstein, vol. 1 (London: Lackington, Hughes, Harding, Mavor, & Jones, 1818). Library of Congress."
+      },
+      {
+       "type": "picture",
+       "img": "bw",
+       "label": "Primary or Secondary?",
+       "credit": "“Remarks on Frankenstein, or the Modern Prometheus; a Novel,” first page, printed without the writer’s name. The National Library of Scotland identifies the writer as Walter Scott. Blackwood’s Edinburgh Magazine, vol. 2, no. 12. Internet Archive."
+      },
+      {
+       "type": "picture",
+       "img": "plate",
+       "label": "Primary or Secondary?",
+       "credit": "Plate 7 from Giovanni Aldini, Essai théorique et expérimental sur le galvanisme (Paris, 1804). Wellcome Collection (public domain mark)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-i-ought-to-be-thy-adam.html",
+   "week": 2,
+   "lesson": 4,
+   "folder": "W2/L4",
+   "title": "I Ought to Be Thy Adam",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "ice",
+       "label": "The Ice in Turner’s Eyes",
+       "credit": "J. M. W. Turner, Mer de Glace – Valley of Chamouni – Savoy, plate 50 from Liber Studiorum, 1812. Etching and mezzotint. Art Institute of Chicago, The Joseph Brooks Fair Collection (public domain)."
+      }
+     ]
+    },
+    {
+     "name": "His Case",
+     "folder": "A1",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "He asks"
+      },
+      {
+       "type": "sign",
+       "label": "He offers"
+      },
+      {
+       "type": "sign",
+       "label": "He warns"
+      },
+      {
+       "type": "moment",
+       "text": "“I will be even mild and docile”",
+       "short": "I will",
+       "cite": "(Shelley, ch. 10)",
+       "place": "His Case"
+      },
+      {
+       "type": "moment",
+       "text": "“Make me happy”",
+       "short": "Make me",
+       "cite": "(Shelley, ch. 10)",
+       "place": "His Case"
+      },
+      {
+       "type": "moment",
+       "text": "“I will glut the maw of death”",
+       "short": "I will",
+       "cite": "(Shelley, ch. 10)",
+       "place": "His Case"
+      },
+      {
+       "type": "moment",
+       "text": "“perform thy part”",
+       "short": "perform",
+       "cite": "(Shelley, ch. 10)",
+       "place": "His Case"
+      },
+      {
+       "type": "moment",
+       "text": "“lead a harmless life”",
+       "short": "lead",
+       "cite": "(Shelley, ch. 10)",
+       "place": "His Case"
+      },
+      {
+       "type": "moment",
+       "text": "“become the scourge of your fellow creatures”",
+       "short": "become",
+       "cite": "(Shelley, ch. 10)",
+       "place": "His Case"
+      },
+      {
+       "type": "moment",
+       "text": "“Listen to my tale”",
+       "short": "Listen",
+       "cite": "(Shelley, ch. 10)",
+       "place": "His Case"
+      },
+      {
+       "type": "moment",
+       "text": "“I shall again be virtuous”",
+       "short": "I shall",
+       "cite": "(Shelley, ch. 10)",
+       "place": "His Case"
+      },
+      {
+       "type": "moment",
+       "text": "“I will keep no terms with my enemies”",
+       "short": "I will",
+       "cite": "(Shelley, ch. 10)",
+       "place": "His Case"
+      }
+     ]
+    },
+    {
+     "name": "The Sea of Ice",
+     "folder": "Walk",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "It was nearly noon when I arrived at the top of the ascent. For some time I sat upon the rock that overlooks the sea of ice. A mist covered both that and the surrounding mountains. Presently a breeze dissipated the cloud, and I descended upon the glacier.",
+       "short": "Rock",
+       "cite": "(Shelley, ch. 10)",
+       "prompt": "What lets Victor go down onto the ice?",
+       "place": "The rock above the ice"
+      },
+      {
+       "type": "moment",
+       "text": "The surface is very uneven, rising like the waves of a troubled sea, descending low, and interspersed by rifts that sink deep. The field of ice is almost a league in width, but I spent nearly two hours in crossing it.",
+       "short": "Ice",
+       "cite": "(Shelley, ch. 10)",
+       "prompt": "What is the crossing like?",
+       "place": "The field of ice"
+      },
+      {
+       "type": "moment",
+       "text": "From the side where I now stood Montanvert was exactly opposite, at the distance of a league; and above it rose Mont Blanc, in awful majesty. I remained in a recess of the rock, gazing on this wonderful and stupendous scene. The sea, or rather the vast river of ice, wound among its dependent mountains, whose aerial summits hung over its recesses. Their icy and glittering peaks shone in the sunlight over the clouds. My heart, which was before sorrowful, now swelled with something like joy",
+       "short": "Recess",
+       "cite": "(Shelley, ch. 10)",
+       "prompt": "What does the sight do to Victor?",
+       "place": "The recess in the rock"
+      },
+      {
+       "type": "moment",
+       "text": "As I said this I suddenly beheld the figure of a man, at some distance, advancing towards me with superhuman speed. He bounded over the crevices in the ice, among which I had walked with caution; his stature, also, as he approached, seemed to exceed that of man. I was troubled; a mist came over my eyes, and I felt a faintness seize me, but I was quickly restored by the cold gale of the mountains. I perceived, as the shape came nearer (sight tremendous and abhorred!) that it was the wretch whom I had created.",
+       "short": "Crevices",
+       "cite": "(Shelley, ch. 10)",
+       "prompt": "What first shows Victor that this is no ordinary man?",
+       "place": "The crevices"
+      },
+      {
+       "type": "moment",
+       "text": "Oh, Frankenstein, be not equitable to every other and trample upon me alone, to whom thy justice, and even thy clemency and affection, is most due. Remember that I am thy creature; I ought to be thy Adam, but I am rather the fallen angel, whom thou drivest from joy for no misdeed. Everywhere I see bliss, from which I alone am irrevocably excluded. I was benevolent and good; misery made me a fiend. Make me happy, and I shall again be virtuous.",
+       "short": "Plea",
+       "cite": "(Shelley, ch. 10)",
+       "prompt": "Whom does the Creature say Victor treats fairly, and whom not?",
+       "place": "The place where he speaks"
+      },
+      {
+       "type": "moment",
+       "text": "As he said this he led the way across the ice; I followed. My heart was full, and I did not answer him, but as I proceeded, I weighed the various arguments that he had used and determined at least to listen to his tale. I was partly urged by curiosity, and compassion confirmed my resolution. I had hitherto supposed him to be the murderer of my brother, and I eagerly sought a confirmation or denial of this opinion.",
+       "short": "Hut",
+       "cite": "(Shelley, ch. 10)",
+       "prompt": "Why does Victor agree to follow and listen?",
+       "place": "The hut on the mountain"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-the-good-spirit.html",
+   "week": 3,
+   "lesson": 1,
+   "folder": "W3/L1",
+   "title": "The Good Spirit",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "pic",
+       "label": "A Lesson Face to Face",
+       "caption": "The table holds a book and a pen. How does the Creature come by his letters (Shelley, ch. 13)?",
+       "credit": "Jean Jacques de Boissieu, Old Man with a Boy Reading, etching, 1770. Art Institute of Chicago, gift of Arthur Churchill in memory of William McCallin McKee (CC0)."
+      }
+     ]
+    },
+    {
+     "name": "Two Kinds of Learning",
+     "folder": "A1",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Alone, through his senses"
+      },
+      {
+       "type": "sign",
+       "label": "By watching the family"
+      },
+      {
+       "type": "moment",
+       "text": "“I distinguished the insect from the herb”",
+       "short": "I",
+       "cite": "(Shelley, ch. 11)",
+       "place": "Two Kinds of Learning"
+      },
+      {
+       "type": "moment",
+       "text": "“the words they spoke sometimes produced pleasure or pain”",
+       "short": "words",
+       "cite": "(Shelley, ch. 12)",
+       "place": "Two Kinds of Learning"
+      },
+      {
+       "type": "moment",
+       "text": "“I thrust my hand into the live embers”",
+       "short": "I thrust",
+       "cite": "(Shelley, ch. 11)",
+       "place": "Two Kinds of Learning"
+      },
+      {
+       "type": "moment",
+       "text": "“the names of the cottagers themselves”",
+       "short": "names",
+       "cite": "(Shelley, ch. 12)",
+       "place": "Two Kinds of Learning"
+      },
+      {
+       "type": "moment",
+       "text": "“the bright moon”",
+       "short": "bright",
+       "cite": "(Shelley, ch. 11)",
+       "place": "Two Kinds of Learning"
+      },
+      {
+       "type": "moment",
+       "text": "“he found on the paper signs for speech”",
+       "short": "found",
+       "cite": "(Shelley, ch. 12)",
+       "place": "Two Kinds of Learning"
+      },
+      {
+       "type": "moment",
+       "text": "“the sparrow uttered none but harsh notes”",
+       "short": "sparrow",
+       "cite": "(Shelley, ch. 11)",
+       "place": "Two Kinds of Learning"
+      },
+      {
+       "type": "moment",
+       "text": "“the science of letters as it was taught to the stranger”",
+       "short": "science",
+       "cite": "(Shelley, ch. 13)",
+       "place": "Two Kinds of Learning"
+      }
+     ]
+    },
+    {
+     "name": "The Invisible Hand",
+     "folder": "A2",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Takes for himself"
+      },
+      {
+       "type": "moment",
+       "text": "Gives to them, or gives up for them",
+       "short": "Gives",
+       "bin": true,
+       "place": "The Invisible Hand"
+      },
+      {
+       "type": "moment",
+       "text": "“brought home firing sufficient for the consumption of several days”",
+       "short": "brought",
+       "cite": "(Shelley, ch. 12)",
+       "place": "The Invisible Hand"
+      },
+      {
+       "type": "moment",
+       "text": "“to steal a part of their store”",
+       "short": "steal",
+       "cite": "(Shelley, ch. 12)",
+       "place": "The Invisible Hand"
+      },
+      {
+       "type": "moment",
+       "text": "“I abstained and satisfied myself with berries”",
+       "short": "I",
+       "cite": "(Shelley, ch. 12)",
+       "place": "The Invisible Hand"
+      },
+      {
+       "type": "moment",
+       "text": "“a loaf of coarse bread, which I purloined”",
+       "short": "loaf",
+       "cite": "(Shelley, ch. 11)",
+       "place": "The Invisible Hand"
+      },
+      {
+       "type": "moment",
+       "text": "“I cleared their path from the snow”",
+       "short": "I",
+       "cite": "(Shelley, ch. 12)",
+       "place": "The Invisible Hand"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-reading-himself-in-a-book.html",
+   "week": 3,
+   "lesson": 2,
+   "folder": "W3/L2",
+   "title": "Reading Himself in a Book",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "pic",
+       "label": "A Maker at Work",
+       "caption": "Find the figure in the clouds. What are its hands doing?",
+       "credit": "John Martin, Paradise Lost: The Creation of Light, mezzotint, 1824, published 1825. Cleveland Museum of Art, Mr. and Mrs. Charles G. Prasse Collection (CC0)."
+      }
+     ]
+    },
+    {
+     "name": "What Each Book Gives",
+     "folder": "A1",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Sorrows of Werter"
+      },
+      {
+       "type": "sign",
+       "label": "Plutarch’s Lives"
+      },
+      {
+       "type": "sign",
+       "label": "Paradise Lost"
+      },
+      {
+       "type": "moment",
+       "text": "“speculation and astonishment”",
+       "short": "speculat",
+       "cite": "(Shelley, ch. 15)",
+       "place": "What Each Book Gives"
+      },
+      {
+       "type": "moment",
+       "text": "“taught me high thoughts”",
+       "short": "taught",
+       "cite": "(Shelley, ch. 15)",
+       "place": "What Each Book Gives"
+      },
+      {
+       "type": "moment",
+       "text": "“as a true history”",
+       "short": "true",
+       "cite": "(Shelley, ch. 15)",
+       "place": "What Each Book Gives"
+      },
+      {
+       "type": "moment",
+       "text": "“despondency and gloom”",
+       "short": "desponde",
+       "cite": "(Shelley, ch. 15)",
+       "place": "What Each Book Gives"
+      },
+      {
+       "type": "moment",
+       "text": "“the first founders of the ancient republics”",
+       "short": "first",
+       "cite": "(Shelley, ch. 15)",
+       "place": "What Each Book Gives"
+      },
+      {
+       "type": "moment",
+       "text": "“an omnipotent God warring with his creatures”",
+       "short": "omnipote",
+       "cite": "(Shelley, ch. 15)",
+       "place": "What Each Book Gives"
+      }
+     ]
+    },
+    {
+     "name": "Adam or Satan?",
+     "folder": "A2",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Like Adam"
+      },
+      {
+       "type": "sign",
+       "label": "Unlike Adam"
+      },
+      {
+       "type": "sign",
+       "label": "Like Satan"
+      },
+      {
+       "type": "moment",
+       "text": "“united by no link to any other being in existence”",
+       "short": "united",
+       "cite": "(Shelley, ch. 15)",
+       "place": "Adam or Satan?"
+      },
+      {
+       "type": "moment",
+       "text": "“had come forth from the hands of God a perfect creature”",
+       "short": "had come",
+       "cite": "(Shelley, ch. 15)",
+       "place": "Adam or Satan?"
+      },
+      {
+       "type": "moment",
+       "text": "“the bitter gall of envy rose within me”",
+       "short": "bitter",
+       "cite": "(Shelley, ch. 15)",
+       "place": "Adam or Satan?"
+      },
+      {
+       "type": "moment",
+       "text": "“guarded by the especial care of his Creator”",
+       "short": "guarded",
+       "cite": "(Shelley, ch. 15)",
+       "place": "Adam or Satan?"
+      },
+      {
+       "type": "moment",
+       "text": "“when I viewed the bliss of my protectors”",
+       "short": "when I",
+       "cite": "(Shelley, ch. 15)",
+       "place": "Adam or Satan?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson3-who-made-the-monster.html",
+   "week": 3,
+   "lesson": 3,
+   "folder": "W3/L3",
+   "title": "Who Made the Monster?",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "pic",
+       "label": "The Plea on the Ice",
+       "credit": "Auguste-Rosalie Bisson, Savoie 48. Aiguille et glacier d’Argentières, albumen print, c. 1861. Art Institute of Chicago, Photography Gallery Fund (public domain). A glacier in Savoy, photographed after the novel was written."
+      }
+     ]
+    },
+    {
+     "name": "Name the Job",
+     "folder": "A1",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Point"
+      },
+      {
+       "type": "sign",
+       "label": "Pair"
+      },
+      {
+       "type": "sign",
+       "label": "Break"
+      },
+      {
+       "type": "moment",
+       "text": "“it was a necessity, a passion—remembering what she had suffered, and how she had been relieved—for her to act in her turn the guardian angel to the afflicted”",
+       "short": "necessit",
+       "cite": "(Shelley, ch. 1)",
+       "place": "Name the Job"
+      },
+      {
+       "type": "moment",
+       "text": "“I had admired the perfect forms of my cottagers—their grace, beauty, and delicate complexions”",
+       "short": "I had",
+       "cite": "(Shelley, ch. 12)",
+       "place": "Name the Job"
+      },
+      {
+       "type": "moment",
+       "text": "“And Clerval—could aught ill entrench on the noble spirit of Clerval?”",
+       "short": "Clervalc",
+       "cite": "(Shelley, ch. 2)",
+       "place": "Name the Job"
+      },
+      {
+       "type": "moment",
+       "text": "“solitude was my only consolation—deep, dark, deathlike solitude”",
+       "short": "solitude",
+       "cite": "(Shelley, ch. 9)",
+       "place": "Name the Job"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson4-rejected.html",
+   "week": 3,
+   "lesson": 4,
+   "folder": "W3/L4",
+   "title": "Rejected",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "prout",
+       "label": "A Cottage and a Lean-to",
+       "caption": "Which part of the hovel as Chapter 11 describes it can you not find in the print?",
+       "credit": "Samuel Prout, Near Ashbourn, from A Series of Ancient Buildings and Rural Cottages in the North of England, 1821. Softground etching. Cleveland Museum of Art, gift of Mr. and Mrs. Wilbur D. Prescott in memory of Margery Irish (CC0)."
+      }
+     ]
+    },
+    {
+     "name": "Three Kinds of Act",
+     "folder": "A1",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Done to him"
+      },
+      {
+       "type": "sign",
+       "label": "He chooses it"
+      },
+      {
+       "type": "sign",
+       "label": "He lays on his maker"
+      },
+      {
+       "type": "moment",
+       "text": "“the enraged Felix tearing me from his father’s feet”",
+       "short": "enraged",
+       "cite": "(Shelley, ch. 16)",
+       "place": "Three Kinds of Act"
+      },
+      {
+       "type": "moment",
+       "text": "“I declared everlasting war against the species”",
+       "short": "I",
+       "cite": "(Shelley, ch. 16)",
+       "place": "Three Kinds of Act"
+      },
+      {
+       "type": "moment",
+       "text": "“sent me forth to this insupportable misery”",
+       "short": "sent me",
+       "cite": "(Shelley, ch. 16)",
+       "place": "Three Kinds of Act"
+      },
+      {
+       "type": "moment",
+       "text": "“he aimed a gun, which he carried, at my body and fired”",
+       "short": "aimed",
+       "cite": "(Shelley, ch. 16)",
+       "place": "Three Kinds of Act"
+      },
+      {
+       "type": "moment",
+       "text": "“I placed a variety of combustibles around the cottage”",
+       "short": "I placed",
+       "cite": "(Shelley, ch. 16)",
+       "place": "Three Kinds of Act"
+      },
+      {
+       "type": "moment",
+       "text": "“cast me abroad an object for the scorn and horror of mankind”",
+       "short": "cast me",
+       "cite": "(Shelley, ch. 16)",
+       "place": "Three Kinds of Act"
+      },
+      {
+       "type": "moment",
+       "text": "“My protectors had departed”",
+       "short": "My",
+       "cite": "(Shelley, ch. 16)",
+       "place": "Three Kinds of Act"
+      },
+      {
+       "type": "moment",
+       "text": "“I bent over her and placed the portrait securely”",
+       "short": "I bent",
+       "cite": "(Shelley, ch. 16)",
+       "place": "Three Kinds of Act"
+      },
+      {
+       "type": "moment",
+       "text": "“You had endowed me with perceptions and passions”",
+       "short": "You had",
+       "cite": "(Shelley, ch. 16)",
+       "place": "Three Kinds of Act"
+      }
+     ]
+    },
+    {
+     "name": "The Hovel",
+     "folder": "Walk",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "On examining my dwelling, I found that one of the windows of the cottage had formerly occupied a part of it, but the panes had been filled up with wood. In one of these was a small and almost imperceptible chink through which the eye could just penetrate. Through this crevice a small room was visible, whitewashed and clean but very bare of furniture.",
+       "short": "Chink",
+       "cite": "(Shelley, ch. 11)",
+       "prompt": "What lets the Creature watch the room without being seen?",
+       "place": "The window filled with wood"
+      },
+      {
+       "type": "moment",
+       "text": "“Having thus arranged my dwelling and carpeted it with clean straw, I retired, for I saw the figure of a man at a distance, and I remembered too well my treatment the night before to trust myself in his power. I had first, however, provided for my sustenance for that day by a loaf of coarse bread, which I purloined, and a cup with which I could drink more conveniently than from my hand of the pure water which flowed by my retreat.\nThe floor was a little raised, so that it was kept perfectly dry, and by its vicinity to the chimney of the cottage it was tolerably warm.",
+       "short": "Straw",
+       "cite": "(Shelley, ch. 11)",
+       "prompt": "What keeps the hovel tolerably warm?",
+       "place": "The straw floor"
+      },
+      {
+       "type": "moment",
+       "text": "“My heart beat quick; this was the hour and moment of trial, which would decide my hopes or realise my fears. The servants were gone to a neighbouring fair. All was silent in and around the cottage; it was an excellent opportunity; yet, when I proceeded to execute my plan, my limbs failed me and I sank to the ground. Again I rose, and exerting all the firmness of which I was master, removed the planks which I had placed before my hovel to conceal my retreat. The fresh air revived me, and with renewed determination I approached the door of their cottage.",
+       "short": "Planks",
+       "cite": "(Shelley, ch. 15)",
+       "prompt": "What happens as he first tries to carry out his plan?",
+       "place": "The way out"
+      },
+      {
+       "type": "moment",
+       "text": "“‘Do you consider,’ said his companion to him, ‘that you will be obliged to pay three months’ rent and to lose the produce of your garden? I do not wish to take any unfair advantage, and I beg therefore that you will take some days to consider of your determination.’\n“‘It is utterly useless,’ replied Felix; ‘we can never again inhabit your cottage. The life of my father is in the greatest danger, owing to the dreadful circumstance that I have related.",
+       "short": "Voices",
+       "cite": "(Shelley, ch. 16)",
+       "prompt": "What is Felix ready to lose so that he can leave?",
+       "place": "Voices outside"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-the-demand-for-a-mate.html",
+   "week": 4,
+   "lesson": 1,
+   "folder": "W4/L1",
+   "title": "The Demand for a Mate",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "castle",
+       "label": "A Castle on the Rhine",
+       "caption": "Clerval points out a castle “on the island, almost concealed amongst the foliage” (Shelley, ch. 18). What in this drawing is closest to that, and what is different?",
+       "credit": "Theodor Verhas, “Wandelaars bij de ruïne Ehrenfels aan de Rijn” (walkers by the ruin of Ehrenfels on the Rhine), drawn between 1821 and 1872. Rijksmuseum (public domain)."
+      }
+     ]
+    },
+    {
+     "name": "Asks, Offers, Warns",
+     "folder": "A1",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "He asks"
+      },
+      {
+       "type": "sign",
+       "label": "He offers"
+      },
+      {
+       "type": "sign",
+       "label": "He warns"
+      },
+      {
+       "type": "moment",
+       "text": "“You must create a female for me”",
+       "short": "You must",
+       "cite": "(Shelley, ch. 17)",
+       "place": "Asks, Offers, Warns"
+      },
+      {
+       "type": "moment",
+       "text": "“I will work at your destruction”",
+       "short": "I will",
+       "cite": "(Shelley, ch. 17)",
+       "place": "Asks, Offers, Warns"
+      },
+      {
+       "type": "moment",
+       "text": "“neither you nor any other human being shall ever see us again”",
+       "short": "neither",
+       "cite": "(Shelley, ch. 17)",
+       "place": "Asks, Offers, Warns"
+      },
+      {
+       "type": "moment",
+       "text": "“do not deny me my request!”",
+       "short": "do not",
+       "cite": "(Shelley, ch. 17)",
+       "place": "Asks, Offers, Warns"
+      },
+      {
+       "type": "moment",
+       "text": "“if I cannot inspire love, I will cause fear”",
+       "short": "if I",
+       "cite": "(Shelley, ch. 17)",
+       "place": "Asks, Offers, Warns"
+      },
+      {
+       "type": "moment",
+       "text": "“I will quit the neighbourhood of man”",
+       "short": "I will",
+       "cite": "(Shelley, ch. 17)",
+       "place": "Asks, Offers, Warns"
+      },
+      {
+       "type": "moment",
+       "text": "“make me happy”",
+       "short": "make me",
+       "cite": "(Shelley, ch. 17)",
+       "place": "Asks, Offers, Warns"
+      },
+      {
+       "type": "moment",
+       "text": "“you shall curse the hour of your birth”",
+       "short": "you",
+       "cite": "(Shelley, ch. 17)",
+       "place": "Asks, Offers, Warns"
+      },
+      {
+       "type": "moment",
+       "text": "“I will go to the vast wilds of South America”",
+       "short": "I will",
+       "cite": "(Shelley, ch. 17)",
+       "place": "Asks, Offers, Warns"
+      }
+     ]
+    },
+    {
+     "name": "Victor Says No, Then Yes",
+     "folder": "A2",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "“cease to argue the point, for I cannot consent”",
+       "short": "cease",
+       "cite": "(Shelley, ch. 17)",
+       "place": "Victor Says No, Then Yes"
+      },
+      {
+       "type": "moment",
+       "text": "“I do refuse it”",
+       "short": "I do",
+       "cite": "(Shelley, ch. 17)",
+       "place": "Victor Says No, Then Yes"
+      },
+      {
+       "type": "moment",
+       "text": "“I consent to your demand”",
+       "short": "I",
+       "cite": "(Shelley, ch. 17)",
+       "place": "Victor Says No, Then Yes"
+      },
+      {
+       "type": "moment",
+       "text": "“I was moved”",
+       "short": "I moved",
+       "cite": "(Shelley, ch. 17)",
+       "place": "Victor Says No, Then Yes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-the-bargain-broken.html",
+   "week": 4,
+   "lesson": 2,
+   "folder": "W4/L2",
+   "title": "The Bargain Broken",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "map",
+       "label": "Victor’s Road",
+       "caption": "Find the Orkney Islands. Which water lies between them and the mainland of Scotland?",
+       "credit": "Map of Scotland, a folded plate in Robert Jameson, Mineralogical Travels through the Hebrides, Orkney and Shetland Islands, and Mainland of Scotland (Edinburgh, 1813). Wellcome Collection (public domain mark)."
+      }
+     ]
+    },
+    {
+     "name": "Happened or Might Happen?",
+     "folder": "A1",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Has happened"
+      },
+      {
+       "type": "sign",
+       "label": "Might happen"
+      },
+      {
+       "type": "moment",
+       "text": "“had created a fiend whose unparalleled barbarity had desolated my heart”",
+       "short": "had",
+       "cite": "(Shelley, ch. 20)",
+       "place": "Happened or Might Happen?"
+      },
+      {
+       "type": "moment",
+       "text": "“she might become ten thousand times more malignant”",
+       "short": "might",
+       "cite": "(Shelley, ch. 20)",
+       "place": "Happened or Might Happen?"
+      },
+      {
+       "type": "moment",
+       "text": "“He had sworn to quit the neighbourhood of man”",
+       "short": "had",
+       "cite": "(Shelley, ch. 20)",
+       "place": "Happened or Might Happen?"
+      },
+      {
+       "type": "moment",
+       "text": "“might refuse to comply with a compact made before her creation”",
+       "short": "might",
+       "cite": "(Shelley, ch. 20)",
+       "place": "Happened or Might Happen?"
+      },
+      {
+       "type": "moment",
+       "text": "“the creature who already lived loathed his own deformity”",
+       "short": "creature",
+       "cite": "(Shelley, ch. 20)",
+       "place": "Happened or Might Happen?"
+      },
+      {
+       "type": "moment",
+       "text": "“They might even hate each other”",
+       "short": "They",
+       "cite": "(Shelley, ch. 20)",
+       "place": "Happened or Might Happen?"
+      },
+      {
+       "type": "moment",
+       "text": "“a race of devils would be propagated upon the earth”",
+       "short": "race",
+       "cite": "(Shelley, ch. 20)",
+       "place": "Happened or Might Happen?"
+      },
+      {
+       "type": "moment",
+       "text": "“one of the first results of those sympathies for which the dæmon thirsted would be children”",
+       "short": "first",
+       "cite": "(Shelley, ch. 20)",
+       "place": "Happened or Might Happen?"
+      },
+      {
+       "type": "moment",
+       "text": "“She also might turn with disgust from him”",
+       "short": "also",
+       "cite": "(Shelley, ch. 20)",
+       "place": "Happened or Might Happen?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson3-i-do-break-my-promise.html",
+   "week": 4,
+   "lesson": 3,
+   "folder": "W4/L3",
+   "title": "I Do Break My Promise",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "ships",
+       "label": "Say It Both Ways",
+       "caption": "The waves threaten Victor’s little boat, and he can only “drive before the wind” (Shelley, ch. 20). Which ship in the print looks most at the wind’s mercy?",
+       "credit": "J. M. W. Turner, engraved by Charles Turner, “Ships in a Breeze,” from the Liber Studiorum, published 1808. Cleveland Museum of Art (CC0)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-the-cost.html",
+   "week": 4,
+   "lesson": 4,
+   "folder": "W4/L4",
+   "title": "The Cost",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "kirk",
+       "label": "A Town on the Water",
+       "caption": "On Victor’s island, bread and even fresh water “was to be procured from the mainland” (Shelley, ch. 19). Which thing in this print could have fetched them across the sea?",
+       "credit": "Drawn by S. Laing and engraved by R. Scott, “View of Kirkwall from the West,” 1807, a plate in George Barry, History of the Orkney Islands (London, 1808). Wellcome Collection (public domain mark)."
+      }
+     ]
+    },
+    {
+     "name": "The Case Against Him",
+     "folder": "A1",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Counts against him"
+      },
+      {
+       "type": "sign",
+       "label": "Clears him"
+      },
+      {
+       "type": "moment",
+       "text": "“it was the same boat in which I had just landed”",
+       "short": "same",
+       "cite": "(Shelley, ch. 21)",
+       "place": "The Case Against Him"
+      },
+      {
+       "type": "moment",
+       "text": "“I had been conversing with several persons in the island”",
+       "short": "I had",
+       "cite": "(Shelley, ch. 21)",
+       "place": "The Case Against Him"
+      },
+      {
+       "type": "moment",
+       "text": "“a boat with only one man in it push off from that part of the shore”",
+       "short": "boat",
+       "cite": "(Shelley, ch. 21)",
+       "place": "The Case Against Him"
+      },
+      {
+       "type": "moment",
+       "text": "“the extreme agitation I had exhibited”",
+       "short": "extreme",
+       "cite": "(Shelley, ch. 21)",
+       "place": "The Case Against Him"
+      },
+      {
+       "type": "moment",
+       "text": "“I was on the Orkney Islands at the hour the body of my friend was found”",
+       "short": "I Orkney",
+       "cite": "(Shelley, ch. 21)",
+       "place": "The Case Against Him"
+      },
+      {
+       "type": "moment",
+       "text": "“it appeared that I had brought the body from another place”",
+       "short": "appeared",
+       "cite": "(Shelley, ch. 21)",
+       "place": "The Case Against Him"
+      }
+     ]
+    },
+    {
+     "name": "The Friend and the Maker",
+     "folder": "A2",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "London"
+      },
+      {
+       "type": "sign",
+       "label": "The northern lakes"
+      },
+      {
+       "type": "sign",
+       "label": "Edinburgh"
+      },
+      {
+       "type": "moment",
+       "text": "“with languid eyes and mind”",
+       "short": "languid",
+       "cite": "(Shelley, ch. 19)",
+       "place": "The Friend and the Maker"
+      },
+      {
+       "type": "moment",
+       "text": "“I only visited these people for the sake of the information”",
+       "short": "I only",
+       "cite": "(Shelley, ch. 19)",
+       "place": "The Friend and the Maker"
+      },
+      {
+       "type": "moment",
+       "text": "“who almost contrived to cheat me into happiness”",
+       "short": "almost",
+       "cite": "(Shelley, ch. 19)",
+       "place": "The Friend and the Maker"
+      }
+     ]
+    },
+    {
+     "name": "The Island",
+     "folder": "Walk",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "I traversed the northern highlands and fixed on one of the remotest of the Orkneys as the scene of my labours. It was a place fitted for such a work, being hardly more than a rock whose high sides were continually beaten upon by the waves. The soil was barren, scarcely affording pasture for a few miserable cows, and oatmeal for its inhabitants, which consisted of five persons, whose gaunt and scraggy limbs gave tokens of their miserable fare.",
+       "short": "Rock",
+       "cite": "(Shelley, ch. 19)",
+       "prompt": "What can the island’s soil feed?",
+       "place": "The rock and its pasture"
+      },
+      {
+       "type": "moment",
+       "text": "On the whole island there were but three miserable huts, and one of these was vacant when I arrived. This I hired. It contained but two rooms, and these exhibited all the squalidness of the most miserable penury. The thatch had fallen in, the walls were unplastered, and the door was off its hinges. I ordered it to be repaired, bought some furniture, and took possession, an incident which would doubtless have occasioned some surprise had not all the senses of the cottagers been benumbed by want and squalid poverty. As it was, I lived ungazed at and unmolested",
+       "short": "Hut",
+       "cite": "(Shelley, ch. 19)",
+       "prompt": "What has to happen before Victor moves in?",
+       "place": "The hired hut"
+      },
+      {
+       "type": "moment",
+       "text": "In this retreat I devoted the morning to labour; but in the evening, when the weather permitted, I walked on the stony beach of the sea to listen to the waves as they roared and dashed at my feet. It was a monotonous yet ever-changing scene. I thought of Switzerland; it was far different from this desolate and appalling landscape. Its hills are covered with vines, and its cottages are scattered thickly in the plains. Its fair lakes reflect a blue and gentle sky, and when troubled by the winds, their tumult is but as the play of a lively infant when compared to the roarings of the giant ocean.",
+       "short": "Beach",
+       "cite": "(Shelley, ch. 19)",
+       "prompt": "What does Victor think of while he walks the beach in the evenings?",
+       "place": "The stony beach"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson1-the-wedding-night.html",
+   "week": 5,
+   "lesson": 1,
+   "folder": "W5/L1",
+   "title": "The Wedding Night",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "geneva",
+       "label": "A Divine Day",
+       "caption": "Victor describes “the assemblage of snowy mountains” (Shelley, ch. 22). Where are they in this print?",
+       "credit": "“Vuë du Mont-blanc et une partie de Genève” (view of Mont Blanc and part of Geneva), hand-colored etching and aquatint, published in Geneva by Hackert and Linck, 1778–1796. Rijksmuseum (public domain)."
+      }
+     ]
+    },
+    {
+     "name": "Whose Danger?",
+     "folder": "A1",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Victor guards himself"
+      },
+      {
+       "type": "sign",
+       "label": "Danger to someone else"
+      },
+      {
+       "type": "moment",
+       "text": "“the dæmon employ every art to destroy me”",
+       "short": "dmon",
+       "cite": "(Shelley, ch. 22)",
+       "place": "Whose Danger?"
+      },
+      {
+       "type": "moment",
+       "text": "“he had murdered Clerval”",
+       "short": "had",
+       "cite": "(Shelley, ch. 22)",
+       "place": "Whose Danger?"
+      },
+      {
+       "type": "moment",
+       "text": "“I carried pistols and a dagger constantly about me”",
+       "short": "I",
+       "cite": "(Shelley, ch. 22)",
+       "place": "Whose Danger?"
+      },
+      {
+       "type": "moment",
+       "text": "“William, Justine, and Henry—they all died by my hands”",
+       "short": "William",
+       "cite": "(Shelley, ch. 22)",
+       "place": "Whose Danger?"
+      },
+      {
+       "type": "moment",
+       "text": "“I would sell my life dearly”",
+       "short": "I would",
+       "cite": "(Shelley, ch. 23)",
+       "place": "Whose Danger?"
+      },
+      {
+       "type": "moment",
+       "text": "“other and perhaps more dreadful means of revenge”",
+       "short": "other",
+       "cite": "(Shelley, ch. 22)",
+       "place": "Whose Danger?"
+      },
+      {
+       "type": "moment",
+       "text": "“I hastened that of a far dearer victim”",
+       "short": "I",
+       "cite": "(Shelley, ch. 22)",
+       "place": "Whose Danger?"
+      }
+     ]
+    },
+    {
+     "name": "The Wedding Day",
+     "folder": "A2",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "They land at Evian and walk on the shore",
+       "short": "They",
+       "place": "The Wedding Day"
+      },
+      {
+       "type": "moment",
+       "text": "A large party gathers at his father’s after the ceremony",
+       "short": "large",
+       "place": "The Wedding Day"
+      },
+      {
+       "type": "moment",
+       "text": "Victor asks Elizabeth to go to her room without him",
+       "short": "Victor",
+       "place": "The Wedding Day"
+      },
+      {
+       "type": "moment",
+       "text": "They travel by water and look at Mont Blanc",
+       "short": "They",
+       "place": "The Wedding Day"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson2-into-the-ice.html",
+   "week": 5,
+   "lesson": 2,
+   "folder": "W5/L2",
+   "title": "Into the Ice",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "kam",
+       "label": "Sledge and Dogs",
+       "caption": "The Creature tells Victor to “wrap yourself in furs” (Shelley, ch. 24). What in the print shows why?",
+       "credit": "Samuel Middiman, after John Webber, “A Man of Kamtschatka, Travelling in Winter,” 1784. Webber drew the scene during Captain Cook’s third voyage. Wellcome Collection (public domain)."
+      }
+     ]
+    },
+    {
+     "name": "The Road North",
+     "folder": "A1",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "The wilds of Tartary and Russia",
+       "short": "wilds",
+       "place": "The Road North"
+      },
+      {
+       "type": "moment",
+       "text": "The graves at Geneva",
+       "short": "graves",
+       "place": "The Road North"
+      },
+      {
+       "type": "moment",
+       "text": "The frozen ocean",
+       "short": "frozen",
+       "place": "The Road North"
+      },
+      {
+       "type": "moment",
+       "text": "A ship bound for the Black Sea",
+       "short": "ship",
+       "place": "The Road North"
+      },
+      {
+       "type": "moment",
+       "text": "A poor village on the seashore",
+       "short": "poor",
+       "place": "The Road North"
+      },
+      {
+       "type": "moment",
+       "text": "The windings of the Rhone",
+       "short": "windings",
+       "place": "The Road North"
+      }
+     ]
+    },
+    {
+     "name": "Who Keeps Victor Going?",
+     "folder": "A2",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Victor thanks spirits"
+      },
+      {
+       "type": "sign",
+       "label": "The Creature’s message"
+      },
+      {
+       "type": "moment",
+       "text": "“a repast was prepared for me in the desert”",
+       "short": "repast",
+       "cite": "(Shelley, ch. 24)",
+       "place": "Who Keeps Victor Going?"
+      },
+      {
+       "type": "moment",
+       "text": "“You will find near this place, if you follow not too tardily, a dead hare”",
+       "short": "You will",
+       "cite": "(Shelley, ch. 24)",
+       "place": "Who Keeps Victor Going?"
+      },
+      {
+       "type": "moment",
+       "text": "“wrap yourself in furs and provide food”",
+       "short": "wrap",
+       "cite": "(Shelley, ch. 24)",
+       "place": "Who Keeps Victor Going?"
+      },
+      {
+       "type": "moment",
+       "text": "“my dreams lulled me even to rapture”",
+       "short": "my",
+       "cite": "(Shelley, ch. 24)",
+       "place": "Who Keeps Victor Going?"
+      },
+      {
+       "type": "moment",
+       "text": "“Follow me; I seek the everlasting ices of the north”",
+       "short": "Follow",
+       "cite": "(Shelley, ch. 24)",
+       "place": "Who Keeps Victor Going?"
+      },
+      {
+       "type": "moment",
+       "text": "“a slight cloud would bedim the sky”",
+       "short": "slight",
+       "cite": "(Shelley, ch. 24)",
+       "place": "Who Keeps Victor Going?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson3-follow-me.html",
+   "week": 5,
+   "lesson": 3,
+   "folder": "W5/L3",
+   "title": "Follow Me",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "mill",
+       "label": "Two Paces for One View",
+       "caption": "Find the water wheel. How does the water reach it?",
+       "credit": "J. A. Linck, “Vue prise prés de St Gingo” (view taken near St Gingolph), hand-colored etching and aquatint, 1791–1843. Rijksmuseum (public domain)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson4-i-am-alone.html",
+   "week": 5,
+   "lesson": 4,
+   "folder": "W5/L4",
+   "title": "I Am Alone",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "ross",
+       "label": "A Ship in the Ice",
+       "caption": "Follow the two long ropes that run from the ships into the foreground. Where do they end?",
+       "credit": "Drawn by John Ross, engraved by D. Havell, “Crews of the Isabella and Alexander Sawing a passage through the Ice,” London, January 1819, a plate in Ross, A Voyage of Discovery (1819). Courtesy of the John Carter Brown Library."
+      }
+     ]
+    },
+    {
+     "name": "Walton’s Dates",
+     "folder": "A1",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "26 August"
+      },
+      {
+       "type": "sign",
+       "label": "2 September"
+      },
+      {
+       "type": "sign",
+       "label": "5 September"
+      },
+      {
+       "type": "sign",
+       "label": "7 September"
+      },
+      {
+       "type": "sign",
+       "label": "12 September"
+      },
+      {
+       "type": "moment",
+       "text": "Walton writes that he has lost his friend",
+       "short": "Walton",
+       "place": "Walton’s Dates"
+      },
+      {
+       "type": "moment",
+       "text": "The ice closes round the vessel",
+       "short": "ice",
+       "place": "Walton’s Dates"
+      },
+      {
+       "type": "moment",
+       "text": "Walton agrees to turn back if they survive",
+       "short": "Walton",
+       "place": "Walton’s Dates"
+      },
+      {
+       "type": "moment",
+       "text": "Victor corrects the notes Walton has made",
+       "short": "Victor",
+       "place": "Walton’s Dates"
+      },
+      {
+       "type": "moment",
+       "text": "Sailors come to the cabin to ask for a promise",
+       "short": "Sailors",
+       "place": "Walton’s Dates"
+      }
+     ]
+    },
+    {
+     "name": "The Creature’s Case",
+     "folder": "A2",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Counts against him"
+      },
+      {
+       "type": "sign",
+       "label": "Speaks for him"
+      },
+      {
+       "type": "moment",
+       "text": "“I have murdered the lovely and the helpless”",
+       "short": "I have",
+       "cite": "(Shelley, Walton, in Continuation)",
+       "place": "The Creature’s Case"
+      },
+      {
+       "type": "moment",
+       "text": "“I was nourished with high thoughts of honour and devotion”",
+       "short": "I",
+       "cite": "(Shelley, Walton, in Continuation)",
+       "place": "The Creature’s Case"
+      },
+      {
+       "type": "moment",
+       "text": "“Evil thenceforth became my good.”",
+       "short": "Evil",
+       "cite": "(Shelley, Walton, in Continuation)",
+       "place": "The Creature’s Case"
+      },
+      {
+       "type": "moment",
+       "text": "“still I desired love and fellowship, and I was still spurned”",
+       "short": "still I",
+       "cite": "(Shelley, Walton, in Continuation)",
+       "place": "The Creature’s Case"
+      },
+      {
+       "type": "moment",
+       "text": "“you lament only because the victim of your malignity is withdrawn from your power”",
+       "short": "you",
+       "cite": "(Shelley, Walton, in Continuation)",
+       "place": "The Creature’s Case"
+      },
+      {
+       "type": "moment",
+       "text": "“Why do you not hate Felix, who drove his friend from his door with contumely?”",
+       "short": "Why do",
+       "cite": "(Shelley, Walton, in Continuation)",
+       "place": "The Creature’s Case"
+      },
+      {
+       "type": "moment",
+       "text": "“A frightful selfishness hurried me on”",
+       "short": "frightfu",
+       "cite": "(Shelley, Walton, in Continuation)",
+       "place": "The Creature’s Case"
+      },
+      {
+       "type": "moment",
+       "text": "“the rustic who sought to destroy the saviour of his child”",
+       "short": "rustic",
+       "cite": "(Shelley, Walton, in Continuation)",
+       "place": "The Creature’s Case"
+      }
+     ]
+    },
+    {
+     "name": "Held in the Ice",
+     "folder": "Walk",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "I write to you, encompassed by peril and ignorant whether I am ever doomed to see again dear England and the dearer friends that inhabit it. I am surrounded by mountains of ice which admit of no escape and threaten every moment to crush my vessel. The brave fellows whom I have persuaded to be my companions look towards me for aid, but I have none to bestow. There is something terribly appalling in our situation, yet my courage and hopes do not desert me. Yet it is terrible to reflect that the lives of all these men are endangered through me. If we are lost, my mad schemes are the cause.",
+       "short": "Ice",
+       "cite": "(Shelley, Walton, in Continuation)",
+       "prompt": "Whom or what does Walton blame for the danger?",
+       "place": "The window on the ice"
+      },
+      {
+       "type": "moment",
+       "text": "I mentioned in my last letter the fears I entertained of a mutiny.\nI was roused by half a dozen of the sailors, who demanded admission into the cabin. They entered, and their leader addressed me. He told me that he and his companions had been chosen by the other sailors to come in deputation to me to make me a requisition which, in justice, I could not refuse. We were immured in ice and should probably never escape, but they feared that if, as was possible, the ice should dissipate and a free passage be opened, I should be rash enough to continue my voyage and lead them into fresh dangers, after they might happily have surmounted this.",
+       "short": "Door",
+       "cite": "(Shelley, Walton, in Continuation)",
+       "prompt": "What do the sailors fear?",
+       "place": "The cabin door"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson1-god-is-dead.html",
+   "week": 6,
+   "lesson": 1,
+   "folder": "W6/L1",
+   "title": "“God Is Dead”",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "lake",
+       "label": "The Lake and the Mountains",
+       "caption": "Find the small island in the lake. What is on it?",
+       "credit": "“Upper Engadine, Lake Sils, Grisons, Switzerland,” a photochrom print made between about 1890 and 1900. Library of Congress, Prints and Photographs Division (no known restrictions on reproduction)."
+      }
+     ]
+    },
+    {
+     "name": "Two Men in the Forest",
+     "folder": "A1",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Zarathustra"
+      },
+      {
+       "type": "sign",
+       "label": "The saint"
+      },
+      {
+       "type": "moment",
+       "text": "“I love mankind.”",
+       "short": "I love",
+       "cite": "(Nietzsche, Zarathustra, prologue, sec. 2)",
+       "place": "Two Men in the Forest"
+      },
+      {
+       "type": "moment",
+       "text": "“Now I love God: men, I do not love.”",
+       "short": "Now I",
+       "cite": "(Nietzsche, Zarathustra, prologue, sec. 2)",
+       "place": "Two Men in the Forest"
+      },
+      {
+       "type": "moment",
+       "text": "“I am bringing gifts unto men.”",
+       "short": "I am",
+       "cite": "(Nietzsche, Zarathustra, prologue, sec. 2)",
+       "place": "Two Men in the Forest"
+      },
+      {
+       "type": "moment",
+       "text": "“Man is a thing too imperfect for me.”",
+       "short": "Man",
+       "cite": "(Nietzsche, Zarathustra, prologue, sec. 2)",
+       "place": "Two Men in the Forest"
+      },
+      {
+       "type": "moment",
+       "text": "“I am not poor enough for that.”",
+       "short": "I am not",
+       "cite": "(Nietzsche, Zarathustra, prologue, sec. 2)",
+       "place": "Two Men in the Forest"
+      },
+      {
+       "type": "moment",
+       "text": "“I make hymns and sing them”",
+       "short": "I make",
+       "cite": "(Nietzsche, Zarathustra, prologue, sec. 2)",
+       "place": "Two Men in the Forest"
+      }
+     ]
+    },
+    {
+     "name": "The Way Down",
+     "folder": "A2",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "He goes down alone and meets an old man",
+       "short": "goes",
+       "place": "The Way Down"
+      },
+      {
+       "type": "moment",
+       "text": "He goes into the mountains for ten years",
+       "short": "goes",
+       "place": "The Way Down"
+      },
+      {
+       "type": "moment",
+       "text": "Alone, he says that God is dead",
+       "short": "Alone",
+       "place": "The Way Down"
+      },
+      {
+       "type": "moment",
+       "text": "He speaks to the sun and asks its blessing",
+       "short": "speaks",
+       "place": "The Way Down"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson2-i-teach-you-the-superman.html",
+   "week": 6,
+   "lesson": 2,
+   "folder": "W6/L2",
+   "title": "“I Teach You the Superman”",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "rope",
+       "label": "A Rope Over an Abyss",
+       "caption": "Find the person on the rope. What are they doing?",
+       "credit": "“Blondin,” a stereograph published by George Stacy, about 1859 or 1860; the Library of Congress says the man is likely Blondin, crossing the Niagara on a tightrope. Library of Congress, Larry Gottheim Collection (no known restrictions on publication)."
+      }
+     ]
+    },
+    {
+     "name": "Two Pictures of the Future",
+     "folder": "A1",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The Superman"
+      },
+      {
+       "type": "sign",
+       "label": "The last man"
+      },
+      {
+       "type": "moment",
+       "text": "“the meaning of the earth”",
+       "short": "meaning",
+       "cite": "(Nietzsche, Zarathustra, prologue, sec. 3)",
+       "place": "Two Pictures of the Future"
+      },
+      {
+       "type": "moment",
+       "text": "“maketh everything small”",
+       "short": "maketh",
+       "cite": "(Nietzsche, Zarathustra, prologue, sec. 5)",
+       "place": "Two Pictures of the Future"
+      },
+      {
+       "type": "moment",
+       "text": "“he is that lightning, he is that frenzy”",
+       "short": "lightnin",
+       "cite": "(Nietzsche, Zarathustra, prologue, sec. 3)",
+       "place": "Two Pictures of the Future"
+      },
+      {
+       "type": "moment",
+       "text": "“We have discovered happiness”",
+       "short": "We have",
+       "cite": "(Nietzsche, Zarathustra, prologue, sec. 5)",
+       "place": "Two Pictures of the Future"
+      },
+      {
+       "type": "moment",
+       "text": "“he is that sea”",
+       "short": "sea",
+       "cite": "(Nietzsche, Zarathustra, prologue, sec. 3)",
+       "place": "Two Pictures of the Future"
+      },
+      {
+       "type": "moment",
+       "text": "“No shepherd, and one herd!”",
+       "short": "No",
+       "cite": "(Nietzsche, Zarathustra, prologue, sec. 5)",
+       "place": "Two Pictures of the Future"
+      }
+     ]
+    },
+    {
+     "name": "Read the Images",
+     "folder": "A2",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Our worth lies in going on, not in being finished",
+       "short": "Our",
+       "bin": true,
+       "place": "Read the Images"
+      },
+      {
+       "type": "moment",
+       "text": "We are muddied; it takes something vast to take that in",
+       "short": "We",
+       "bin": true,
+       "place": "Read the Images"
+      },
+      {
+       "type": "moment",
+       "text": "We are a risky crossing with a drop below",
+       "short": "We risky",
+       "bin": true,
+       "place": "Read the Images"
+      },
+      {
+       "type": "moment",
+       "text": "Seek meaning in this life, not beyond it",
+       "short": "Seek",
+       "bin": true,
+       "place": "Read the Images"
+      },
+      {
+       "type": "moment",
+       "text": "“a rope over an abyss”",
+       "short": "rope",
+       "cite": "(Nietzsche, Zarathustra, prologue, sec. 4)",
+       "place": "Read the Images"
+      },
+      {
+       "type": "moment",
+       "text": "“REMAIN TRUE TO THE EARTH”",
+       "short": "REMAIN",
+       "cite": "(Nietzsche, Zarathustra, prologue, sec. 3)",
+       "place": "Read the Images"
+      },
+      {
+       "type": "moment",
+       "text": "“a bridge and not a goal”",
+       "short": "bridge",
+       "cite": "(Nietzsche, Zarathustra, prologue, sec. 4)",
+       "place": "Read the Images"
+      },
+      {
+       "type": "moment",
+       "text": "“a polluted stream is man”",
+       "short": "polluted",
+       "cite": "(Nietzsche, Zarathustra, prologue, sec. 3)",
+       "place": "Read the Images"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson3-create-your-own-values.html",
+   "week": 6,
+   "lesson": 3,
+   "folder": "W6/L3",
+   "title": "Create Your Own Values",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "nz",
+       "label": "Caption a Portrait",
+       "caption": "Find his hand. Where is it?",
+       "credit": "“F. Nietzsche,” a drawing photographed for the Bain News Service, about 1910–1915. Library of Congress, George Grantham Bain Collection (no known restrictions on publication). The drawing is signed at the lower left; the Library’s record does not name the artist."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson4-reading-a-dangerous-thinker.html",
+   "week": 6,
+   "lesson": 4,
+   "folder": "W6/L4",
+   "title": "Reading a Dangerous Thinker",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "title",
+       "label": "A Title Page",
+       "caption": "Nietzsche died in 1900. What does this page tell a reader that the title and the author’s name alone would not?",
+       "credit": "Title page of Der Wille zur Macht: eine Auslegung alles Geschehens, by Friedrich Nietzsche, newly selected and arranged by Max Brahn (Stuttgart: Alfred Kröner, 1921). A selection from his notebooks, made after his death. Nietzsche did not publish it. United States Holocaust Memorial Museum Library, via Internet Archive."
+      }
+     ]
+    },
+    {
+     "name": "State It Fairly",
+     "folder": "A1",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The text supports it"
+      },
+      {
+       "type": "sign",
+       "label": "It twists the text"
+      },
+      {
+       "type": "moment",
+       "text": "Zarathustra wants companions who give up their own will to his.",
+       "short": "Zarathus",
+       "place": "State It Fairly"
+      },
+      {
+       "type": "moment",
+       "text": "Old tables of values get broken by someone who is, for him, a creator.",
+       "short": "Old",
+       "place": "State It Fairly"
+      },
+      {
+       "type": "moment",
+       "text": "A person’s virtues can grow out of that person’s passions.",
+       "short": "persons",
+       "place": "State It Fairly"
+      },
+      {
+       "type": "moment",
+       "text": "A passion is already a virtue before a person gives it any aim.",
+       "short": "passion",
+       "place": "State It Fairly"
+      },
+      {
+       "type": "moment",
+       "text": "Believers welcome the person who breaks up their tables of values.",
+       "short": "Believer",
+       "place": "State It Fairly"
+      },
+      {
+       "type": "moment",
+       "text": "A person’s own virtues may compete with one another.",
+       "short": "persons",
+       "place": "State It Fairly"
+      }
+     ]
+    },
+    {
+     "name": "After 1889",
+     "folder": "A2",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Nietzsche himself"
+      },
+      {
+       "type": "sign",
+       "label": "Others, later"
+      },
+      {
+       "type": "moment",
+       "text": "Chose notes and issued them as The Will to Power",
+       "short": "Chose",
+       "place": "After 1889"
+      },
+      {
+       "type": "moment",
+       "text": "Spoke out in public against antisemitism",
+       "short": "Spoke",
+       "place": "After 1889"
+      },
+      {
+       "type": "moment",
+       "text": "Recast the Superman as a member of a master race",
+       "short": "Recast",
+       "place": "After 1889"
+      },
+      {
+       "type": "moment",
+       "text": "Wrote of a creator who breaks old tables of values",
+       "short": "Wrote",
+       "place": "After 1889"
+      },
+      {
+       "type": "moment",
+       "text": "Picked out fragments to support a party’s views",
+       "short": "Picked",
+       "place": "After 1889"
+      },
+      {
+       "type": "moment",
+       "text": "Mistrusted majorities",
+       "short": "Mistrust",
+       "place": "After 1889"
+      }
+     ]
+    },
+    {
+     "name": "The Market-Place by Day",
+     "folder": "Walk",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "When Zarathustra arrived at the nearest town which adjoineth the forest, he found many people assembled in the market-place; for it had been announced that a rope-dancer would give a performance.",
+       "short": "Forest",
+       "cite": "(Nietzsche, Zarathustra, prologue, sec. 3)",
+       "prompt": "What has drawn the people into the market-place?",
+       "place": "Where the town meets the forest"
+      },
+      {
+       "type": "moment",
+       "text": "When Zarathustra had spoken these words, he again looked at the people, and was silent. “There they stand,” said he to his heart; “there they laugh: they understand me not; I am not the mouth for these ears.",
+       "short": "Square",
+       "cite": "(Nietzsche, Zarathustra, prologue, sec. 5)",
+       "prompt": "What does Zarathustra conclude about the people?",
+       "place": "The market-place"
+      },
+      {
+       "type": "moment",
+       "text": "In the meantime, of course, the rope-dancer had commenced his performance: he had come out at a little door, and was going along the rope which was stretched between two towers, so that it hung above the market-place and the people.",
+       "short": "Rope",
+       "cite": "(Nietzsche, Zarathustra, prologue, sec. 6)",
+       "prompt": "Where is the rope?",
+       "place": "The rope between the towers"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson1-where-good-came-from.html",
+   "week": 7,
+   "lesson": 1,
+   "folder": "W7/L1",
+   "title": "Where “Good” Came From",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "title",
+       "label": "Read the Title Page",
+       "caption": "The two words above the city’s name are Zweite Auflage; Auflage means a printing. Compare the year at the foot with 1887. What is this copy?",
+       "credit": "Friedrich Nietzsche, Zur Genealogie der Moral: eine Streitschrift, second edition (Leipzig: C. G. Naumann, 1892). Published 1892; public domain. Scan: University of North Carolina at Chapel Hill, via the Internet Archive."
+      }
+     ]
+    },
+    {
+     "name": "Two Ways to Value",
+     "folder": "A1",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Good and bad"
+      },
+      {
+       "type": "sign",
+       "label": "Good and evil"
+      },
+      {
+       "type": "moment",
+       "text": "“the aristocratic, the powerful, the high-stationed, the high-minded”",
+       "short": "aristocr",
+       "cite": "(Nietzsche, Genealogy, first essay, sec. 2)",
+       "place": "Two Ways to Value"
+      },
+      {
+       "type": "moment",
+       "text": "“resentment becoming creative and giving birth to values”",
+       "short": "resentme",
+       "cite": "(Nietzsche, Genealogy, first essay, sec. 10)",
+       "place": "Two Ways to Value"
+      },
+      {
+       "type": "moment",
+       "text": "“a triumphant affirmation of its own demands”",
+       "short": "triumpha",
+       "cite": "(Nietzsche, Genealogy, first essay, sec. 10)",
+       "place": "Two Ways to Value"
+      },
+      {
+       "type": "moment",
+       "text": "“its action is fundamentally a reaction”",
+       "short": "its",
+       "cite": "(Nietzsche, Genealogy, first essay, sec. 10)",
+       "place": "Two Ways to Value"
+      },
+      {
+       "type": "moment",
+       "text": "“we good ones, we beautiful ones, we happy ones”",
+       "short": "we good",
+       "cite": "(Nietzsche, Genealogy, first essay, sec. 10)",
+       "place": "Two Ways to Value"
+      },
+      {
+       "type": "moment",
+       "text": "“compensation in an imaginary revenge”",
+       "short": "compensa",
+       "cite": "(Nietzsche, Genealogy, first essay, sec. 10)",
+       "place": "Two Ways to Value"
+      }
+     ]
+    },
+    {
+     "name": "Put His Argument in Order",
+     "folder": "A2",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Those of high rank named themselves good",
+       "short": "Those",
+       "place": "Put His Argument in Order"
+      },
+      {
+       "type": "moment",
+       "text": "The two pairs are still fighting it out",
+       "short": "two",
+       "place": "Put His Argument in Order"
+      },
+      {
+       "type": "moment",
+       "text": "He rejects the idea that useful acts were first called good",
+       "short": "rejects",
+       "place": "Put His Argument in Order"
+      },
+      {
+       "type": "moment",
+       "text": "A revolt begins that starts by saying no",
+       "short": "revolt",
+       "place": "Put His Argument in Order"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson2-beyond-good-and-evil.html",
+   "week": 7,
+   "lesson": 2,
+   "folder": "W7/L2",
+   "title": "Beyond Good and Evil",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "contents",
+       "label": "Where the Sayings Sit",
+       "caption": "Which chapter holds the six aphorisms?",
+       "credit": "Contents page of Beyond Good and Evil, authorised translation by Helen Zimmern (New York: Macmillan, 1907). Library of Congress."
+      }
+     ]
+    },
+    {
+     "name": "Say It Plainly",
+     "folder": "A1",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "68. \"I did that,\" says my memory. \"I could not have done that,\" says my pride, and remains inexorable. Eventually--the memory yields.",
+       "short": "68",
+       "cite": "(Nietzsche, Beyond Good and Evil, sec. 68)",
+       "place": "Say It Plainly"
+      },
+      {
+       "type": "moment",
+       "text": "108. There is no such thing as moral phenomena, but only a moral interpretation of phenomena.",
+       "short": "108",
+       "cite": "(Nietzsche, Beyond Good and Evil, sec. 108)",
+       "place": "Say It Plainly"
+      },
+      {
+       "type": "moment",
+       "text": "116. The great epochs of our life are at the points when we gain courage to rebaptize our badness as the best in us.",
+       "short": "116",
+       "cite": "(Nietzsche, Beyond Good and Evil, sec. 116)",
+       "place": "Say It Plainly"
+      },
+      {
+       "type": "moment",
+       "text": "146. He who fights with monsters should be careful lest he thereby become a monster. And if thou gaze long into an abyss, the abyss will also gaze into thee.",
+       "short": "146",
+       "cite": "(Nietzsche, Beyond Good and Evil, sec. 146)",
+       "place": "Say It Plainly"
+      },
+      {
+       "type": "moment",
+       "text": "153. What is done out of love always takes place beyond good and evil.",
+       "short": "153",
+       "cite": "(Nietzsche, Beyond Good and Evil, sec. 153)",
+       "place": "Say It Plainly"
+      },
+      {
+       "type": "moment",
+       "text": "156. Insanity in individuals is something rare--but in groups, parties, nations, and epochs it is the rule.",
+       "short": "156",
+       "cite": "(Nietzsche, Beyond Good and Evil, sec. 156)",
+       "place": "Say It Plainly"
+      },
+      {
+       "type": "moment",
+       "text": "Watch what your struggle turns you into",
+       "short": "Watch",
+       "bin": true,
+       "place": "Say It Plainly"
+      },
+      {
+       "type": "moment",
+       "text": "Pride can win an argument with memory",
+       "short": "Pride",
+       "bin": true,
+       "place": "Say It Plainly"
+      },
+      {
+       "type": "moment",
+       "text": "A crowd can lose its mind more readily than a person",
+       "short": "crowd",
+       "bin": true,
+       "place": "Say It Plainly"
+      },
+      {
+       "type": "moment",
+       "text": "Right and wrong are readings we give to events",
+       "short": "Right",
+       "bin": true,
+       "place": "Say It Plainly"
+      },
+      {
+       "type": "moment",
+       "text": "An act of love is not weighed on the scale of good and evil",
+       "short": "act love",
+       "bin": true,
+       "place": "Say It Plainly"
+      },
+      {
+       "type": "moment",
+       "text": "A great moment renames what we thought was bad",
+       "short": "great",
+       "bin": true,
+       "place": "Say It Plainly"
+      }
+     ]
+    },
+    {
+     "name": "Test Them on the Novel",
+     "folder": "A2",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "68"
+      },
+      {
+       "type": "sign",
+       "label": "108"
+      },
+      {
+       "type": "sign",
+       "label": "116"
+      },
+      {
+       "type": "sign",
+       "label": "146"
+      },
+      {
+       "type": "sign",
+       "label": "153"
+      },
+      {
+       "type": "sign",
+       "label": "156"
+      },
+      {
+       "type": "moment",
+       "text": "Victor, near death: “nor do I find it blamable”",
+       "short": "Victor",
+       "cite": "(Shelley, Walton, in Continuation)",
+       "place": "Test Them on the Novel"
+      },
+      {
+       "type": "moment",
+       "text": "Justine: “I almost began to think that I was the monster that he said I was”",
+       "short": "Justine",
+       "cite": "(Shelley, ch. 8)",
+       "place": "Test Them on the Novel"
+      },
+      {
+       "type": "moment",
+       "text": "The Creature: “Evil thenceforth became my good.”",
+       "short": "Creature",
+       "cite": "(Shelley, Walton, in Continuation)",
+       "place": "Test Them on the Novel"
+      },
+      {
+       "type": "moment",
+       "text": "Victor: “Again do I vow vengeance”",
+       "short": "Victor",
+       "cite": "(Shelley, ch. 24)",
+       "place": "Test Them on the Novel"
+      },
+      {
+       "type": "moment",
+       "text": "In court: “Elizabeth’s simple and powerful appeal”",
+       "short": "court",
+       "cite": "(Shelley, ch. 8)",
+       "place": "Test Them on the Novel"
+      },
+      {
+       "type": "moment",
+       "text": "The same court: “the public indignation was turned with renewed violence”",
+       "short": "same",
+       "cite": "(Shelley, ch. 8)",
+       "place": "Test Them on the Novel"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson3-did-victor-become-a-monster.html",
+   "week": 7,
+   "lesson": 3,
+   "folder": "W7/L3",
+   "title": "Did Victor Become a Monster?",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "bgetitle",
+       "label": "Works Cited",
+       "credit": "Title page of Beyond Good and Evil (New York, 1907). Library of Congress."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson4-who-decides-what-is-good.html",
+   "week": 7,
+   "lesson": 4,
+   "folder": "W7/L4",
+   "title": "Who Decides What Is Good?",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "title",
+       "label": "A Title Page",
+       "caption": "The speaker asks, “Did I request thee, Maker.” What does the question claim?",
+       "credit": "Mary Shelley, Frankenstein; or, The Modern Prometheus, vol. 1, title page (London: Lackington, Hughes, Harding, Mavor, & Jones, 1818). Library of Congress."
+      }
+     ]
+    },
+    {
+     "name": "Three Answers",
+     "folder": "A1",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The good is given"
+      },
+      {
+       "type": "sign",
+       "label": "The good is made"
+      },
+      {
+       "type": "sign",
+       "label": "A maker owes something"
+      },
+      {
+       "type": "moment",
+       "text": "A person may want something else, yet there is a good to be found and aimed at.",
+       "short": "person",
+       "place": "Three Answers"
+      },
+      {
+       "type": "moment",
+       "text": "Ask of a moral word who first used it, and what they wanted.",
+       "short": "Ask",
+       "place": "Three Answers"
+      },
+      {
+       "type": "moment",
+       "text": "Someone who gives life and walks away has still left a debt behind.",
+       "short": "Someone",
+       "place": "Three Answers"
+      },
+      {
+       "type": "moment",
+       "text": "What is right holds whether or not a single person agrees.",
+       "short": "right",
+       "place": "Three Answers"
+      },
+      {
+       "type": "moment",
+       "text": "When the old reasons fail, people have to write new standards for themselves.",
+       "short": "When old",
+       "place": "Three Answers"
+      },
+      {
+       "type": "moment",
+       "text": "Before you make something that can suffer, ask what you will have to do for it.",
+       "short": "Before",
+       "place": "Three Answers"
+      }
+     ]
+    },
+    {
+     "name": "A Room of Voices",
+     "folder": "Walk",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "In a fit of enthusiastic madness I created a rational creature and was bound towards him to assure, as far as was in my power, his happiness and well-being. This was my duty, but there was another still paramount to that. My duties towards the beings of my own species had greater claims to my attention because they included a greater proportion of happiness or misery.",
+       "short": "Victor",
+       "cite": "(Shelley, Walton, in Continuation)",
+       "prompt": "The Creature told Victor, “I am thy creature; I ought to be thy Adam” (Shelley, ch. 10). How does Victor answer that claim here?",
+       "place": "Victor: two duties"
+      },
+      {
+       "type": "moment",
+       "text": "Oh, Frankenstein, be not equitable to every other and trample upon me alone, to whom thy justice, and even thy clemency and affection, is most due. Remember that I am thy creature; I ought to be thy Adam, but I am rather the fallen angel, whom thou drivest from joy for no misdeed. Everywhere I see bliss, from which I alone am irrevocably excluded.",
+       "short": "Creature",
+       "cite": "(Shelley, ch. 10)",
+       "prompt": "In the Genealogy, the powerful “arrogated the right to create values for their own profit” (Nietzsche, Genealogy, first essay, sec. 2). On what ground does the Creature make his claim?",
+       "place": "The Creature: a claim"
+      },
+      {
+       "type": "moment",
+       "text": "“Alas! Yes; I cannot withstand their demands. I cannot lead them unwillingly to danger, and I must return.”",
+       "short": "Walton",
+       "cite": "(Shelley, Walton, in Continuation)",
+       "prompt": "“There is no such thing as moral phenomena, but only a moral interpretation of phenomena” (Nietzsche, Beyond Good and Evil, sec. 108). Walton says, “I cannot lead them unwillingly to danger.” Following this aphorism, how would a reader treat his turning back?",
+       "place": "Walton: the return"
+      },
+      {
+       "type": "moment",
+       "text": "Behold the good and just! Whom do they hate most? Him who breaketh up their tables of values, the breaker, the law-breaker:—he, however, is the creator.",
+       "short": "Zarathus",
+       "cite": "(Nietzsche, Zarathustra, prologue, sec. 9)",
+       "prompt": "Victor breaks off his work and says, “I do break my promise” (Shelley, ch. 20). Is that enough to make him the creator this passage praises?",
+       "place": "Zarathustra: the tables"
+      },
+      {
+       "type": "moment",
+       "text": "Much rather has it been the good themselves, that is, the aristocratic, the powerful, the high-stationed, the high-minded, who have felt that they themselves were good, and that their actions were good, that is to say of the first order, in contradistinction to all the low, the low-minded, the vulgar, and the plebeian. It was out of this pathos of distance that they first arrogated the right to create values for their own profit, and to coin the names of such values: what had they to do with utility?",
+       "short": "Genealog",
+       "cite": "(Nietzsche, Genealogy, first essay, sec. 2)",
+       "prompt": "Victor remembers parents with a “deep consciousness of what they owed” to him (Shelley, ch. 1). How is that unlike the naming described here?",
+       "place": "The Genealogy: who names"
+      },
+      {
+       "type": "moment",
+       "text": "What is done out of love always takes place beyond good and evil.",
+       "short": "Aphorism",
+       "cite": "(Nietzsche, Beyond Good and Evil, sec. 153)",
+       "prompt": "Victor once hoped that “A new species would bless me as its creator and source” (Shelley, ch. 4). Do these words show an act done out of love?",
+       "place": "The aphorism: love"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "m2-project1-choose.html",
+   "heading": "Project 1",
+   "folder": "Project 1",
+   "title": "Choose Your Format",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "vignette",
+       "label": "What an Artist Chose to Show",
+       "credit": "Theodore von Holst, drawn; W. Chevalier, engraved. Engraving from the title page of the 1831 edition of Frankenstein, with the line “The day of my departure at length arrived” (Shelley, ch. 3). Robarts Library, University of Toronto, via Internet Archive; not in copyright."
+      }
+     ]
+    },
+    {
+     "name": "Sort the Questions",
+     "folder": "A1",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Too broad"
+      },
+      {
+       "type": "sign",
+       "label": "A fact"
+      },
+      {
+       "type": "sign",
+       "label": "Arguable"
+      },
+      {
+       "type": "moment",
+       "text": "What is Frankenstein about?",
+       "short": "Frankens",
+       "place": "Sort the Questions"
+      },
+      {
+       "type": "moment",
+       "text": "Where does Victor go to study?",
+       "short": "Where",
+       "place": "Sort the Questions"
+      },
+      {
+       "type": "moment",
+       "text": "Did Victor owe the Creature care from its first night?",
+       "short": "Did",
+       "place": "Sort the Questions"
+      },
+      {
+       "type": "moment",
+       "text": "Is science good or bad?",
+       "short": "science",
+       "place": "Sort the Questions"
+      },
+      {
+       "type": "moment",
+       "text": "Does Walton’s loneliness make him a better listener than Victor is?",
+       "short": "Does",
+       "place": "Sort the Questions"
+      },
+      {
+       "type": "moment",
+       "text": "To whom does Walton write his letters?",
+       "short": "whom",
+       "place": "Sort the Questions"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "m2-project2-research-desk.html",
+   "heading": "Project 2",
+   "folder": "Project 2",
+   "title": "The Research Desk",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "t1818",
+       "label": "Two Title Pages",
+       "credit": "Title page, 1818, volume 1. Library of Congress (LCCN 53051218); no known restrictions on publication."
+      },
+      {
+       "type": "picture",
+       "img": "t1831",
+       "label": "Two Title Pages",
+       "credit": "Title page, 1831 edition. Robarts Library, University of Toronto, via Internet Archive; not in copyright. The purple stamp was added by a later library."
+      },
+      {
+       "type": "picture",
+       "img": "blackwood",
+       "label": "A Review from 1818",
+       "credit": "Blackwood’s Edinburgh Magazine, March 1818: the first page of a review of Frankenstein. Internet Archive scan of a printed volume; the review is in the public domain."
+      }
+     ]
+    },
+    {
+     "name": "A Review from 1818",
+     "folder": "A1",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Primary"
+      },
+      {
+       "type": "sign",
+       "label": "Secondary"
+      },
+      {
+       "type": "moment",
+       "text": "A review of the novel printed in March 1818",
+       "short": "review",
+       "place": "A Review from 1818"
+      },
+      {
+       "type": "moment",
+       "text": "A 2021 article on using the novel to teach ethics",
+       "short": "2021",
+       "place": "A Review from 1818"
+      },
+      {
+       "type": "moment",
+       "text": "Shelley’s own introduction of 1831",
+       "short": "Shelleys",
+       "place": "A Review from 1818"
+      },
+      {
+       "type": "moment",
+       "text": "A 2018 editorial by a philosopher about the novel",
+       "short": "2018",
+       "place": "A Review from 1818"
+      },
+      {
+       "type": "moment",
+       "text": "An account of galvanism written in Shelley’s lifetime",
+       "short": "account",
+       "place": "A Review from 1818"
+      },
+      {
+       "type": "moment",
+       "text": "A recent study of scientists shown in films",
+       "short": "recent",
+       "place": "A Review from 1818"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "m2-project3-build.html",
+   "heading": "Project 3",
+   "folder": "Project 3",
+   "title": "Build It",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "introx",
+       "label": "A Primary Source on the Page",
+       "credit": "Page x of Shelley’s introduction to the 1831 edition. Robarts Library, University of Toronto, via Internet Archive; not in copyright."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "m2-project4-revise.html",
+   "heading": "Project 4",
+   "folder": "Project 4",
+   "title": "Revise",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "introxii",
+       "label": "An Author on Her Changes",
+       "credit": "Page xii of Shelley’s introduction to the 1831 edition. Robarts Library, University of Toronto, via Internet Archive; not in copyright."
+      }
+     ]
+    },
+    {
+     "name": "Revising or Polishing?",
+     "folder": "A1",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Revising"
+      },
+      {
+       "type": "sign",
+       "label": "Polishing"
+      },
+      {
+       "type": "moment",
+       "text": "Rewrite the opening so the claim is clear",
+       "short": "Rewrite",
+       "place": "Revising or Polishing?"
+      },
+      {
+       "type": "moment",
+       "text": "Even out the sound levels in a recording",
+       "short": "Even",
+       "place": "Revising or Polishing?"
+      },
+      {
+       "type": "moment",
+       "text": "Add the counter-view that was missing",
+       "short": "Add",
+       "place": "Revising or Polishing?"
+      },
+      {
+       "type": "moment",
+       "text": "Fix a comma in the third paragraph",
+       "short": "Fix",
+       "place": "Revising or Polishing?"
+      },
+      {
+       "type": "moment",
+       "text": "Cut a scene that repeats a point",
+       "short": "Cut",
+       "place": "Revising or Polishing?"
+      },
+      {
+       "type": "moment",
+       "text": "Set the Works Cited spacing to double",
+       "short": "Set",
+       "place": "Revising or Polishing?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "m2-project5-finish-and-submit.html",
+   "heading": "Project 5",
+   "folder": "Project 5",
+   "title": "Finish and Submit",
+   "activities": [
+    {
+     "name": "Pictures",
+     "folder": "Pics",
+     "verify": [],
+     "cards": [
+      {
+       "type": "picture",
+       "img": "blackwood",
+       "label": "A Review With a Supplied Name",
+       "credit": "Blackwood’s Edinburgh Magazine, March 1818, the first page of the review. Internet Archive scan of a printed volume; the review is in the public domain."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

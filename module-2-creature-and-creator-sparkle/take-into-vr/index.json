@@ -1,0 +1,3169 @@
+{
+ "version": 1,
+ "module": "The Creature and the Creator",
+ "made": "2026-12-29",
+ "lessons": [
+  {
+   "page": "w1-lesson1-the-dream-and-the-want.html",
+   "week": 1,
+   "lesson": 1,
+   "title": "The Dream and the Want",
+   "folder": "W1/L1",
+   "combined": {
+    "path": "W1/L1/Lesson 1 - all cards.pdf",
+    "bytes": 421795
+   },
+   "files": [
+    {
+     "path": "W1/L1/Pics/01 - Ice and Light.pdf",
+     "thumb": "thumbs/W1/L1/Pics/01 - Ice and Light.jpg",
+     "activity": "Pictures",
+     "label": "Ice and Light",
+     "bytes": 406572
+    },
+    {
+     "path": "W1/L1/A1/01 - Sign - The dream.pdf",
+     "thumb": "thumbs/W1/L1/A1/01 - Sign - The dream.jpg",
+     "activity": "Two Things Inside One Man",
+     "label": "The dream",
+     "bytes": 16650
+    },
+    {
+     "path": "W1/L1/A1/02 - Sign - The want.pdf",
+     "thumb": "thumbs/W1/L1/A1/02 - Sign - The want.jpg",
+     "activity": "Two Things Inside One Man",
+     "label": "The want",
+     "bytes": 17143
+    },
+    {
+     "path": "W1/L1/A1/03 - Moment 1 - I have.pdf",
+     "thumb": "thumbs/W1/L1/A1/03 - Moment 1 - I have.jpg",
+     "activity": "Two Things Inside One Man",
+     "label": "“I have no friend”",
+     "bytes": 19319
+    },
+    {
+     "path": "W1/L1/A1/04 - Moment 2 - country.pdf",
+     "thumb": "thumbs/W1/L1/A1/04 - Moment 2 - country.jpg",
+     "activity": "Two Things Inside One Man",
+     "label": "“a country of eternal light”",
+     "bytes": 19728
+    },
+    {
+     "path": "W1/L1/A1/05 - Moment 3 - none.pdf",
+     "thumb": "thumbs/W1/L1/A1/05 - Moment 3 - none.jpg",
+     "activity": "Two Things Inside One Man",
+     "label": "“none to participate my joy”",
+     "bytes": 19722
+    },
+    {
+     "path": "W1/L1/A1/06 - Moment 4 - confer.pdf",
+     "thumb": "thumbs/W1/L1/A1/06 - Moment 4 - confer.jpg",
+     "activity": "Two Things Inside One Man",
+     "label": "“confer on all mankind”",
+     "bytes": 19687
+    },
+    {
+     "path": "W1/L1/A1/07 - Moment 5 - man.pdf",
+     "thumb": "thumbs/W1/L1/A1/07 - Moment 5 - man.jpg",
+     "activity": "Two Things Inside One Man",
+     "label": "“a man who could sympathise with me”",
+     "bytes": 20331
+    },
+    {
+     "path": "W1/L1/A1/08 - Moment 6 - I.pdf",
+     "thumb": "thumbs/W1/L1/A1/08 - Moment 6 - I.jpg",
+     "activity": "Two Things Inside One Man",
+     "label": "“I preferred glory”",
+     "bytes": 19625
+    },
+    {
+     "path": "W1/L1/A1/09 - Moment 7 - no will.pdf",
+     "thumb": "thumbs/W1/L1/A1/09 - Moment 7 - no will.jpg",
+     "activity": "Two Things Inside One Man",
+     "label": "“no one will endeavour to sustain me in dejection”",
+     "bytes": 20513
+    },
+    {
+     "path": "W1/L1/A1/10 - Moment 8 - land.pdf",
+     "thumb": "thumbs/W1/L1/A1/10 - Moment 8 - land.jpg",
+     "activity": "Two Things Inside One Man",
+     "label": "“a land never before imprinted by the foot of man”",
+     "bytes": 20008
+    },
+    {
+     "path": "W1/L1/A2/01 - Sign - Who writes.pdf",
+     "thumb": "thumbs/W1/L1/A2/01 - Sign - Who writes.jpg",
+     "activity": "Letters Inside Letters",
+     "label": "Who writes",
+     "bytes": 16649
+    },
+    {
+     "path": "W1/L1/A2/02 - Sign - Who reads.pdf",
+     "thumb": "thumbs/W1/L1/A2/02 - Sign - Who reads.jpg",
+     "activity": "Letters Inside Letters",
+     "label": "Who reads",
+     "bytes": 15924
+    },
+    {
+     "path": "W1/L1/A2/03 - Moment 1 - will.pdf",
+     "thumb": "thumbs/W1/L1/A2/03 - Moment 1 - will.jpg",
+     "activity": "Letters Inside Letters",
+     "label": "Who will speak inside the letters",
+     "bytes": 17716
+    },
+    {
+     "path": "W1/L1/A2/04 - Moment 2 - Robert.pdf",
+     "thumb": "thumbs/W1/L1/A2/04 - Moment 2 - Robert.jpg",
+     "activity": "Letters Inside Letters",
+     "label": "Robert Walton",
+     "bytes": 16092
+    },
+    {
+     "path": "W1/L1/A2/05 - Moment 3 - stranger.pdf",
+     "thumb": "thumbs/W1/L1/A2/05 - Moment 3 - stranger.jpg",
+     "activity": "Letters Inside Letters",
+     "label": "the stranger from the ice",
+     "bytes": 17247
+    },
+    {
+     "path": "W1/L1/A2/06 - Moment 4 - Mrs.pdf",
+     "thumb": "thumbs/W1/L1/A2/06 - Moment 4 - Mrs.jpg",
+     "activity": "Letters Inside Letters",
+     "label": "Mrs. Saville, his sister",
+     "bytes": 17190
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-how-dangerous-is-knowledge.html",
+   "week": 1,
+   "lesson": 2,
+   "title": "How Dangerous Is Knowledge?",
+   "folder": "W1/L2",
+   "combined": {
+    "path": "W1/L2/Lesson 2 - all cards.pdf",
+    "bytes": 524141
+   },
+   "files": [
+    {
+     "path": "W1/L2/Pics/01 - A Look at the Apparatus.pdf",
+     "thumb": "thumbs/W1/L2/Pics/01 - A Look at the Apparatus.jpg",
+     "activity": "Pictures",
+     "label": "A Look at the Apparatus",
+     "bytes": 506205
+    },
+    {
+     "path": "W1/L2/A1/01 - Sign - What Victor gains.pdf",
+     "thumb": "thumbs/W1/L2/A1/01 - Sign - What Victor gains.jpg",
+     "activity": "What the Work Cost",
+     "label": "What Victor gains",
+     "bytes": 18539
+    },
+    {
+     "path": "W1/L2/A1/02 - Sign - What he lets go.pdf",
+     "thumb": "thumbs/W1/L2/A1/02 - Sign - What he lets go.jpg",
+     "activity": "What the Work Cost",
+     "label": "What he lets go",
+     "bytes": 17715
+    },
+    {
+     "path": "W1/L2/A1/03 - Moment 1 - My cheek.pdf",
+     "thumb": "thumbs/W1/L2/A1/03 - Moment 1 - My cheek.jpg",
+     "activity": "What the Work Cost",
+     "label": "“My cheek had grown pale with study”",
+     "bytes": 21203
+    },
+    {
+     "path": "W1/L2/A1/04 - Moment 2 - cause.pdf",
+     "thumb": "thumbs/W1/L2/A1/04 - Moment 2 - cause.jpg",
+     "activity": "What the Work Cost",
+     "label": "“the cause of generation and life”",
+     "bytes": 20220
+    },
+    {
+     "path": "W1/L2/A1/05 - Moment 3 - insensib.pdf",
+     "thumb": "thumbs/W1/L2/A1/05 - Moment 3 - insensib.jpg",
+     "activity": "What the Work Cost",
+     "label": "“insensible to the charms of nature”",
+     "bytes": 21058
+    },
+    {
+     "path": "W1/L2/A1/06 - Moment 4 - animatio.pdf",
+     "thumb": "thumbs/W1/L2/A1/06 - Moment 4 - animatio.jpg",
+     "activity": "What the Work Cost",
+     "label": "“animation upon lifeless matter”",
+     "bytes": 21113
+    },
+    {
+     "path": "W1/L2/A1/07 - Moment 5 - forget.pdf",
+     "thumb": "thumbs/W1/L2/A1/07 - Moment 5 - forget.jpg",
+     "activity": "What the Work Cost",
+     "label": "“forget those friends”",
+     "bytes": 20209
+    },
+    {
+     "path": "W1/L2/A1/08 - Moment 6 - great.pdf",
+     "thumb": "thumbs/W1/L2/A1/08 - Moment 6 - great.jpg",
+     "activity": "What the Work Cost",
+     "label": "“great esteem and admiration”",
+     "bytes": 20405
+    },
+    {
+     "path": "W1/L2/A1/09 - Moment 7 - I.pdf",
+     "thumb": "thumbs/W1/L2/A1/09 - Moment 7 - I.jpg",
+     "activity": "What the Work Cost",
+     "label": "“I shunned my fellow creatures”",
+     "bytes": 20469
+    },
+    {
+     "path": "W1/L2/A1/10 - Moment 8 - now.pdf",
+     "thumb": "thumbs/W1/L2/A1/10 - Moment 8 - now.jpg",
+     "activity": "What the Work Cost",
+     "label": "“now within my grasp”",
+     "bytes": 20814
+    },
+    {
+     "path": "W1/L2/A2/01 - Moment 1 - Victor.pdf",
+     "thumb": "thumbs/W1/L2/A2/01 - Moment 1 - Victor.jpg",
+     "activity": "Walton Beside Victor",
+     "label": "Victor: “pour a torrent of light into our dark world”",
+     "bytes": 22458
+    },
+    {
+     "path": "W1/L2/A2/02 - Moment 2 - Victor I.pdf",
+     "thumb": "thumbs/W1/L2/A2/02 - Moment 2 - Victor I.jpg",
+     "activity": "Walton Beside Victor",
+     "label": "Victor: “I read with ardour those works”",
+     "bytes": 21764
+    },
+    {
+     "path": "W1/L2/A2/03 - Moment 3 - Victor.pdf",
+     "thumb": "thumbs/W1/L2/A2/03 - Moment 3 - Victor.jpg",
+     "activity": "Walton Beside Victor",
+     "label": "Victor: “so completely as I should deserve theirs”",
+     "bytes": 22469
+    },
+    {
+     "path": "W1/L2/A2/04 - Moment 4 - Victor.pdf",
+     "thumb": "thumbs/W1/L2/A2/04 - Moment 4 - Victor.jpg",
+     "activity": "Walton Beside Victor",
+     "label": "Victor: “forced to spend days and nights in vaults”",
+     "bytes": 22279
+    },
+    {
+     "path": "W1/L2/A2/05 - Moment 5 - I have.pdf",
+     "thumb": "thumbs/W1/L2/A2/05 - Moment 5 - I have.jpg",
+     "activity": "Walton Beside Victor",
+     "label": "“I have read with ardour the accounts”",
+     "bytes": 21372
+    },
+    {
+     "path": "W1/L2/A2/06 - Moment 6 - These.pdf",
+     "thumb": "thumbs/W1/L2/A2/06 - Moment 6 - These.jpg",
+     "activity": "Walton Beside Victor",
+     "label": "“These volumes were my study day and night”",
+     "bytes": 21545
+    },
+    {
+     "path": "W1/L2/A2/07 - Moment 7 - inestima.pdf",
+     "thumb": "thumbs/W1/L2/A2/07 - Moment 7 - inestima.jpg",
+     "activity": "Walton Beside Victor",
+     "label": "“the inestimable benefit which I shall confer on all mankind”",
+     "bytes": 22642
+    },
+    {
+     "path": "W1/L2/A2/08 - Moment 8 - do I not.pdf",
+     "thumb": "thumbs/W1/L2/A2/08 - Moment 8 - do I not.jpg",
+     "activity": "Walton Beside Victor",
+     "label": "“do I not deserve to accomplish some great purpose?”",
+     "bytes": 22254
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-the-creator-runs.html",
+   "week": 1,
+   "lesson": 4,
+   "title": "The Creator Runs",
+   "folder": "W1/L4",
+   "combined": {
+    "path": "W1/L4/Lesson 4 - all cards.pdf",
+    "bytes": 758520
+   },
+   "files": [
+    {
+     "path": "W1/L4/Pics/01 - What the Artist Saw.pdf",
+     "thumb": "thumbs/W1/L4/Pics/01 - What the Artist Saw.jpg",
+     "activity": "Pictures",
+     "label": "What the Artist Saw",
+     "bytes": 747336
+    },
+    {
+     "path": "W1/L4/A1/01 - Sign - In the book.pdf",
+     "thumb": "thumbs/W1/L4/A1/01 - Sign - In the book.jpg",
+     "activity": "Book or Film?",
+     "label": "In the book",
+     "bytes": 16374
+    },
+    {
+     "path": "W1/L4/A1/02 - Sign - Not in the book.pdf",
+     "thumb": "thumbs/W1/L4/A1/02 - Sign - Not in the book.jpg",
+     "activity": "Book or Film?",
+     "label": "Not in the book",
+     "bytes": 16930
+    },
+    {
+     "path": "W1/L4/A1/03 - Moment 1 - Lightnin.pdf",
+     "thumb": "thumbs/W1/L4/A1/03 - Moment 1 - Lightnin.jpg",
+     "activity": "Book or Film?",
+     "label": "Lightning at a watchtower brings the body to life",
+     "bytes": 18379
+    },
+    {
+     "path": "W1/L4/A1/04 - Moment 2 - assistan.pdf",
+     "thumb": "thumbs/W1/L4/A1/04 - Moment 2 - assistan.jpg",
+     "activity": "Book or Film?",
+     "label": "An assistant named Fritz helps with the work",
+     "bytes": 18497
+    },
+    {
+     "path": "W1/L4/A1/05 - Moment 3 - eye.pdf",
+     "thumb": "thumbs/W1/L4/A1/05 - Moment 3 - eye.jpg",
+     "activity": "Book or Film?",
+     "label": "The eye opens while a candle burns low",
+     "bytes": 17970
+    },
+    {
+     "path": "W1/L4/Walk/01 - Moment 1 - Candle.pdf",
+     "thumb": "thumbs/W1/L4/Walk/01 - Moment 1 - Candle.jpg",
+     "activity": "The Rooms",
+     "label": "It was already one in the morning; the rain pattered dismally against the panes, and my candle was nearly burnt out, when, by the glimmer of the half-extinguished light, I saw the dull yellow eye of the creature open; it breathed hard, and a convulsive motion agitated its limbs.",
+     "bytes": 22562
+    },
+    {
+     "path": "W1/L4/Walk/02 - Moment 2 - Door.pdf",
+     "thumb": "thumbs/W1/L4/Walk/02 - Moment 2 - Door.jpg",
+     "activity": "The Rooms",
+     "label": "but now that I had finished, the beauty of the dream vanished, and breathless horror and disgust filled my heart. Unable to endure the aspect of the being I had created, I rushed out of the room and continued a long time traversing my bed-chamber, unable to compose my mind to sleep.",
+     "bytes": 22502
+    },
+    {
+     "path": "W1/L4/Walk/03 - Moment 3 - Bed.pdf",
+     "thumb": "thumbs/W1/L4/Walk/03 - Moment 3 - Bed.jpg",
+     "activity": "The Rooms",
+     "label": "I started from my sleep with horror; a cold dew covered my forehead, my teeth chattered, and every limb became convulsed; when, by the dim and yellow light of the moon, as it forced its way through the window shutters, I beheld the wretch—the miserable monster whom I had created. He held up the curtain of the bed; and his eyes, if eyes they may be called, were fixed on me. His jaws opened, and he muttered some inarticulate sounds, while a grin wrinkled his cheeks. He might have spoken, but I did not hear; one hand was stretched out, seemingly to detain me, but I escaped and rushed downstairs.",
+     "bytes": 23856
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-the-murderer.html",
+   "week": 2,
+   "lesson": 1,
+   "title": "The Murderer",
+   "folder": "W2/L1",
+   "combined": {
+    "path": "W2/L1/Lesson 1 - all cards.pdf",
+    "bytes": 148279
+   },
+   "files": [
+    {
+     "path": "W2/L1/Pics/01 - The Mountain He Names.pdf",
+     "thumb": "thumbs/W2/L1/Pics/01 - The Mountain He Names.jpg",
+     "activity": "Pictures",
+     "label": "The Mountain He Names",
+     "bytes": 139273
+    },
+    {
+     "path": "W2/L1/A1/01 - Sign - What he sees.pdf",
+     "thumb": "thumbs/W2/L1/A1/01 - Sign - What he sees.jpg",
+     "activity": "What He Sees, What He Decides",
+     "label": "What he sees",
+     "bytes": 15772
+    },
+    {
+     "path": "W2/L1/A1/02 - Sign - What he decides.pdf",
+     "thumb": "thumbs/W2/L1/A1/02 - Sign - What he decides.jpg",
+     "activity": "What He Sees, What He Decides",
+     "label": "What he decides",
+     "bytes": 16296
+    },
+    {
+     "path": "W2/L1/A1/03 - Moment 1 - figure.pdf",
+     "thumb": "thumbs/W2/L1/A1/03 - Moment 1 - figure.jpg",
+     "activity": "What He Sees, What He Decides",
+     "label": "“a figure which stole from behind a clump of trees”",
+     "bytes": 20499
+    },
+    {
+     "path": "W2/L1/A1/04 - Moment 2 - murderer.pdf",
+     "thumb": "thumbs/W2/L1/A1/04 - Moment 2 - murderer.jpg",
+     "activity": "What He Sees, What He Decides",
+     "label": "“He was the murderer!”",
+     "bytes": 18831
+    },
+    {
+     "path": "W2/L1/A1/05 - Moment 3 - its.pdf",
+     "thumb": "thumbs/W2/L1/A1/05 - Moment 3 - its.jpg",
+     "activity": "What He Sees, What He Decides",
+     "label": "“its gigantic stature”",
+     "bytes": 18489
+    },
+    {
+     "path": "W2/L1/A1/06 - Moment 4 - irresist.pdf",
+     "thumb": "thumbs/W2/L1/A1/06 - Moment 4 - irresist.jpg",
+     "activity": "What He Sees, What He Decides",
+     "label": "“an irresistible proof of the fact”",
+     "bytes": 19018
+    },
+    {
+     "path": "W2/L1/A1/07 - Moment 5 - hanging.pdf",
+     "thumb": "thumbs/W2/L1/A1/07 - Moment 5 - hanging.jpg",
+     "activity": "What He Sees, What He Decides",
+     "label": "“hanging among the rocks”",
+     "bytes": 19402
+    },
+    {
+     "path": "W2/L1/A1/08 - Moment 6 - Nothing.pdf",
+     "thumb": "thumbs/W2/L1/A1/08 - Moment 6 - Nothing.jpg",
+     "activity": "What He Sees, What He Decides",
+     "label": "“Nothing in human shape could have destroyed that fair child.”",
+     "bytes": 20264
+    },
+    {
+     "path": "W2/L1/A1/09 - Moment 7 - figure.pdf",
+     "thumb": "thumbs/W2/L1/A1/09 - Moment 7 - figure.jpg",
+     "activity": "What He Sees, What He Decides",
+     "label": "“The figure passed me quickly”",
+     "bytes": 20464
+    },
+    {
+     "path": "W2/L1/A1/10 - Moment 8 - had not.pdf",
+     "thumb": "thumbs/W2/L1/A1/10 - Moment 8 - had not.jpg",
+     "activity": "What He Sees, What He Decides",
+     "label": "“had he not murdered my brother?”",
+     "bytes": 18500
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-justine.html",
+   "week": 2,
+   "lesson": 2,
+   "title": "Justine",
+   "folder": "W2/L2",
+   "combined": {
+    "path": "W2/L2/Lesson 2 - all cards.pdf",
+    "bytes": 217965
+   },
+   "files": [
+    {
+     "path": "W2/L2/Pics/01 - A Picture in a Pocket.pdf",
+     "thumb": "thumbs/W2/L2/Pics/01 - A Picture in a Pocket.jpg",
+     "activity": "Pictures",
+     "label": "A Picture in a Pocket",
+     "bytes": 205224
+    },
+    {
+     "path": "W2/L2/A1/01 - Sign - Counts against her.pdf",
+     "thumb": "thumbs/W2/L2/A1/01 - Sign - Counts against her.jpg",
+     "activity": "For and Against",
+     "label": "Counts against her",
+     "bytes": 16581
+    },
+    {
+     "path": "W2/L2/A1/02 - Sign - Speaks for her.pdf",
+     "thumb": "thumbs/W2/L2/A1/02 - Sign - Speaks for her.jpg",
+     "activity": "For and Against",
+     "label": "Speaks for her",
+     "bytes": 17224
+    },
+    {
+     "path": "W2/L2/A1/03 - Moment 1 - whole.pdf",
+     "thumb": "thumbs/W2/L2/A1/03 - Moment 1 - whole.jpg",
+     "activity": "For and Against",
+     "label": "“out the whole of the night”",
+     "bytes": 19714
+    },
+    {
+     "path": "W2/L2/A1/04 - Moment 2 - house.pdf",
+     "thumb": "thumbs/W2/L2/A1/04 - Moment 2 - house.jpg",
+     "activity": "For and Against",
+     "label": "“at the house of an aunt at Chêne”",
+     "bytes": 19034
+    },
+    {
+     "path": "W2/L2/A1/05 - Moment 3 - perceive.pdf",
+     "thumb": "thumbs/W2/L2/A1/05 - Moment 3 - perceive.jpg",
+     "activity": "For and Against",
+     "label": "“perceived by a market-woman”",
+     "bytes": 20991
+    },
+    {
+     "path": "W2/L2/A1/06 - Moment 4 - passed.pdf",
+     "thumb": "thumbs/W2/L2/A1/06 - Moment 4 - passed.jpg",
+     "activity": "For and Against",
+     "label": "“passed several hours in looking for him”",
+     "bytes": 20826
+    },
+    {
+     "path": "W2/L2/A1/07 - Moment 5 - kept bed.pdf",
+     "thumb": "thumbs/W2/L2/A1/07 - Moment 5 - kept bed.jpg",
+     "activity": "For and Against",
+     "label": "“kept her bed for several days”",
+     "bytes": 20143
+    },
+    {
+     "path": "W2/L2/A1/08 - Moment 6 - gates.pdf",
+     "thumb": "thumbs/W2/L2/A1/08 - Moment 6 - gates.jpg",
+     "activity": "For and Against",
+     "label": "“the gates of Geneva were shut”",
+     "bytes": 19982
+    },
+    {
+     "path": "W2/L2/A1/09 - Moment 7 - found.pdf",
+     "thumb": "thumbs/W2/L2/A1/09 - Moment 7 - found.jpg",
+     "activity": "For and Against",
+     "label": "“found in her pocket”",
+     "bytes": 19532
+    },
+    {
+     "path": "W2/L2/A1/10 - Moment 8 - they.pdf",
+     "thumb": "thumbs/W2/L2/A1/10 - Moment 8 - they.jpg",
+     "activity": "For and Against",
+     "label": "“they spoke well of her”",
+     "bytes": 20063
+    },
+    {
+     "path": "W2/L2/A2/01 - Moment 1 - I had.pdf",
+     "thumb": "thumbs/W2/L2/A2/01 - Moment 1 - I had.jpg",
+     "activity": "How a Confession Happens",
+     "label": "“I had none to support me”",
+     "bytes": 19761
+    },
+    {
+     "path": "W2/L2/A2/02 - Moment 2 - my.pdf",
+     "thumb": "thumbs/W2/L2/A2/02 - Moment 2 - my.jpg",
+     "activity": "How a Confession Happens",
+     "label": "“my confessor has besieged me”",
+     "bytes": 20482
+    },
+    {
+     "path": "W2/L2/A2/03 - Moment 3 - I.pdf",
+     "thumb": "thumbs/W2/L2/A2/03 - Moment 3 - I.jpg",
+     "activity": "How a Confession Happens",
+     "label": "“I subscribed to a lie”",
+     "bytes": 19220
+    },
+    {
+     "path": "W2/L2/A2/04 - Moment 4 - I almost.pdf",
+     "thumb": "thumbs/W2/L2/A2/04 - Moment 4 - I almost.jpg",
+     "activity": "How a Confession Happens",
+     "label": "“I almost began to think that I was the monster”",
+     "bytes": 21191
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson3-i-know-the-murderer.html",
+   "week": 2,
+   "lesson": 3,
+   "title": "I Know the Murderer",
+   "folder": "W2/L3",
+   "combined": {
+    "path": "W2/L3/Lesson 3 - all cards.pdf",
+    "bytes": 1066533
+   },
+   "files": [
+    {
+     "path": "W2/L3/Pics/01 - Primary or Secondary.pdf",
+     "thumb": "thumbs/W2/L3/Pics/01 - Primary or Secondary.jpg",
+     "activity": "Pictures",
+     "label": "Primary or Secondary?",
+     "bytes": 161948
+    },
+    {
+     "path": "W2/L3/Pics/02 - Primary or Secondary.pdf",
+     "thumb": "thumbs/W2/L3/Pics/02 - Primary or Secondary.jpg",
+     "activity": "Pictures",
+     "label": "Primary or Secondary?",
+     "bytes": 439150
+    },
+    {
+     "path": "W2/L3/Pics/03 - Primary or Secondary.pdf",
+     "thumb": "thumbs/W2/L3/Pics/03 - Primary or Secondary.jpg",
+     "activity": "Pictures",
+     "label": "Primary or Secondary?",
+     "bytes": 507669
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-i-ought-to-be-thy-adam.html",
+   "week": 2,
+   "lesson": 4,
+   "title": "I Ought to Be Thy Adam",
+   "folder": "W2/L4",
+   "combined": {
+    "path": "W2/L4/Lesson 4 - all cards.pdf",
+    "bytes": 319689
+   },
+   "files": [
+    {
+     "path": "W2/L4/Pics/01 - The Ice in Turner's Eyes.pdf",
+     "thumb": "thumbs/W2/L4/Pics/01 - The Ice in Turner's Eyes.jpg",
+     "activity": "Pictures",
+     "label": "The Ice in Turner’s Eyes",
+     "bytes": 299600
+    },
+    {
+     "path": "W2/L4/A1/01 - Sign - He asks.pdf",
+     "thumb": "thumbs/W2/L4/A1/01 - Sign - He asks.jpg",
+     "activity": "His Case",
+     "label": "He asks",
+     "bytes": 16868
+    },
+    {
+     "path": "W2/L4/A1/02 - Sign - He offers.pdf",
+     "thumb": "thumbs/W2/L4/A1/02 - Sign - He offers.jpg",
+     "activity": "His Case",
+     "label": "He offers",
+     "bytes": 16696
+    },
+    {
+     "path": "W2/L4/A1/03 - Sign - He warns.pdf",
+     "thumb": "thumbs/W2/L4/A1/03 - Sign - He warns.jpg",
+     "activity": "His Case",
+     "label": "He warns",
+     "bytes": 16939
+    },
+    {
+     "path": "W2/L4/A1/04 - Moment 1 - I will.pdf",
+     "thumb": "thumbs/W2/L4/A1/04 - Moment 1 - I will.jpg",
+     "activity": "His Case",
+     "label": "“I will be even mild and docile”",
+     "bytes": 19258
+    },
+    {
+     "path": "W2/L4/A1/05 - Moment 2 - Make me.pdf",
+     "thumb": "thumbs/W2/L4/A1/05 - Moment 2 - Make me.jpg",
+     "activity": "His Case",
+     "label": "“Make me happy”",
+     "bytes": 19150
+    },
+    {
+     "path": "W2/L4/A1/06 - Moment 3 - I will.pdf",
+     "thumb": "thumbs/W2/L4/A1/06 - Moment 3 - I will.jpg",
+     "activity": "His Case",
+     "label": "“I will glut the maw of death”",
+     "bytes": 18942
+    },
+    {
+     "path": "W2/L4/A1/07 - Moment 4 - perform.pdf",
+     "thumb": "thumbs/W2/L4/A1/07 - Moment 4 - perform.jpg",
+     "activity": "His Case",
+     "label": "“perform thy part”",
+     "bytes": 18576
+    },
+    {
+     "path": "W2/L4/A1/08 - Moment 5 - lead.pdf",
+     "thumb": "thumbs/W2/L4/A1/08 - Moment 5 - lead.jpg",
+     "activity": "His Case",
+     "label": "“lead a harmless life”",
+     "bytes": 18805
+    },
+    {
+     "path": "W2/L4/A1/09 - Moment 6 - become.pdf",
+     "thumb": "thumbs/W2/L4/A1/09 - Moment 6 - become.jpg",
+     "activity": "His Case",
+     "label": "“become the scourge of your fellow creatures”",
+     "bytes": 19423
+    },
+    {
+     "path": "W2/L4/A1/10 - Moment 7 - Listen.pdf",
+     "thumb": "thumbs/W2/L4/A1/10 - Moment 7 - Listen.jpg",
+     "activity": "His Case",
+     "label": "“Listen to my tale”",
+     "bytes": 18743
+    },
+    {
+     "path": "W2/L4/A1/11 - Moment 8 - I shall.pdf",
+     "thumb": "thumbs/W2/L4/A1/11 - Moment 8 - I shall.jpg",
+     "activity": "His Case",
+     "label": "“I shall again be virtuous”",
+     "bytes": 19127
+    },
+    {
+     "path": "W2/L4/A1/12 - Moment 9 - I will.pdf",
+     "thumb": "thumbs/W2/L4/A1/12 - Moment 9 - I will.jpg",
+     "activity": "His Case",
+     "label": "“I will keep no terms with my enemies”",
+     "bytes": 19894
+    },
+    {
+     "path": "W2/L4/Walk/01 - Moment 1 - Rock.pdf",
+     "thumb": "thumbs/W2/L4/Walk/01 - Moment 1 - Rock.jpg",
+     "activity": "The Sea of Ice",
+     "label": "It was nearly noon when I arrived at the top of the ascent. For some time I sat upon the rock that overlooks the sea of ice. A mist covered both that and the surrounding mountains. Presently a breeze dissipated the cloud, and I descended upon the glacier.",
+     "bytes": 23241
+    },
+    {
+     "path": "W2/L4/Walk/02 - Moment 2 - Ice.pdf",
+     "thumb": "thumbs/W2/L4/Walk/02 - Moment 2 - Ice.jpg",
+     "activity": "The Sea of Ice",
+     "label": "The surface is very uneven, rising like the waves of a troubled sea, descending low, and interspersed by rifts that sink deep. The field of ice is almost a league in width, but I spent nearly two hours in crossing it.",
+     "bytes": 22249
+    },
+    {
+     "path": "W2/L4/Walk/03 - Moment 3 - Recess.pdf",
+     "thumb": "thumbs/W2/L4/Walk/03 - Moment 3 - Recess.jpg",
+     "activity": "The Sea of Ice",
+     "label": "From the side where I now stood Montanvert was exactly opposite, at the distance of a league; and above it rose Mont Blanc, in awful majesty. I remained in a recess of the rock, gazing on this wonderful and stupendous scene. The sea, or rather the vast river of ice, wound among its dependent mountains, whose aerial summits hung over its recesses. Their icy and glittering peaks shone in the sunlight over the clouds. My heart, which was before sorrowful, now swelled with something like joy",
+     "bytes": 24786
+    },
+    {
+     "path": "W2/L4/Walk/04 - Moment 4 - Crevices.pdf",
+     "thumb": "thumbs/W2/L4/Walk/04 - Moment 4 - Crevices.jpg",
+     "activity": "The Sea of Ice",
+     "label": "As I said this I suddenly beheld the figure of a man, at some distance, advancing towards me with superhuman speed. He bounded over the crevices in the ice, among which I had walked with caution; his stature, also, as he approached, seemed to exceed that of man. I was troubled; a mist came over my eyes, and I felt a faintness seize me, but I was quickly restored by the cold gale of the mountains. I perceived, as the shape came nearer (sight tremendous and abhorred!) that it was the wretch whom I had created.",
+     "bytes": 23685
+    },
+    {
+     "path": "W2/L4/Walk/05 - Moment 5 - Plea.pdf",
+     "thumb": "thumbs/W2/L4/Walk/05 - Moment 5 - Plea.jpg",
+     "activity": "The Sea of Ice",
+     "label": "Oh, Frankenstein, be not equitable to every other and trample upon me alone, to whom thy justice, and even thy clemency and affection, is most due. Remember that I am thy creature; I ought to be thy Adam, but I am rather the fallen angel, whom thou drivest from joy for no misdeed. Everywhere I see bliss, from which I alone am irrevocably excluded. I was benevolent and good; misery made me a fiend. Make me happy, and I shall again be virtuous.",
+     "bytes": 24977
+    },
+    {
+     "path": "W2/L4/Walk/06 - Moment 6 - Hut.pdf",
+     "thumb": "thumbs/W2/L4/Walk/06 - Moment 6 - Hut.jpg",
+     "activity": "The Sea of Ice",
+     "label": "As he said this he led the way across the ice; I followed. My heart was full, and I did not answer him, but as I proceeded, I weighed the various arguments that he had used and determined at least to listen to his tale. I was partly urged by curiosity, and compassion confirmed my resolution. I had hitherto supposed him to be the murderer of my brother, and I eagerly sought a confirmation or denial of this opinion.",
+     "bytes": 22669
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-the-good-spirit.html",
+   "week": 3,
+   "lesson": 1,
+   "title": "The Good Spirit",
+   "folder": "W3/L1",
+   "combined": {
+    "path": "W3/L1/Lesson 1 - all cards.pdf",
+    "bytes": 483142
+   },
+   "files": [
+    {
+     "path": "W3/L1/Pics/01 - A Lesson Face to Face.pdf",
+     "thumb": "thumbs/W3/L1/Pics/01 - A Lesson Face to Face.jpg",
+     "activity": "Pictures",
+     "label": "A Lesson Face to Face",
+     "bytes": 467145
+    },
+    {
+     "path": "W3/L1/A1/01 - Sign - Alone, through his senses.pdf",
+     "thumb": "thumbs/W3/L1/A1/01 - Sign - Alone, through his senses.jpg",
+     "activity": "Two Kinds of Learning",
+     "label": "Alone, through his senses",
+     "bytes": 18635
+    },
+    {
+     "path": "W3/L1/A1/02 - Sign - By watching the family.pdf",
+     "thumb": "thumbs/W3/L1/A1/02 - Sign - By watching the family.jpg",
+     "activity": "Two Kinds of Learning",
+     "label": "By watching the family",
+     "bytes": 20438
+    },
+    {
+     "path": "W3/L1/A1/03 - Moment 1 - I.pdf",
+     "thumb": "thumbs/W3/L1/A1/03 - Moment 1 - I.jpg",
+     "activity": "Two Kinds of Learning",
+     "label": "“I distinguished the insect from the herb”",
+     "bytes": 21439
+    },
+    {
+     "path": "W3/L1/A1/04 - Moment 2 - words.pdf",
+     "thumb": "thumbs/W3/L1/A1/04 - Moment 2 - words.jpg",
+     "activity": "Two Kinds of Learning",
+     "label": "“the words they spoke sometimes produced pleasure or pain”",
+     "bytes": 21586
+    },
+    {
+     "path": "W3/L1/A1/05 - Moment 3 - I thrust.pdf",
+     "thumb": "thumbs/W3/L1/A1/05 - Moment 3 - I thrust.jpg",
+     "activity": "Two Kinds of Learning",
+     "label": "“I thrust my hand into the live embers”",
+     "bytes": 20935
+    },
+    {
+     "path": "W3/L1/A1/06 - Moment 4 - names.pdf",
+     "thumb": "thumbs/W3/L1/A1/06 - Moment 4 - names.jpg",
+     "activity": "Two Kinds of Learning",
+     "label": "“the names of the cottagers themselves”",
+     "bytes": 21666
+    },
+    {
+     "path": "W3/L1/A1/07 - Moment 5 - bright.pdf",
+     "thumb": "thumbs/W3/L1/A1/07 - Moment 5 - bright.jpg",
+     "activity": "Two Kinds of Learning",
+     "label": "“the bright moon”",
+     "bytes": 20764
+    },
+    {
+     "path": "W3/L1/A1/08 - Moment 6 - found.pdf",
+     "thumb": "thumbs/W3/L1/A1/08 - Moment 6 - found.jpg",
+     "activity": "Two Kinds of Learning",
+     "label": "“he found on the paper signs for speech”",
+     "bytes": 20916
+    },
+    {
+     "path": "W3/L1/A1/09 - Moment 7 - sparrow.pdf",
+     "thumb": "thumbs/W3/L1/A1/09 - Moment 7 - sparrow.jpg",
+     "activity": "Two Kinds of Learning",
+     "label": "“the sparrow uttered none but harsh notes”",
+     "bytes": 20683
+    },
+    {
+     "path": "W3/L1/A1/10 - Moment 8 - science.pdf",
+     "thumb": "thumbs/W3/L1/A1/10 - Moment 8 - science.jpg",
+     "activity": "Two Kinds of Learning",
+     "label": "“the science of letters as it was taught to the stranger”",
+     "bytes": 21622
+    },
+    {
+     "path": "W3/L1/A2/01 - Sign - Takes for himself.pdf",
+     "thumb": "thumbs/W3/L1/A2/01 - Sign - Takes for himself.jpg",
+     "activity": "The Invisible Hand",
+     "label": "Takes for himself",
+     "bytes": 18384
+    },
+    {
+     "path": "W3/L1/A2/02 - Moment 1 - Gives.pdf",
+     "thumb": "thumbs/W3/L1/A2/02 - Moment 1 - Gives.jpg",
+     "activity": "The Invisible Hand",
+     "label": "Gives to them, or gives up for them",
+     "bytes": 18746
+    },
+    {
+     "path": "W3/L1/A2/03 - Moment 2 - brought.pdf",
+     "thumb": "thumbs/W3/L1/A2/03 - Moment 2 - brought.jpg",
+     "activity": "The Invisible Hand",
+     "label": "“brought home firing sufficient for the consumption of several days”",
+     "bytes": 21258
+    },
+    {
+     "path": "W3/L1/A2/04 - Moment 3 - steal.pdf",
+     "thumb": "thumbs/W3/L1/A2/04 - Moment 3 - steal.jpg",
+     "activity": "The Invisible Hand",
+     "label": "“to steal a part of their store”",
+     "bytes": 19624
+    },
+    {
+     "path": "W3/L1/A2/05 - Moment 4 - I.pdf",
+     "thumb": "thumbs/W3/L1/A2/05 - Moment 4 - I.jpg",
+     "activity": "The Invisible Hand",
+     "label": "“I abstained and satisfied myself with berries”",
+     "bytes": 20967
+    },
+    {
+     "path": "W3/L1/A2/06 - Moment 5 - loaf.pdf",
+     "thumb": "thumbs/W3/L1/A2/06 - Moment 5 - loaf.jpg",
+     "activity": "The Invisible Hand",
+     "label": "“a loaf of coarse bread, which I purloined”",
+     "bytes": 20180
+    },
+    {
+     "path": "W3/L1/A2/07 - Moment 6 - I.pdf",
+     "thumb": "thumbs/W3/L1/A2/07 - Moment 6 - I.jpg",
+     "activity": "The Invisible Hand",
+     "label": "“I cleared their path from the snow”",
+     "bytes": 20635
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-reading-himself-in-a-book.html",
+   "week": 3,
+   "lesson": 2,
+   "title": "Reading Himself in a Book",
+   "folder": "W3/L2",
+   "combined": {
+    "path": "W3/L2/Lesson 2 - all cards.pdf",
+    "bytes": 386416
+   },
+   "files": [
+    {
+     "path": "W3/L2/Pics/01 - A Maker at Work.pdf",
+     "thumb": "thumbs/W3/L2/Pics/01 - A Maker at Work.jpg",
+     "activity": "Pictures",
+     "label": "A Maker at Work",
+     "bytes": 369184
+    },
+    {
+     "path": "W3/L2/A1/01 - Sign - Sorrows of Werter.pdf",
+     "thumb": "thumbs/W3/L2/A1/01 - Sign - Sorrows of Werter.jpg",
+     "activity": "What Each Book Gives",
+     "label": "Sorrows of Werter",
+     "bytes": 19579
+    },
+    {
+     "path": "W3/L2/A1/02 - Sign - Plutarch's Lives.pdf",
+     "thumb": "thumbs/W3/L2/A1/02 - Sign - Plutarch's Lives.jpg",
+     "activity": "What Each Book Gives",
+     "label": "Plutarch’s Lives",
+     "bytes": 20359
+    },
+    {
+     "path": "W3/L2/A1/03 - Sign - Paradise Lost.pdf",
+     "thumb": "thumbs/W3/L2/A1/03 - Sign - Paradise Lost.jpg",
+     "activity": "What Each Book Gives",
+     "label": "Paradise Lost",
+     "bytes": 19552
+    },
+    {
+     "path": "W3/L2/A1/04 - Moment 1 - speculat.pdf",
+     "thumb": "thumbs/W3/L2/A1/04 - Moment 1 - speculat.jpg",
+     "activity": "What Each Book Gives",
+     "label": "“speculation and astonishment”",
+     "bytes": 21860
+    },
+    {
+     "path": "W3/L2/A1/05 - Moment 2 - taught.pdf",
+     "thumb": "thumbs/W3/L2/A1/05 - Moment 2 - taught.jpg",
+     "activity": "What Each Book Gives",
+     "label": "“taught me high thoughts”",
+     "bytes": 21478
+    },
+    {
+     "path": "W3/L2/A1/06 - Moment 3 - true.pdf",
+     "thumb": "thumbs/W3/L2/A1/06 - Moment 3 - true.jpg",
+     "activity": "What Each Book Gives",
+     "label": "“as a true history”",
+     "bytes": 21471
+    },
+    {
+     "path": "W3/L2/A1/07 - Moment 4 - desponde.pdf",
+     "thumb": "thumbs/W3/L2/A1/07 - Moment 4 - desponde.jpg",
+     "activity": "What Each Book Gives",
+     "label": "“despondency and gloom”",
+     "bytes": 21846
+    },
+    {
+     "path": "W3/L2/A1/08 - Moment 5 - first.pdf",
+     "thumb": "thumbs/W3/L2/A1/08 - Moment 5 - first.jpg",
+     "activity": "What Each Book Gives",
+     "label": "“the first founders of the ancient republics”",
+     "bytes": 22207
+    },
+    {
+     "path": "W3/L2/A1/09 - Moment 6 - omnipote.pdf",
+     "thumb": "thumbs/W3/L2/A1/09 - Moment 6 - omnipote.jpg",
+     "activity": "What Each Book Gives",
+     "label": "“an omnipotent God warring with his creatures”",
+     "bytes": 22370
+    },
+    {
+     "path": "W3/L2/A2/01 - Sign - Like Adam.pdf",
+     "thumb": "thumbs/W3/L2/A2/01 - Sign - Like Adam.jpg",
+     "activity": "Adam or Satan?",
+     "label": "Like Adam",
+     "bytes": 18455
+    },
+    {
+     "path": "W3/L2/A2/02 - Sign - Unlike Adam.pdf",
+     "thumb": "thumbs/W3/L2/A2/02 - Sign - Unlike Adam.jpg",
+     "activity": "Adam or Satan?",
+     "label": "Unlike Adam",
+     "bytes": 18597
+    },
+    {
+     "path": "W3/L2/A2/03 - Sign - Like Satan.pdf",
+     "thumb": "thumbs/W3/L2/A2/03 - Sign - Like Satan.jpg",
+     "activity": "Adam or Satan?",
+     "label": "Like Satan",
+     "bytes": 18455
+    },
+    {
+     "path": "W3/L2/A2/04 - Moment 1 - united.pdf",
+     "thumb": "thumbs/W3/L2/A2/04 - Moment 1 - united.jpg",
+     "activity": "Adam or Satan?",
+     "label": "“united by no link to any other being in existence”",
+     "bytes": 21420
+    },
+    {
+     "path": "W3/L2/A2/05 - Moment 2 - had come.pdf",
+     "thumb": "thumbs/W3/L2/A2/05 - Moment 2 - had come.jpg",
+     "activity": "Adam or Satan?",
+     "label": "“had come forth from the hands of God a perfect creature”",
+     "bytes": 21355
+    },
+    {
+     "path": "W3/L2/A2/06 - Moment 3 - bitter.pdf",
+     "thumb": "thumbs/W3/L2/A2/06 - Moment 3 - bitter.jpg",
+     "activity": "Adam or Satan?",
+     "label": "“the bitter gall of envy rose within me”",
+     "bytes": 21702
+    },
+    {
+     "path": "W3/L2/A2/07 - Moment 4 - guarded.pdf",
+     "thumb": "thumbs/W3/L2/A2/07 - Moment 4 - guarded.jpg",
+     "activity": "Adam or Satan?",
+     "label": "“guarded by the especial care of his Creator”",
+     "bytes": 21327
+    },
+    {
+     "path": "W3/L2/A2/08 - Moment 5 - when I.pdf",
+     "thumb": "thumbs/W3/L2/A2/08 - Moment 5 - when I.jpg",
+     "activity": "Adam or Satan?",
+     "label": "“when I viewed the bliss of my protectors”",
+     "bytes": 22322
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson3-who-made-the-monster.html",
+   "week": 3,
+   "lesson": 3,
+   "title": "Who Made the Monster?",
+   "folder": "W3/L3",
+   "combined": {
+    "path": "W3/L3/Lesson 3 - all cards.pdf",
+    "bytes": 259015
+   },
+   "files": [
+    {
+     "path": "W3/L3/Pics/01 - The Plea on the Ice.pdf",
+     "thumb": "thumbs/W3/L3/Pics/01 - The Plea on the Ice.jpg",
+     "activity": "Pictures",
+     "label": "The Plea on the Ice",
+     "bytes": 250474
+    },
+    {
+     "path": "W3/L3/A1/01 - Sign - Point.pdf",
+     "thumb": "thumbs/W3/L3/A1/01 - Sign - Point.jpg",
+     "activity": "Name the Job",
+     "label": "Point",
+     "bytes": 16711
+    },
+    {
+     "path": "W3/L3/A1/02 - Sign - Pair.pdf",
+     "thumb": "thumbs/W3/L3/A1/02 - Sign - Pair.jpg",
+     "activity": "Name the Job",
+     "label": "Pair",
+     "bytes": 16708
+    },
+    {
+     "path": "W3/L3/A1/03 - Sign - Break.pdf",
+     "thumb": "thumbs/W3/L3/A1/03 - Sign - Break.jpg",
+     "activity": "Name the Job",
+     "label": "Break",
+     "bytes": 16654
+    },
+    {
+     "path": "W3/L3/A1/04 - Moment 1 - necessit.pdf",
+     "thumb": "thumbs/W3/L3/A1/04 - Moment 1 - necessit.jpg",
+     "activity": "Name the Job",
+     "label": "“it was a necessity, a passion—remembering what she had suffered, and how she had been relieved—for her to act in her turn the guardian angel to the afflicted”",
+     "bytes": 21955
+    },
+    {
+     "path": "W3/L3/A1/05 - Moment 2 - I had.pdf",
+     "thumb": "thumbs/W3/L3/A1/05 - Moment 2 - I had.jpg",
+     "activity": "Name the Job",
+     "label": "“I had admired the perfect forms of my cottagers—their grace, beauty, and delicate complexions”",
+     "bytes": 22123
+    },
+    {
+     "path": "W3/L3/A1/06 - Moment 3 - Clervalc.pdf",
+     "thumb": "thumbs/W3/L3/A1/06 - Moment 3 - Clervalc.jpg",
+     "activity": "Name the Job",
+     "label": "“And Clerval—could aught ill entrench on the noble spirit of Clerval?”",
+     "bytes": 21009
+    },
+    {
+     "path": "W3/L3/A1/07 - Moment 4 - solitude.pdf",
+     "thumb": "thumbs/W3/L3/A1/07 - Moment 4 - solitude.jpg",
+     "activity": "Name the Job",
+     "label": "“solitude was my only consolation—deep, dark, deathlike solitude”",
+     "bytes": 21111
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson4-rejected.html",
+   "week": 3,
+   "lesson": 4,
+   "title": "Rejected",
+   "folder": "W3/L4",
+   "combined": {
+    "path": "W3/L4/Lesson 4 - all cards.pdf",
+    "bytes": 576563
+   },
+   "files": [
+    {
+     "path": "W3/L4/Pics/01 - A Cottage and a Lean-to.pdf",
+     "thumb": "thumbs/W3/L4/Pics/01 - A Cottage and a Lean-to.jpg",
+     "activity": "Pictures",
+     "label": "A Cottage and a Lean-to",
+     "bytes": 556481
+    },
+    {
+     "path": "W3/L4/A1/01 - Sign - Done to him.pdf",
+     "thumb": "thumbs/W3/L4/A1/01 - Sign - Done to him.jpg",
+     "activity": "Three Kinds of Act",
+     "label": "Done to him",
+     "bytes": 17202
+    },
+    {
+     "path": "W3/L4/A1/02 - Sign - He chooses it.pdf",
+     "thumb": "thumbs/W3/L4/A1/02 - Sign - He chooses it.jpg",
+     "activity": "Three Kinds of Act",
+     "label": "He chooses it",
+     "bytes": 17106
+    },
+    {
+     "path": "W3/L4/A1/03 - Sign - He lays on his maker.pdf",
+     "thumb": "thumbs/W3/L4/A1/03 - Sign - He lays on his maker.jpg",
+     "activity": "Three Kinds of Act",
+     "label": "He lays on his maker",
+     "bytes": 18616
+    },
+    {
+     "path": "W3/L4/A1/04 - Moment 1 - enraged.pdf",
+     "thumb": "thumbs/W3/L4/A1/04 - Moment 1 - enraged.jpg",
+     "activity": "Three Kinds of Act",
+     "label": "“the enraged Felix tearing me from his father’s feet”",
+     "bytes": 21195
+    },
+    {
+     "path": "W3/L4/A1/05 - Moment 2 - I.pdf",
+     "thumb": "thumbs/W3/L4/A1/05 - Moment 2 - I.jpg",
+     "activity": "Three Kinds of Act",
+     "label": "“I declared everlasting war against the species”",
+     "bytes": 21007
+    },
+    {
+     "path": "W3/L4/A1/06 - Moment 3 - sent me.pdf",
+     "thumb": "thumbs/W3/L4/A1/06 - Moment 3 - sent me.jpg",
+     "activity": "Three Kinds of Act",
+     "label": "“sent me forth to this insupportable misery”",
+     "bytes": 20815
+    },
+    {
+     "path": "W3/L4/A1/07 - Moment 4 - aimed.pdf",
+     "thumb": "thumbs/W3/L4/A1/07 - Moment 4 - aimed.jpg",
+     "activity": "Three Kinds of Act",
+     "label": "“he aimed a gun, which he carried, at my body and fired”",
+     "bytes": 21065
+    },
+    {
+     "path": "W3/L4/A1/08 - Moment 5 - I placed.pdf",
+     "thumb": "thumbs/W3/L4/A1/08 - Moment 5 - I placed.jpg",
+     "activity": "Three Kinds of Act",
+     "label": "“I placed a variety of combustibles around the cottage”",
+     "bytes": 21588
+    },
+    {
+     "path": "W3/L4/A1/09 - Moment 6 - cast me.pdf",
+     "thumb": "thumbs/W3/L4/A1/09 - Moment 6 - cast me.jpg",
+     "activity": "Three Kinds of Act",
+     "label": "“cast me abroad an object for the scorn and horror of mankind”",
+     "bytes": 20858
+    },
+    {
+     "path": "W3/L4/A1/10 - Moment 7 - My.pdf",
+     "thumb": "thumbs/W3/L4/A1/10 - Moment 7 - My.jpg",
+     "activity": "Three Kinds of Act",
+     "label": "“My protectors had departed”",
+     "bytes": 19838
+    },
+    {
+     "path": "W3/L4/A1/11 - Moment 8 - I bent.pdf",
+     "thumb": "thumbs/W3/L4/A1/11 - Moment 8 - I bent.jpg",
+     "activity": "Three Kinds of Act",
+     "label": "“I bent over her and placed the portrait securely”",
+     "bytes": 20284
+    },
+    {
+     "path": "W3/L4/A1/12 - Moment 9 - You had.pdf",
+     "thumb": "thumbs/W3/L4/A1/12 - Moment 9 - You had.jpg",
+     "activity": "Three Kinds of Act",
+     "label": "“You had endowed me with perceptions and passions”",
+     "bytes": 21142
+    },
+    {
+     "path": "W3/L4/Walk/01 - Moment 1 - Chink.pdf",
+     "thumb": "thumbs/W3/L4/Walk/01 - Moment 1 - Chink.jpg",
+     "activity": "The Hovel",
+     "label": "On examining my dwelling, I found that one of the windows of the cottage had formerly occupied a part of it, but the panes had been filled up with wood. In one of these was a small and almost imperceptible chink through which the eye could just penetrate. Through this crevice a small room was visible, whitewashed and clean but very bare of furniture.",
+     "bytes": 22765
+    },
+    {
+     "path": "W3/L4/Walk/02 - Moment 2 - Straw.pdf",
+     "thumb": "thumbs/W3/L4/Walk/02 - Moment 2 - Straw.jpg",
+     "activity": "The Hovel",
+     "label": "“Having thus arranged my dwelling and carpeted it with clean straw, I retired, for I saw the figure of a man at a distance, and I remembered too well my treatment the night before to trust myself in his power. I had first, however, provided for my sustenance for that day by a loaf of coarse bread, which I purloined, and a cup with which I could drink more conveniently than from my hand of the pure water which flowed by my retreat.\nThe floor was a little raised, so that it was kept perfectly dry, and by its vicinity to the chimney of the cottage it was tolerably warm.",
+     "bytes": 22468
+    },
+    {
+     "path": "W3/L4/Walk/03 - Moment 3 - Planks.pdf",
+     "thumb": "thumbs/W3/L4/Walk/03 - Moment 3 - Planks.jpg",
+     "activity": "The Hovel",
+     "label": "“My heart beat quick; this was the hour and moment of trial, which would decide my hopes or realise my fears. The servants were gone to a neighbouring fair. All was silent in and around the cottage; it was an excellent opportunity; yet, when I proceeded to execute my plan, my limbs failed me and I sank to the ground. Again I rose, and exerting all the firmness of which I was master, removed the planks which I had placed before my hovel to conceal my retreat. The fresh air revived me, and with renewed determination I approached the door of their cottage.",
+     "bytes": 24457
+    },
+    {
+     "path": "W3/L4/Walk/04 - Moment 4 - Voices.pdf",
+     "thumb": "thumbs/W3/L4/Walk/04 - Moment 4 - Voices.jpg",
+     "activity": "The Hovel",
+     "label": "“‘Do you consider,’ said his companion to him, ‘that you will be obliged to pay three months’ rent and to lose the produce of your garden? I do not wish to take any unfair advantage, and I beg therefore that you will take some days to consider of your determination.’\n“‘It is utterly useless,’ replied Felix; ‘we can never again inhabit your cottage. The life of my father is in the greatest danger, owing to the dreadful circumstance that I have related.",
+     "bytes": 23655
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-the-demand-for-a-mate.html",
+   "week": 4,
+   "lesson": 1,
+   "title": "The Demand for a Mate",
+   "folder": "W4/L1",
+   "combined": {
+    "path": "W4/L1/Lesson 1 - all cards.pdf",
+    "bytes": 303098
+   },
+   "files": [
+    {
+     "path": "W4/L1/Pics/01 - A Castle on the Rhine.pdf",
+     "thumb": "thumbs/W4/L1/Pics/01 - A Castle on the Rhine.jpg",
+     "activity": "Pictures",
+     "label": "A Castle on the Rhine",
+     "bytes": 287707
+    },
+    {
+     "path": "W4/L1/A1/01 - Sign - He asks.pdf",
+     "thumb": "thumbs/W4/L1/A1/01 - Sign - He asks.jpg",
+     "activity": "Asks, Offers, Warns",
+     "label": "He asks",
+     "bytes": 18381
+    },
+    {
+     "path": "W4/L1/A1/02 - Sign - He offers.pdf",
+     "thumb": "thumbs/W4/L1/A1/02 - Sign - He offers.jpg",
+     "activity": "Asks, Offers, Warns",
+     "label": "He offers",
+     "bytes": 17934
+    },
+    {
+     "path": "W4/L1/A1/03 - Sign - He warns.pdf",
+     "thumb": "thumbs/W4/L1/A1/03 - Sign - He warns.jpg",
+     "activity": "Asks, Offers, Warns",
+     "label": "He warns",
+     "bytes": 18411
+    },
+    {
+     "path": "W4/L1/A1/04 - Moment 1 - You must.pdf",
+     "thumb": "thumbs/W4/L1/A1/04 - Moment 1 - You must.jpg",
+     "activity": "Asks, Offers, Warns",
+     "label": "“You must create a female for me”",
+     "bytes": 20194
+    },
+    {
+     "path": "W4/L1/A1/05 - Moment 2 - I will.pdf",
+     "thumb": "thumbs/W4/L1/A1/05 - Moment 2 - I will.jpg",
+     "activity": "Asks, Offers, Warns",
+     "label": "“I will work at your destruction”",
+     "bytes": 21231
+    },
+    {
+     "path": "W4/L1/A1/06 - Moment 3 - neither.pdf",
+     "thumb": "thumbs/W4/L1/A1/06 - Moment 3 - neither.jpg",
+     "activity": "Asks, Offers, Warns",
+     "label": "“neither you nor any other human being shall ever see us again”",
+     "bytes": 21184
+    },
+    {
+     "path": "W4/L1/A1/07 - Moment 4 - do not.pdf",
+     "thumb": "thumbs/W4/L1/A1/07 - Moment 4 - do not.jpg",
+     "activity": "Asks, Offers, Warns",
+     "label": "“do not deny me my request!”",
+     "bytes": 20339
+    },
+    {
+     "path": "W4/L1/A1/08 - Moment 5 - if I.pdf",
+     "thumb": "thumbs/W4/L1/A1/08 - Moment 5 - if I.jpg",
+     "activity": "Asks, Offers, Warns",
+     "label": "“if I cannot inspire love, I will cause fear”",
+     "bytes": 21454
+    },
+    {
+     "path": "W4/L1/A1/09 - Moment 6 - I will.pdf",
+     "thumb": "thumbs/W4/L1/A1/09 - Moment 6 - I will.jpg",
+     "activity": "Asks, Offers, Warns",
+     "label": "“I will quit the neighbourhood of man”",
+     "bytes": 21611
+    },
+    {
+     "path": "W4/L1/A1/10 - Moment 7 - make me.pdf",
+     "thumb": "thumbs/W4/L1/A1/10 - Moment 7 - make me.jpg",
+     "activity": "Asks, Offers, Warns",
+     "label": "“make me happy”",
+     "bytes": 20259
+    },
+    {
+     "path": "W4/L1/A1/11 - Moment 8 - you.pdf",
+     "thumb": "thumbs/W4/L1/A1/11 - Moment 8 - you.jpg",
+     "activity": "Asks, Offers, Warns",
+     "label": "“you shall curse the hour of your birth”",
+     "bytes": 20385
+    },
+    {
+     "path": "W4/L1/A1/12 - Moment 9 - I will.pdf",
+     "thumb": "thumbs/W4/L1/A1/12 - Moment 9 - I will.jpg",
+     "activity": "Asks, Offers, Warns",
+     "label": "“I will go to the vast wilds of South America”",
+     "bytes": 21529
+    },
+    {
+     "path": "W4/L1/A2/01 - Moment 1 - cease.pdf",
+     "thumb": "thumbs/W4/L1/A2/01 - Moment 1 - cease.jpg",
+     "activity": "Victor Says No, Then Yes",
+     "label": "“cease to argue the point, for I cannot consent”",
+     "bytes": 21041
+    },
+    {
+     "path": "W4/L1/A2/02 - Moment 2 - I do.pdf",
+     "thumb": "thumbs/W4/L1/A2/02 - Moment 2 - I do.jpg",
+     "activity": "Victor Says No, Then Yes",
+     "label": "“I do refuse it”",
+     "bytes": 20100
+    },
+    {
+     "path": "W4/L1/A2/03 - Moment 3 - I.pdf",
+     "thumb": "thumbs/W4/L1/A2/03 - Moment 3 - I.jpg",
+     "activity": "Victor Says No, Then Yes",
+     "label": "“I consent to your demand”",
+     "bytes": 19888
+    },
+    {
+     "path": "W4/L1/A2/04 - Moment 4 - I moved.pdf",
+     "thumb": "thumbs/W4/L1/A2/04 - Moment 4 - I moved.jpg",
+     "activity": "Victor Says No, Then Yes",
+     "label": "“I was moved”",
+     "bytes": 20674
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-the-bargain-broken.html",
+   "week": 4,
+   "lesson": 2,
+   "title": "The Bargain Broken",
+   "folder": "W4/L2",
+   "combined": {
+    "path": "W4/L2/Lesson 2 - all cards.pdf",
+    "bytes": 651374
+   },
+   "files": [
+    {
+     "path": "W4/L2/Pics/01 - Victor's Road.pdf",
+     "thumb": "thumbs/W4/L2/Pics/01 - Victor's Road.jpg",
+     "activity": "Pictures",
+     "label": "Victor’s Road",
+     "bytes": 639122
+    },
+    {
+     "path": "W4/L2/A1/01 - Sign - Has happened.pdf",
+     "thumb": "thumbs/W4/L2/A1/01 - Sign - Has happened.jpg",
+     "activity": "Happened or Might Happen?",
+     "label": "Has happened",
+     "bytes": 18500
+    },
+    {
+     "path": "W4/L2/A1/02 - Sign - Might happen.pdf",
+     "thumb": "thumbs/W4/L2/A1/02 - Sign - Might happen.jpg",
+     "activity": "Happened or Might Happen?",
+     "label": "Might happen",
+     "bytes": 18120
+    },
+    {
+     "path": "W4/L2/A1/03 - Moment 1 - had.pdf",
+     "thumb": "thumbs/W4/L2/A1/03 - Moment 1 - had.jpg",
+     "activity": "Happened or Might Happen?",
+     "label": "“had created a fiend whose unparalleled barbarity had desolated my heart”",
+     "bytes": 22895
+    },
+    {
+     "path": "W4/L2/A1/04 - Moment 2 - might.pdf",
+     "thumb": "thumbs/W4/L2/A1/04 - Moment 2 - might.jpg",
+     "activity": "Happened or Might Happen?",
+     "label": "“she might become ten thousand times more malignant”",
+     "bytes": 21710
+    },
+    {
+     "path": "W4/L2/A1/05 - Moment 3 - had.pdf",
+     "thumb": "thumbs/W4/L2/A1/05 - Moment 3 - had.jpg",
+     "activity": "Happened or Might Happen?",
+     "label": "“He had sworn to quit the neighbourhood of man”",
+     "bytes": 22876
+    },
+    {
+     "path": "W4/L2/A1/06 - Moment 4 - might.pdf",
+     "thumb": "thumbs/W4/L2/A1/06 - Moment 4 - might.jpg",
+     "activity": "Happened or Might Happen?",
+     "label": "“might refuse to comply with a compact made before her creation”",
+     "bytes": 22896
+    },
+    {
+     "path": "W4/L2/A1/07 - Moment 5 - creature.pdf",
+     "thumb": "thumbs/W4/L2/A1/07 - Moment 5 - creature.jpg",
+     "activity": "Happened or Might Happen?",
+     "label": "“the creature who already lived loathed his own deformity”",
+     "bytes": 22447
+    },
+    {
+     "path": "W4/L2/A1/08 - Moment 6 - They.pdf",
+     "thumb": "thumbs/W4/L2/A1/08 - Moment 6 - They.jpg",
+     "activity": "Happened or Might Happen?",
+     "label": "“They might even hate each other”",
+     "bytes": 21255
+    },
+    {
+     "path": "W4/L2/A1/09 - Moment 7 - race.pdf",
+     "thumb": "thumbs/W4/L2/A1/09 - Moment 7 - race.jpg",
+     "activity": "Happened or Might Happen?",
+     "label": "“a race of devils would be propagated upon the earth”",
+     "bytes": 22689
+    },
+    {
+     "path": "W4/L2/A1/10 - Moment 8 - first.pdf",
+     "thumb": "thumbs/W4/L2/A1/10 - Moment 8 - first.jpg",
+     "activity": "Happened or Might Happen?",
+     "label": "“one of the first results of those sympathies for which the dæmon thirsted would be children”",
+     "bytes": 23398
+    },
+    {
+     "path": "W4/L2/A1/11 - Moment 9 - also.pdf",
+     "thumb": "thumbs/W4/L2/A1/11 - Moment 9 - also.jpg",
+     "activity": "Happened or Might Happen?",
+     "label": "“She also might turn with disgust from him”",
+     "bytes": 22180
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson3-i-do-break-my-promise.html",
+   "week": 4,
+   "lesson": 3,
+   "title": "I Do Break My Promise",
+   "folder": "W4/L3",
+   "combined": {
+    "path": "W4/L3/Lesson 3 - all cards.pdf",
+    "bytes": 325807
+   },
+   "files": [
+    {
+     "path": "W4/L3/Pics/01 - Say It Both Ways.pdf",
+     "thumb": "thumbs/W4/L3/Pics/01 - Say It Both Ways.jpg",
+     "activity": "Pictures",
+     "label": "Say It Both Ways",
+     "bytes": 325807
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-the-cost.html",
+   "week": 4,
+   "lesson": 4,
+   "title": "The Cost",
+   "folder": "W4/L4",
+   "combined": {
+    "path": "W4/L4/Lesson 4 - all cards.pdf",
+    "bytes": 1114794
+   },
+   "files": [
+    {
+     "path": "W4/L4/Pics/01 - A Town on the Water.pdf",
+     "thumb": "thumbs/W4/L4/Pics/01 - A Town on the Water.jpg",
+     "activity": "Pictures",
+     "label": "A Town on the Water",
+     "bytes": 1096345
+    },
+    {
+     "path": "W4/L4/A1/01 - Sign - Counts against him.pdf",
+     "thumb": "thumbs/W4/L4/A1/01 - Sign - Counts against him.jpg",
+     "activity": "The Case Against Him",
+     "label": "Counts against him",
+     "bytes": 16642
+    },
+    {
+     "path": "W4/L4/A1/02 - Sign - Clears him.pdf",
+     "thumb": "thumbs/W4/L4/A1/02 - Sign - Clears him.jpg",
+     "activity": "The Case Against Him",
+     "label": "Clears him",
+     "bytes": 16314
+    },
+    {
+     "path": "W4/L4/A1/03 - Moment 1 - same.pdf",
+     "thumb": "thumbs/W4/L4/A1/03 - Moment 1 - same.jpg",
+     "activity": "The Case Against Him",
+     "label": "“it was the same boat in which I had just landed”",
+     "bytes": 19645
+    },
+    {
+     "path": "W4/L4/A1/04 - Moment 2 - I had.pdf",
+     "thumb": "thumbs/W4/L4/A1/04 - Moment 2 - I had.jpg",
+     "activity": "The Case Against Him",
+     "label": "“I had been conversing with several persons in the island”",
+     "bytes": 20032
+    },
+    {
+     "path": "W4/L4/A1/05 - Moment 3 - boat.pdf",
+     "thumb": "thumbs/W4/L4/A1/05 - Moment 3 - boat.jpg",
+     "activity": "The Case Against Him",
+     "label": "“a boat with only one man in it push off from that part of the shore”",
+     "bytes": 20049
+    },
+    {
+     "path": "W4/L4/A1/06 - Moment 4 - extreme.pdf",
+     "thumb": "thumbs/W4/L4/A1/06 - Moment 4 - extreme.jpg",
+     "activity": "The Case Against Him",
+     "label": "“the extreme agitation I had exhibited”",
+     "bytes": 19778
+    },
+    {
+     "path": "W4/L4/A1/07 - Moment 5 - I Orkney.pdf",
+     "thumb": "thumbs/W4/L4/A1/07 - Moment 5 - I Orkney.jpg",
+     "activity": "The Case Against Him",
+     "label": "“I was on the Orkney Islands at the hour the body of my friend was found”",
+     "bytes": 20389
+    },
+    {
+     "path": "W4/L4/A1/08 - Moment 6 - appeared.pdf",
+     "thumb": "thumbs/W4/L4/A1/08 - Moment 6 - appeared.jpg",
+     "activity": "The Case Against Him",
+     "label": "“it appeared that I had brought the body from another place”",
+     "bytes": 19995
+    },
+    {
+     "path": "W4/L4/A2/01 - Sign - London.pdf",
+     "thumb": "thumbs/W4/L4/A2/01 - Sign - London.jpg",
+     "activity": "The Friend and the Maker",
+     "label": "London",
+     "bytes": 16177
+    },
+    {
+     "path": "W4/L4/A2/02 - Sign - The northern lakes.pdf",
+     "thumb": "thumbs/W4/L4/A2/02 - Sign - The northern lakes.jpg",
+     "activity": "The Friend and the Maker",
+     "label": "The northern lakes",
+     "bytes": 16669
+    },
+    {
+     "path": "W4/L4/A2/03 - Sign - Edinburgh.pdf",
+     "thumb": "thumbs/W4/L4/A2/03 - Sign - Edinburgh.jpg",
+     "activity": "The Friend and the Maker",
+     "label": "Edinburgh",
+     "bytes": 17094
+    },
+    {
+     "path": "W4/L4/A2/04 - Moment 1 - languid.pdf",
+     "thumb": "thumbs/W4/L4/A2/04 - Moment 1 - languid.jpg",
+     "activity": "The Friend and the Maker",
+     "label": "“with languid eyes and mind”",
+     "bytes": 20627
+    },
+    {
+     "path": "W4/L4/A2/05 - Moment 2 - I only.pdf",
+     "thumb": "thumbs/W4/L4/A2/05 - Moment 2 - I only.jpg",
+     "activity": "The Friend and the Maker",
+     "label": "“I only visited these people for the sake of the information”",
+     "bytes": 21036
+    },
+    {
+     "path": "W4/L4/A2/06 - Moment 3 - almost.pdf",
+     "thumb": "thumbs/W4/L4/A2/06 - Moment 3 - almost.jpg",
+     "activity": "The Friend and the Maker",
+     "label": "“who almost contrived to cheat me into happiness”",
+     "bytes": 20811
+    },
+    {
+     "path": "W4/L4/Walk/01 - Moment 1 - Rock.pdf",
+     "thumb": "thumbs/W4/L4/Walk/01 - Moment 1 - Rock.jpg",
+     "activity": "The Island",
+     "label": "I traversed the northern highlands and fixed on one of the remotest of the Orkneys as the scene of my labours. It was a place fitted for such a work, being hardly more than a rock whose high sides were continually beaten upon by the waves. The soil was barren, scarcely affording pasture for a few miserable cows, and oatmeal for its inhabitants, which consisted of five persons, whose gaunt and scraggy limbs gave tokens of their miserable fare.",
+     "bytes": 23980
+    },
+    {
+     "path": "W4/L4/Walk/02 - Moment 2 - Hut.pdf",
+     "thumb": "thumbs/W4/L4/Walk/02 - Moment 2 - Hut.jpg",
+     "activity": "The Island",
+     "label": "On the whole island there were but three miserable huts, and one of these was vacant when I arrived. This I hired. It contained but two rooms, and these exhibited all the squalidness of the most miserable penury. The thatch had fallen in, the walls were unplastered, and the door was off its hinges. I ordered it to be repaired, bought some furniture, and took possession, an incident which would doubtless have occasioned some surprise had not all the senses of the cottagers been benumbed by want and squalid poverty. As it was, I lived ungazed at and unmolested",
+     "bytes": 23749
+    },
+    {
+     "path": "W4/L4/Walk/03 - Moment 3 - Beach.pdf",
+     "thumb": "thumbs/W4/L4/Walk/03 - Moment 3 - Beach.jpg",
+     "activity": "The Island",
+     "label": "In this retreat I devoted the morning to labour; but in the evening, when the weather permitted, I walked on the stony beach of the sea to listen to the waves as they roared and dashed at my feet. It was a monotonous yet ever-changing scene. I thought of Switzerland; it was far different from this desolate and appalling landscape. Its hills are covered with vines, and its cottages are scattered thickly in the plains. Its fair lakes reflect a blue and gentle sky, and when troubled by the winds, their tumult is but as the play of a lively infant when compared to the roarings of the giant ocean.",
+     "bytes": 23374
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson1-the-wedding-night.html",
+   "week": 5,
+   "lesson": 1,
+   "title": "The Wedding Night",
+   "folder": "W5/L1",
+   "combined": {
+    "path": "W5/L1/Lesson 1 - all cards.pdf",
+    "bytes": 509456
+   },
+   "files": [
+    {
+     "path": "W5/L1/Pics/01 - A Divine Day.pdf",
+     "thumb": "thumbs/W5/L1/Pics/01 - A Divine Day.jpg",
+     "activity": "Pictures",
+     "label": "A Divine Day",
+     "bytes": 496845
+    },
+    {
+     "path": "W5/L1/A1/01 - Sign - Victor guards himself.pdf",
+     "thumb": "thumbs/W5/L1/A1/01 - Sign - Victor guards himself.jpg",
+     "activity": "Whose Danger?",
+     "label": "Victor guards himself",
+     "bytes": 18861
+    },
+    {
+     "path": "W5/L1/A1/02 - Sign - Danger to someone else.pdf",
+     "thumb": "thumbs/W5/L1/A1/02 - Sign - Danger to someone else.jpg",
+     "activity": "Whose Danger?",
+     "label": "Danger to someone else",
+     "bytes": 17995
+    },
+    {
+     "path": "W5/L1/A1/03 - Moment 1 - dmon.pdf",
+     "thumb": "thumbs/W5/L1/A1/03 - Moment 1 - dmon.jpg",
+     "activity": "Whose Danger?",
+     "label": "“the dæmon employ every art to destroy me”",
+     "bytes": 21145
+    },
+    {
+     "path": "W5/L1/A1/04 - Moment 2 - had.pdf",
+     "thumb": "thumbs/W5/L1/A1/04 - Moment 2 - had.jpg",
+     "activity": "Whose Danger?",
+     "label": "“he had murdered Clerval”",
+     "bytes": 19806
+    },
+    {
+     "path": "W5/L1/A1/05 - Moment 3 - I.pdf",
+     "thumb": "thumbs/W5/L1/A1/05 - Moment 3 - I.jpg",
+     "activity": "Whose Danger?",
+     "label": "“I carried pistols and a dagger constantly about me”",
+     "bytes": 20929
+    },
+    {
+     "path": "W5/L1/A1/06 - Moment 4 - William.pdf",
+     "thumb": "thumbs/W5/L1/A1/06 - Moment 4 - William.jpg",
+     "activity": "Whose Danger?",
+     "label": "“William, Justine, and Henry—they all died by my hands”",
+     "bytes": 20725
+    },
+    {
+     "path": "W5/L1/A1/07 - Moment 5 - I would.pdf",
+     "thumb": "thumbs/W5/L1/A1/07 - Moment 5 - I would.jpg",
+     "activity": "Whose Danger?",
+     "label": "“I would sell my life dearly”",
+     "bytes": 21405
+    },
+    {
+     "path": "W5/L1/A1/08 - Moment 6 - other.pdf",
+     "thumb": "thumbs/W5/L1/A1/08 - Moment 6 - other.jpg",
+     "activity": "Whose Danger?",
+     "label": "“other and perhaps more dreadful means of revenge”",
+     "bytes": 20953
+    },
+    {
+     "path": "W5/L1/A1/09 - Moment 7 - I.pdf",
+     "thumb": "thumbs/W5/L1/A1/09 - Moment 7 - I.jpg",
+     "activity": "Whose Danger?",
+     "label": "“I hastened that of a far dearer victim”",
+     "bytes": 20751
+    },
+    {
+     "path": "W5/L1/A2/01 - Moment 1 - They.pdf",
+     "thumb": "thumbs/W5/L1/A2/01 - Moment 1 - They.jpg",
+     "activity": "The Wedding Day",
+     "label": "They land at Evian and walk on the shore",
+     "bytes": 18398
+    },
+    {
+     "path": "W5/L1/A2/02 - Moment 2 - large.pdf",
+     "thumb": "thumbs/W5/L1/A2/02 - Moment 2 - large.jpg",
+     "activity": "The Wedding Day",
+     "label": "A large party gathers at his father’s after the ceremony",
+     "bytes": 18846
+    },
+    {
+     "path": "W5/L1/A2/03 - Moment 3 - Victor.pdf",
+     "thumb": "thumbs/W5/L1/A2/03 - Moment 3 - Victor.jpg",
+     "activity": "The Wedding Day",
+     "label": "Victor asks Elizabeth to go to her room without him",
+     "bytes": 19415
+    },
+    {
+     "path": "W5/L1/A2/04 - Moment 4 - They.pdf",
+     "thumb": "thumbs/W5/L1/A2/04 - Moment 4 - They.jpg",
+     "activity": "The Wedding Day",
+     "label": "They travel by water and look at Mont Blanc",
+     "bytes": 19408
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson2-into-the-ice.html",
+   "week": 5,
+   "lesson": 2,
+   "title": "Into the Ice",
+   "folder": "W5/L2",
+   "combined": {
+    "path": "W5/L2/Lesson 2 - all cards.pdf",
+    "bytes": 811169
+   },
+   "files": [
+    {
+     "path": "W5/L2/Pics/01 - Sledge and Dogs.pdf",
+     "thumb": "thumbs/W5/L2/Pics/01 - Sledge and Dogs.jpg",
+     "activity": "Pictures",
+     "label": "Sledge and Dogs",
+     "bytes": 797325
+    },
+    {
+     "path": "W5/L2/A1/01 - Moment 1 - wilds.pdf",
+     "thumb": "thumbs/W5/L2/A1/01 - Moment 1 - wilds.jpg",
+     "activity": "The Road North",
+     "label": "The wilds of Tartary and Russia",
+     "bytes": 17145
+    },
+    {
+     "path": "W5/L2/A1/02 - Moment 2 - graves.pdf",
+     "thumb": "thumbs/W5/L2/A1/02 - Moment 2 - graves.jpg",
+     "activity": "The Road North",
+     "label": "The graves at Geneva",
+     "bytes": 16600
+    },
+    {
+     "path": "W5/L2/A1/03 - Moment 3 - frozen.pdf",
+     "thumb": "thumbs/W5/L2/A1/03 - Moment 3 - frozen.jpg",
+     "activity": "The Road North",
+     "label": "The frozen ocean",
+     "bytes": 15612
+    },
+    {
+     "path": "W5/L2/A1/04 - Moment 4 - ship.pdf",
+     "thumb": "thumbs/W5/L2/A1/04 - Moment 4 - ship.jpg",
+     "activity": "The Road North",
+     "label": "A ship bound for the Black Sea",
+     "bytes": 18164
+    },
+    {
+     "path": "W5/L2/A1/05 - Moment 5 - poor.pdf",
+     "thumb": "thumbs/W5/L2/A1/05 - Moment 5 - poor.jpg",
+     "activity": "The Road North",
+     "label": "A poor village on the seashore",
+     "bytes": 17103
+    },
+    {
+     "path": "W5/L2/A1/06 - Moment 6 - windings.pdf",
+     "thumb": "thumbs/W5/L2/A1/06 - Moment 6 - windings.jpg",
+     "activity": "The Road North",
+     "label": "The windings of the Rhone",
+     "bytes": 16992
+    },
+    {
+     "path": "W5/L2/A2/01 - Sign - Victor thanks spirits.pdf",
+     "thumb": "thumbs/W5/L2/A2/01 - Sign - Victor thanks spirits.jpg",
+     "activity": "Who Keeps Victor Going?",
+     "label": "Victor thanks spirits",
+     "bytes": 18519
+    },
+    {
+     "path": "W5/L2/A2/02 - Sign - The Creature's message.pdf",
+     "thumb": "thumbs/W5/L2/A2/02 - Sign - The Creature's message.jpg",
+     "activity": "Who Keeps Victor Going?",
+     "label": "The Creature’s message",
+     "bytes": 18620
+    },
+    {
+     "path": "W5/L2/A2/03 - Moment 1 - repast.pdf",
+     "thumb": "thumbs/W5/L2/A2/03 - Moment 1 - repast.jpg",
+     "activity": "Who Keeps Victor Going?",
+     "label": "“a repast was prepared for me in the desert”",
+     "bytes": 21477
+    },
+    {
+     "path": "W5/L2/A2/04 - Moment 2 - You will.pdf",
+     "thumb": "thumbs/W5/L2/A2/04 - Moment 2 - You will.jpg",
+     "activity": "Who Keeps Victor Going?",
+     "label": "“You will find near this place, if you follow not too tardily, a dead hare”",
+     "bytes": 21422
+    },
+    {
+     "path": "W5/L2/A2/05 - Moment 3 - wrap.pdf",
+     "thumb": "thumbs/W5/L2/A2/05 - Moment 3 - wrap.jpg",
+     "activity": "Who Keeps Victor Going?",
+     "label": "“wrap yourself in furs and provide food”",
+     "bytes": 21278
+    },
+    {
+     "path": "W5/L2/A2/06 - Moment 4 - my.pdf",
+     "thumb": "thumbs/W5/L2/A2/06 - Moment 4 - my.jpg",
+     "activity": "Who Keeps Victor Going?",
+     "label": "“my dreams lulled me even to rapture”",
+     "bytes": 20758
+    },
+    {
+     "path": "W5/L2/A2/07 - Moment 5 - Follow.pdf",
+     "thumb": "thumbs/W5/L2/A2/07 - Moment 5 - Follow.jpg",
+     "activity": "Who Keeps Victor Going?",
+     "label": "“Follow me; I seek the everlasting ices of the north”",
+     "bytes": 22726
+    },
+    {
+     "path": "W5/L2/A2/08 - Moment 6 - slight.pdf",
+     "thumb": "thumbs/W5/L2/A2/08 - Moment 6 - slight.jpg",
+     "activity": "Who Keeps Victor Going?",
+     "label": "“a slight cloud would bedim the sky”",
+     "bytes": 22040
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson3-follow-me.html",
+   "week": 5,
+   "lesson": 3,
+   "title": "Follow Me",
+   "folder": "W5/L3",
+   "combined": {
+    "path": "W5/L3/Lesson 3 - all cards.pdf",
+    "bytes": 353973
+   },
+   "files": [
+    {
+     "path": "W5/L3/Pics/01 - Two Paces for One View.pdf",
+     "thumb": "thumbs/W5/L3/Pics/01 - Two Paces for One View.jpg",
+     "activity": "Pictures",
+     "label": "Two Paces for One View",
+     "bytes": 353973
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson4-i-am-alone.html",
+   "week": 5,
+   "lesson": 4,
+   "title": "I Am Alone",
+   "folder": "W5/L4",
+   "combined": {
+    "path": "W5/L4/Lesson 4 - all cards.pdf",
+    "bytes": 870798
+   },
+   "files": [
+    {
+     "path": "W5/L4/Pics/01 - A Ship in the Ice.pdf",
+     "thumb": "thumbs/W5/L4/Pics/01 - A Ship in the Ice.jpg",
+     "activity": "Pictures",
+     "label": "A Ship in the Ice",
+     "bytes": 848537
+    },
+    {
+     "path": "W5/L4/A1/01 - Sign - 26 August.pdf",
+     "thumb": "thumbs/W5/L4/A1/01 - Sign - 26 August.jpg",
+     "activity": "Walton’s Dates",
+     "label": "26 August",
+     "bytes": 17738
+    },
+    {
+     "path": "W5/L4/A1/02 - Sign - 2 September.pdf",
+     "thumb": "thumbs/W5/L4/A1/02 - Sign - 2 September.jpg",
+     "activity": "Walton’s Dates",
+     "label": "2 September",
+     "bytes": 17243
+    },
+    {
+     "path": "W5/L4/A1/03 - Sign - 5 September.pdf",
+     "thumb": "thumbs/W5/L4/A1/03 - Sign - 5 September.jpg",
+     "activity": "Walton’s Dates",
+     "label": "5 September",
+     "bytes": 17401
+    },
+    {
+     "path": "W5/L4/A1/04 - Sign - 7 September.pdf",
+     "thumb": "thumbs/W5/L4/A1/04 - Sign - 7 September.jpg",
+     "activity": "Walton’s Dates",
+     "label": "7 September",
+     "bytes": 17215
+    },
+    {
+     "path": "W5/L4/A1/05 - Sign - 12 September.pdf",
+     "thumb": "thumbs/W5/L4/A1/05 - Sign - 12 September.jpg",
+     "activity": "Walton’s Dates",
+     "label": "12 September",
+     "bytes": 17442
+    },
+    {
+     "path": "W5/L4/A1/06 - Moment 1 - Walton.pdf",
+     "thumb": "thumbs/W5/L4/A1/06 - Moment 1 - Walton.jpg",
+     "activity": "Walton’s Dates",
+     "label": "Walton writes that he has lost his friend",
+     "bytes": 17640
+    },
+    {
+     "path": "W5/L4/A1/07 - Moment 2 - ice.pdf",
+     "thumb": "thumbs/W5/L4/A1/07 - Moment 2 - ice.jpg",
+     "activity": "Walton’s Dates",
+     "label": "The ice closes round the vessel",
+     "bytes": 17400
+    },
+    {
+     "path": "W5/L4/A1/08 - Moment 3 - Walton.pdf",
+     "thumb": "thumbs/W5/L4/A1/08 - Moment 3 - Walton.jpg",
+     "activity": "Walton’s Dates",
+     "label": "Walton agrees to turn back if they survive",
+     "bytes": 19374
+    },
+    {
+     "path": "W5/L4/A1/09 - Moment 4 - Victor.pdf",
+     "thumb": "thumbs/W5/L4/A1/09 - Moment 4 - Victor.jpg",
+     "activity": "Walton’s Dates",
+     "label": "Victor corrects the notes Walton has made",
+     "bytes": 17423
+    },
+    {
+     "path": "W5/L4/A1/10 - Moment 5 - Sailors.pdf",
+     "thumb": "thumbs/W5/L4/A1/10 - Moment 5 - Sailors.jpg",
+     "activity": "Walton’s Dates",
+     "label": "Sailors come to the cabin to ask for a promise",
+     "bytes": 18593
+    },
+    {
+     "path": "W5/L4/A2/01 - Sign - Counts against him.pdf",
+     "thumb": "thumbs/W5/L4/A2/01 - Sign - Counts against him.jpg",
+     "activity": "The Creature’s Case",
+     "label": "Counts against him",
+     "bytes": 16674
+    },
+    {
+     "path": "W5/L4/A2/02 - Sign - Speaks for him.pdf",
+     "thumb": "thumbs/W5/L4/A2/02 - Sign - Speaks for him.jpg",
+     "activity": "The Creature’s Case",
+     "label": "Speaks for him",
+     "bytes": 17305
+    },
+    {
+     "path": "W5/L4/A2/03 - Moment 1 - I have.pdf",
+     "thumb": "thumbs/W5/L4/A2/03 - Moment 1 - I have.jpg",
+     "activity": "The Creature’s Case",
+     "label": "“I have murdered the lovely and the helpless”",
+     "bytes": 18672
+    },
+    {
+     "path": "W5/L4/A2/04 - Moment 2 - I.pdf",
+     "thumb": "thumbs/W5/L4/A2/04 - Moment 2 - I.jpg",
+     "activity": "The Creature’s Case",
+     "label": "“I was nourished with high thoughts of honour and devotion”",
+     "bytes": 19553
+    },
+    {
+     "path": "W5/L4/A2/05 - Moment 3 - Evil.pdf",
+     "thumb": "thumbs/W5/L4/A2/05 - Moment 3 - Evil.jpg",
+     "activity": "The Creature’s Case",
+     "label": "“Evil thenceforth became my good.”",
+     "bytes": 19287
+    },
+    {
+     "path": "W5/L4/A2/06 - Moment 4 - still I.pdf",
+     "thumb": "thumbs/W5/L4/A2/06 - Moment 4 - still I.jpg",
+     "activity": "The Creature’s Case",
+     "label": "“still I desired love and fellowship, and I was still spurned”",
+     "bytes": 19456
+    },
+    {
+     "path": "W5/L4/A2/07 - Moment 5 - you.pdf",
+     "thumb": "thumbs/W5/L4/A2/07 - Moment 5 - you.jpg",
+     "activity": "The Creature’s Case",
+     "label": "“you lament only because the victim of your malignity is withdrawn from your power”",
+     "bytes": 20600
+    },
+    {
+     "path": "W5/L4/A2/08 - Moment 6 - Why do.pdf",
+     "thumb": "thumbs/W5/L4/A2/08 - Moment 6 - Why do.jpg",
+     "activity": "The Creature’s Case",
+     "label": "“Why do you not hate Felix, who drove his friend from his door with contumely?”",
+     "bytes": 20442
+    },
+    {
+     "path": "W5/L4/A2/09 - Moment 7 - frightfu.pdf",
+     "thumb": "thumbs/W5/L4/A2/09 - Moment 7 - frightfu.jpg",
+     "activity": "The Creature’s Case",
+     "label": "“A frightful selfishness hurried me on”",
+     "bytes": 18778
+    },
+    {
+     "path": "W5/L4/A2/10 - Moment 8 - rustic.pdf",
+     "thumb": "thumbs/W5/L4/A2/10 - Moment 8 - rustic.jpg",
+     "activity": "The Creature’s Case",
+     "label": "“the rustic who sought to destroy the saviour of his child”",
+     "bytes": 19840
+    },
+    {
+     "path": "W5/L4/Walk/01 - Moment 1 - Ice.pdf",
+     "thumb": "thumbs/W5/L4/Walk/01 - Moment 1 - Ice.jpg",
+     "activity": "Held in the Ice",
+     "label": "I write to you, encompassed by peril and ignorant whether I am ever doomed to see again dear England and the dearer friends that inhabit it. I am surrounded by mountains of ice which admit of no escape and threaten every moment to crush my vessel. The brave fellows whom I have persuaded to be my companions look towards me for aid, but I have none to bestow. There is something terribly appalling in our situation, yet my courage and hopes do not desert me. Yet it is terrible to reflect that the lives of all these men are endangered through me. If we are lost, my mad schemes are the cause.",
+     "bytes": 21925
+    },
+    {
+     "path": "W5/L4/Walk/02 - Moment 2 - Door.pdf",
+     "thumb": "thumbs/W5/L4/Walk/02 - Moment 2 - Door.jpg",
+     "activity": "Held in the Ice",
+     "label": "I mentioned in my last letter the fears I entertained of a mutiny.\nI was roused by half a dozen of the sailors, who demanded admission into the cabin. They entered, and their leader addressed me. He told me that he and his companions had been chosen by the other sailors to come in deputation to me to make me a requisition which, in justice, I could not refuse. We were immured in ice and should probably never escape, but they feared that if, as was possible, the ice should dissipate and a free passage be opened, I should be rash enough to continue my voyage and lead them into fresh dangers, after they might happily have surmounted this.",
+     "bytes": 23174
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson1-god-is-dead.html",
+   "week": 6,
+   "lesson": 1,
+   "title": "“God Is Dead”",
+   "folder": "W6/L1",
+   "combined": {
+    "path": "W6/L1/Lesson 1 - all cards.pdf",
+    "bytes": 846233
+   },
+   "files": [
+    {
+     "path": "W6/L1/Pics/01 - The Lake and the Mountains.pdf",
+     "thumb": "thumbs/W6/L1/Pics/01 - The Lake and the Mountains.jpg",
+     "activity": "Pictures",
+     "label": "The Lake and the Mountains",
+     "bytes": 834308
+    },
+    {
+     "path": "W6/L1/A1/01 - Sign - Zarathustra.pdf",
+     "thumb": "thumbs/W6/L1/A1/01 - Sign - Zarathustra.jpg",
+     "activity": "Two Men in the Forest",
+     "label": "Zarathustra",
+     "bytes": 17586
+    },
+    {
+     "path": "W6/L1/A1/02 - Sign - The saint.pdf",
+     "thumb": "thumbs/W6/L1/A1/02 - Sign - The saint.jpg",
+     "activity": "Two Men in the Forest",
+     "label": "The saint",
+     "bytes": 17502
+    },
+    {
+     "path": "W6/L1/A1/03 - Moment 1 - I love.pdf",
+     "thumb": "thumbs/W6/L1/A1/03 - Moment 1 - I love.jpg",
+     "activity": "Two Men in the Forest",
+     "label": "“I love mankind.”",
+     "bytes": 21554
+    },
+    {
+     "path": "W6/L1/A1/04 - Moment 2 - Now I.pdf",
+     "thumb": "thumbs/W6/L1/A1/04 - Moment 2 - Now I.jpg",
+     "activity": "Two Men in the Forest",
+     "label": "“Now I love God: men, I do not love.”",
+     "bytes": 21719
+    },
+    {
+     "path": "W6/L1/A1/05 - Moment 3 - I am.pdf",
+     "thumb": "thumbs/W6/L1/A1/05 - Moment 3 - I am.jpg",
+     "activity": "Two Men in the Forest",
+     "label": "“I am bringing gifts unto men.”",
+     "bytes": 21416
+    },
+    {
+     "path": "W6/L1/A1/06 - Moment 4 - Man.pdf",
+     "thumb": "thumbs/W6/L1/A1/06 - Moment 4 - Man.jpg",
+     "activity": "Two Men in the Forest",
+     "label": "“Man is a thing too imperfect for me.”",
+     "bytes": 21111
+    },
+    {
+     "path": "W6/L1/A1/07 - Moment 5 - I am not.pdf",
+     "thumb": "thumbs/W6/L1/A1/07 - Moment 5 - I am not.jpg",
+     "activity": "Two Men in the Forest",
+     "label": "“I am not poor enough for that.”",
+     "bytes": 21106
+    },
+    {
+     "path": "W6/L1/A1/08 - Moment 6 - I make.pdf",
+     "thumb": "thumbs/W6/L1/A1/08 - Moment 6 - I make.jpg",
+     "activity": "Two Men in the Forest",
+     "label": "“I make hymns and sing them”",
+     "bytes": 21677
+    },
+    {
+     "path": "W6/L1/A2/01 - Moment 1 - goes.pdf",
+     "thumb": "thumbs/W6/L1/A2/01 - Moment 1 - goes.jpg",
+     "activity": "The Way Down",
+     "label": "He goes down alone and meets an old man",
+     "bytes": 18242
+    },
+    {
+     "path": "W6/L1/A2/02 - Moment 2 - goes.pdf",
+     "thumb": "thumbs/W6/L1/A2/02 - Moment 2 - goes.jpg",
+     "activity": "The Way Down",
+     "label": "He goes into the mountains for ten years",
+     "bytes": 18473
+    },
+    {
+     "path": "W6/L1/A2/03 - Moment 3 - Alone.pdf",
+     "thumb": "thumbs/W6/L1/A2/03 - Moment 3 - Alone.jpg",
+     "activity": "The Way Down",
+     "label": "Alone, he says that God is dead",
+     "bytes": 17561
+    },
+    {
+     "path": "W6/L1/A2/04 - Moment 4 - speaks.pdf",
+     "thumb": "thumbs/W6/L1/A2/04 - Moment 4 - speaks.jpg",
+     "activity": "The Way Down",
+     "label": "He speaks to the sun and asks its blessing",
+     "bytes": 18697
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson2-i-teach-you-the-superman.html",
+   "week": 6,
+   "lesson": 2,
+   "title": "“I Teach You the Superman”",
+   "folder": "W6/L2",
+   "combined": {
+    "path": "W6/L2/Lesson 2 - all cards.pdf",
+    "bytes": 255144
+   },
+   "files": [
+    {
+     "path": "W6/L2/Pics/01 - A Rope Over an Abyss.pdf",
+     "thumb": "thumbs/W6/L2/Pics/01 - A Rope Over an Abyss.jpg",
+     "activity": "Pictures",
+     "label": "A Rope Over an Abyss",
+     "bytes": 239466
+    },
+    {
+     "path": "W6/L2/A1/01 - Sign - The Superman.pdf",
+     "thumb": "thumbs/W6/L2/A1/01 - Sign - The Superman.jpg",
+     "activity": "Two Pictures of the Future",
+     "label": "The Superman",
+     "bytes": 17722
+    },
+    {
+     "path": "W6/L2/A1/02 - Sign - The last man.pdf",
+     "thumb": "thumbs/W6/L2/A1/02 - Sign - The last man.jpg",
+     "activity": "Two Pictures of the Future",
+     "label": "The last man",
+     "bytes": 18300
+    },
+    {
+     "path": "W6/L2/A1/03 - Moment 1 - meaning.pdf",
+     "thumb": "thumbs/W6/L2/A1/03 - Moment 1 - meaning.jpg",
+     "activity": "Two Pictures of the Future",
+     "label": "“the meaning of the earth”",
+     "bytes": 21257
+    },
+    {
+     "path": "W6/L2/A1/04 - Moment 2 - maketh.pdf",
+     "thumb": "thumbs/W6/L2/A1/04 - Moment 2 - maketh.jpg",
+     "activity": "Two Pictures of the Future",
+     "label": "“maketh everything small”",
+     "bytes": 22085
+    },
+    {
+     "path": "W6/L2/A1/05 - Moment 3 - lightnin.pdf",
+     "thumb": "thumbs/W6/L2/A1/05 - Moment 3 - lightnin.jpg",
+     "activity": "Two Pictures of the Future",
+     "label": "“he is that lightning, he is that frenzy”",
+     "bytes": 21678
+    },
+    {
+     "path": "W6/L2/A1/06 - Moment 4 - We have.pdf",
+     "thumb": "thumbs/W6/L2/A1/06 - Moment 4 - We have.jpg",
+     "activity": "Two Pictures of the Future",
+     "label": "“We have discovered happiness”",
+     "bytes": 21254
+    },
+    {
+     "path": "W6/L2/A1/07 - Moment 5 - sea.pdf",
+     "thumb": "thumbs/W6/L2/A1/07 - Moment 5 - sea.jpg",
+     "activity": "Two Pictures of the Future",
+     "label": "“he is that sea”",
+     "bytes": 20981
+    },
+    {
+     "path": "W6/L2/A1/08 - Moment 6 - No.pdf",
+     "thumb": "thumbs/W6/L2/A1/08 - Moment 6 - No.jpg",
+     "activity": "Two Pictures of the Future",
+     "label": "“No shepherd, and one herd!”",
+     "bytes": 21098
+    },
+    {
+     "path": "W6/L2/A2/01 - Moment 1 - Our.pdf",
+     "thumb": "thumbs/W6/L2/A2/01 - Moment 1 - Our.jpg",
+     "activity": "Read the Images",
+     "label": "Our worth lies in going on, not in being finished",
+     "bytes": 20326
+    },
+    {
+     "path": "W6/L2/A2/02 - Moment 2 - We.pdf",
+     "thumb": "thumbs/W6/L2/A2/02 - Moment 2 - We.jpg",
+     "activity": "Read the Images",
+     "label": "We are muddied; it takes something vast to take that in",
+     "bytes": 20050
+    },
+    {
+     "path": "W6/L2/A2/03 - Moment 3 - We risky.pdf",
+     "thumb": "thumbs/W6/L2/A2/03 - Moment 3 - We risky.jpg",
+     "activity": "Read the Images",
+     "label": "We are a risky crossing with a drop below",
+     "bytes": 20942
+    },
+    {
+     "path": "W6/L2/A2/04 - Moment 4 - Seek.pdf",
+     "thumb": "thumbs/W6/L2/A2/04 - Moment 4 - Seek.jpg",
+     "activity": "Read the Images",
+     "label": "Seek meaning in this life, not beyond it",
+     "bytes": 20364
+    },
+    {
+     "path": "W6/L2/A2/05 - Moment 5 - rope.pdf",
+     "thumb": "thumbs/W6/L2/A2/05 - Moment 5 - rope.jpg",
+     "activity": "Read the Images",
+     "label": "“a rope over an abyss”",
+     "bytes": 21475
+    },
+    {
+     "path": "W6/L2/A2/06 - Moment 6 - REMAIN.pdf",
+     "thumb": "thumbs/W6/L2/A2/06 - Moment 6 - REMAIN.jpg",
+     "activity": "Read the Images",
+     "label": "“REMAIN TRUE TO THE EARTH”",
+     "bytes": 21299
+    },
+    {
+     "path": "W6/L2/A2/07 - Moment 7 - bridge.pdf",
+     "thumb": "thumbs/W6/L2/A2/07 - Moment 7 - bridge.jpg",
+     "activity": "Read the Images",
+     "label": "“a bridge and not a goal”",
+     "bytes": 20781
+    },
+    {
+     "path": "W6/L2/A2/08 - Moment 8 - polluted.pdf",
+     "thumb": "thumbs/W6/L2/A2/08 - Moment 8 - polluted.jpg",
+     "activity": "Read the Images",
+     "label": "“a polluted stream is man”",
+     "bytes": 20649
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson3-create-your-own-values.html",
+   "week": 6,
+   "lesson": 3,
+   "title": "Create Your Own Values",
+   "folder": "W6/L3",
+   "combined": {
+    "path": "W6/L3/Lesson 3 - all cards.pdf",
+    "bytes": 558764
+   },
+   "files": [
+    {
+     "path": "W6/L3/Pics/01 - Caption a Portrait.pdf",
+     "thumb": "thumbs/W6/L3/Pics/01 - Caption a Portrait.jpg",
+     "activity": "Pictures",
+     "label": "Caption a Portrait",
+     "bytes": 558764
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson4-reading-a-dangerous-thinker.html",
+   "week": 6,
+   "lesson": 4,
+   "title": "Reading a Dangerous Thinker",
+   "folder": "W6/L4",
+   "combined": {
+    "path": "W6/L4/Lesson 4 - all cards.pdf",
+    "bytes": 499290
+   },
+   "files": [
+    {
+     "path": "W6/L4/Pics/01 - A Title Page.pdf",
+     "thumb": "thumbs/W6/L4/Pics/01 - A Title Page.jpg",
+     "activity": "Pictures",
+     "label": "A Title Page",
+     "bytes": 480169
+    },
+    {
+     "path": "W6/L4/A1/01 - Sign - The text supports it.pdf",
+     "thumb": "thumbs/W6/L4/A1/01 - Sign - The text supports it.jpg",
+     "activity": "State It Fairly",
+     "label": "The text supports it",
+     "bytes": 17698
+    },
+    {
+     "path": "W6/L4/A1/02 - Sign - It twists the text.pdf",
+     "thumb": "thumbs/W6/L4/A1/02 - Sign - It twists the text.jpg",
+     "activity": "State It Fairly",
+     "label": "It twists the text",
+     "bytes": 17820
+    },
+    {
+     "path": "W6/L4/A1/03 - Moment 1 - Zarathus.pdf",
+     "thumb": "thumbs/W6/L4/A1/03 - Moment 1 - Zarathus.jpg",
+     "activity": "State It Fairly",
+     "label": "Zarathustra wants companions who give up their own will to his.",
+     "bytes": 19347
+    },
+    {
+     "path": "W6/L4/A1/04 - Moment 2 - Old.pdf",
+     "thumb": "thumbs/W6/L4/A1/04 - Moment 2 - Old.jpg",
+     "activity": "State It Fairly",
+     "label": "Old tables of values get broken by someone who is, for him, a creator.",
+     "bytes": 20066
+    },
+    {
+     "path": "W6/L4/A1/05 - Moment 3 - persons.pdf",
+     "thumb": "thumbs/W6/L4/A1/05 - Moment 3 - persons.jpg",
+     "activity": "State It Fairly",
+     "label": "A person’s virtues can grow out of that person’s passions.",
+     "bytes": 18865
+    },
+    {
+     "path": "W6/L4/A1/06 - Moment 4 - passion.pdf",
+     "thumb": "thumbs/W6/L4/A1/06 - Moment 4 - passion.jpg",
+     "activity": "State It Fairly",
+     "label": "A passion is already a virtue before a person gives it any aim.",
+     "bytes": 19229
+    },
+    {
+     "path": "W6/L4/A1/07 - Moment 5 - Believer.pdf",
+     "thumb": "thumbs/W6/L4/A1/07 - Moment 5 - Believer.jpg",
+     "activity": "State It Fairly",
+     "label": "Believers welcome the person who breaks up their tables of values.",
+     "bytes": 20022
+    },
+    {
+     "path": "W6/L4/A1/08 - Moment 6 - persons.pdf",
+     "thumb": "thumbs/W6/L4/A1/08 - Moment 6 - persons.jpg",
+     "activity": "State It Fairly",
+     "label": "A person’s own virtues may compete with one another.",
+     "bytes": 19443
+    },
+    {
+     "path": "W6/L4/A2/01 - Sign - Nietzsche himself.pdf",
+     "thumb": "thumbs/W6/L4/A2/01 - Sign - Nietzsche himself.jpg",
+     "activity": "After 1889",
+     "label": "Nietzsche himself",
+     "bytes": 18348
+    },
+    {
+     "path": "W6/L4/A2/02 - Sign - Others, later.pdf",
+     "thumb": "thumbs/W6/L4/A2/02 - Sign - Others, later.jpg",
+     "activity": "After 1889",
+     "label": "Others, later",
+     "bytes": 17128
+    },
+    {
+     "path": "W6/L4/A2/03 - Moment 1 - Chose.pdf",
+     "thumb": "thumbs/W6/L4/A2/03 - Moment 1 - Chose.jpg",
+     "activity": "After 1889",
+     "label": "Chose notes and issued them as The Will to Power",
+     "bytes": 18475
+    },
+    {
+     "path": "W6/L4/A2/04 - Moment 2 - Spoke.pdf",
+     "thumb": "thumbs/W6/L4/A2/04 - Moment 2 - Spoke.jpg",
+     "activity": "After 1889",
+     "label": "Spoke out in public against antisemitism",
+     "bytes": 18580
+    },
+    {
+     "path": "W6/L4/A2/05 - Moment 3 - Recast.pdf",
+     "thumb": "thumbs/W6/L4/A2/05 - Moment 3 - Recast.jpg",
+     "activity": "After 1889",
+     "label": "Recast the Superman as a member of a master race",
+     "bytes": 18707
+    },
+    {
+     "path": "W6/L4/A2/06 - Moment 4 - Wrote.pdf",
+     "thumb": "thumbs/W6/L4/A2/06 - Moment 4 - Wrote.jpg",
+     "activity": "After 1889",
+     "label": "Wrote of a creator who breaks old tables of values",
+     "bytes": 18920
+    },
+    {
+     "path": "W6/L4/A2/07 - Moment 5 - Picked.pdf",
+     "thumb": "thumbs/W6/L4/A2/07 - Moment 5 - Picked.jpg",
+     "activity": "After 1889",
+     "label": "Picked out fragments to support a party’s views",
+     "bytes": 19673
+    },
+    {
+     "path": "W6/L4/A2/08 - Moment 6 - Mistrust.pdf",
+     "thumb": "thumbs/W6/L4/A2/08 - Moment 6 - Mistrust.jpg",
+     "activity": "After 1889",
+     "label": "Mistrusted majorities",
+     "bytes": 17708
+    },
+    {
+     "path": "W6/L4/Walk/01 - Moment 1 - Forest.pdf",
+     "thumb": "thumbs/W6/L4/Walk/01 - Moment 1 - Forest.jpg",
+     "activity": "The Market-Place by Day",
+     "label": "When Zarathustra arrived at the nearest town which adjoineth the forest, he found many people assembled in the market-place; for it had been announced that a rope-dancer would give a performance.",
+     "bytes": 23281
+    },
+    {
+     "path": "W6/L4/Walk/02 - Moment 2 - Square.pdf",
+     "thumb": "thumbs/W6/L4/Walk/02 - Moment 2 - Square.jpg",
+     "activity": "The Market-Place by Day",
+     "label": "When Zarathustra had spoken these words, he again looked at the people, and was silent. “There they stand,” said he to his heart; “there they laugh: they understand me not; I am not the mouth for these ears.",
+     "bytes": 23646
+    },
+    {
+     "path": "W6/L4/Walk/03 - Moment 3 - Rope.pdf",
+     "thumb": "thumbs/W6/L4/Walk/03 - Moment 3 - Rope.jpg",
+     "activity": "The Market-Place by Day",
+     "label": "In the meantime, of course, the rope-dancer had commenced his performance: he had come out at a little door, and was going along the rope which was stretched between two towers, so that it hung above the market-place and the people.",
+     "bytes": 22683
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson1-where-good-came-from.html",
+   "week": 7,
+   "lesson": 1,
+   "title": "Where “Good” Came From",
+   "folder": "W7/L1",
+   "combined": {
+    "path": "W7/L1/Lesson 1 - all cards.pdf",
+    "bytes": 231504
+   },
+   "files": [
+    {
+     "path": "W7/L1/Pics/01 - Read the Title Page.pdf",
+     "thumb": "thumbs/W7/L1/Pics/01 - Read the Title Page.jpg",
+     "activity": "Pictures",
+     "label": "Read the Title Page",
+     "bytes": 219237
+    },
+    {
+     "path": "W7/L1/A1/01 - Sign - Good and bad.pdf",
+     "thumb": "thumbs/W7/L1/A1/01 - Sign - Good and bad.jpg",
+     "activity": "Two Ways to Value",
+     "label": "Good and bad",
+     "bytes": 17437
+    },
+    {
+     "path": "W7/L1/A1/02 - Sign - Good and evil.pdf",
+     "thumb": "thumbs/W7/L1/A1/02 - Sign - Good and evil.jpg",
+     "activity": "Two Ways to Value",
+     "label": "Good and evil",
+     "bytes": 17804
+    },
+    {
+     "path": "W7/L1/A1/03 - Moment 1 - aristocr.pdf",
+     "thumb": "thumbs/W7/L1/A1/03 - Moment 1 - aristocr.jpg",
+     "activity": "Two Ways to Value",
+     "label": "“the aristocratic, the powerful, the high-stationed, the high-minded”",
+     "bytes": 21835
+    },
+    {
+     "path": "W7/L1/A1/04 - Moment 2 - resentme.pdf",
+     "thumb": "thumbs/W7/L1/A1/04 - Moment 2 - resentme.jpg",
+     "activity": "Two Ways to Value",
+     "label": "“resentment becoming creative and giving birth to values”",
+     "bytes": 21608
+    },
+    {
+     "path": "W7/L1/A1/05 - Moment 3 - triumpha.pdf",
+     "thumb": "thumbs/W7/L1/A1/05 - Moment 3 - triumpha.jpg",
+     "activity": "Two Ways to Value",
+     "label": "“a triumphant affirmation of its own demands”",
+     "bytes": 21876
+    },
+    {
+     "path": "W7/L1/A1/06 - Moment 4 - its.pdf",
+     "thumb": "thumbs/W7/L1/A1/06 - Moment 4 - its.jpg",
+     "activity": "Two Ways to Value",
+     "label": "“its action is fundamentally a reaction”",
+     "bytes": 21011
+    },
+    {
+     "path": "W7/L1/A1/07 - Moment 5 - we good.pdf",
+     "thumb": "thumbs/W7/L1/A1/07 - Moment 5 - we good.jpg",
+     "activity": "Two Ways to Value",
+     "label": "“we good ones, we beautiful ones, we happy ones”",
+     "bytes": 22180
+    },
+    {
+     "path": "W7/L1/A1/08 - Moment 6 - compensa.pdf",
+     "thumb": "thumbs/W7/L1/A1/08 - Moment 6 - compensa.jpg",
+     "activity": "Two Ways to Value",
+     "label": "“compensation in an imaginary revenge”",
+     "bytes": 21664
+    },
+    {
+     "path": "W7/L1/A2/01 - Moment 1 - Those.pdf",
+     "thumb": "thumbs/W7/L1/A2/01 - Moment 1 - Those.jpg",
+     "activity": "Put His Argument in Order",
+     "label": "Those of high rank named themselves good",
+     "bytes": 20731
+    },
+    {
+     "path": "W7/L1/A2/02 - Moment 2 - two.pdf",
+     "thumb": "thumbs/W7/L1/A2/02 - Moment 2 - two.jpg",
+     "activity": "Put His Argument in Order",
+     "label": "The two pairs are still fighting it out",
+     "bytes": 20864
+    },
+    {
+     "path": "W7/L1/A2/03 - Moment 3 - rejects.pdf",
+     "thumb": "thumbs/W7/L1/A2/03 - Moment 3 - rejects.jpg",
+     "activity": "Put His Argument in Order",
+     "label": "He rejects the idea that useful acts were first called good",
+     "bytes": 21068
+    },
+    {
+     "path": "W7/L1/A2/04 - Moment 4 - revolt.pdf",
+     "thumb": "thumbs/W7/L1/A2/04 - Moment 4 - revolt.jpg",
+     "activity": "Put His Argument in Order",
+     "label": "A revolt begins that starts by saying no",
+     "bytes": 20735
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson2-beyond-good-and-evil.html",
+   "week": 7,
+   "lesson": 2,
+   "title": "Beyond Good and Evil",
+   "folder": "W7/L2",
+   "combined": {
+    "path": "W7/L2/Lesson 2 - all cards.pdf",
+    "bytes": 266406
+   },
+   "files": [
+    {
+     "path": "W7/L2/Pics/01 - Where the Sayings Sit.pdf",
+     "thumb": "thumbs/W7/L2/Pics/01 - Where the Sayings Sit.jpg",
+     "activity": "Pictures",
+     "label": "Where the Sayings Sit",
+     "bytes": 242736
+    },
+    {
+     "path": "W7/L2/A1/01 - Moment 1 - 68.pdf",
+     "thumb": "thumbs/W7/L2/A1/01 - Moment 1 - 68.jpg",
+     "activity": "Say It Plainly",
+     "label": "68. \"I did that,\" says my memory. \"I could not have done that,\" says my pride, and remains inexorable. Eventually--the memory yields.",
+     "bytes": 21184
+    },
+    {
+     "path": "W7/L2/A1/02 - Moment 2 - 108.pdf",
+     "thumb": "thumbs/W7/L2/A1/02 - Moment 2 - 108.jpg",
+     "activity": "Say It Plainly",
+     "label": "108. There is no such thing as moral phenomena, but only a moral interpretation of phenomena.",
+     "bytes": 21239
+    },
+    {
+     "path": "W7/L2/A1/03 - Moment 3 - 116.pdf",
+     "thumb": "thumbs/W7/L2/A1/03 - Moment 3 - 116.jpg",
+     "activity": "Say It Plainly",
+     "label": "116. The great epochs of our life are at the points when we gain courage to rebaptize our badness as the best in us.",
+     "bytes": 20979
+    },
+    {
+     "path": "W7/L2/A1/04 - Moment 4 - 146.pdf",
+     "thumb": "thumbs/W7/L2/A1/04 - Moment 4 - 146.jpg",
+     "activity": "Say It Plainly",
+     "label": "146. He who fights with monsters should be careful lest he thereby become a monster. And if thou gaze long into an abyss, the abyss will also gaze into thee.",
+     "bytes": 21617
+    },
+    {
+     "path": "W7/L2/A1/05 - Moment 5 - 153.pdf",
+     "thumb": "thumbs/W7/L2/A1/05 - Moment 5 - 153.jpg",
+     "activity": "Say It Plainly",
+     "label": "153. What is done out of love always takes place beyond good and evil.",
+     "bytes": 22329
+    },
+    {
+     "path": "W7/L2/A1/06 - Moment 6 - 156.pdf",
+     "thumb": "thumbs/W7/L2/A1/06 - Moment 6 - 156.jpg",
+     "activity": "Say It Plainly",
+     "label": "156. Insanity in individuals is something rare--but in groups, parties, nations, and epochs it is the rule.",
+     "bytes": 21176
+    },
+    {
+     "path": "W7/L2/A1/07 - Moment 7 - Watch.pdf",
+     "thumb": "thumbs/W7/L2/A1/07 - Moment 7 - Watch.jpg",
+     "activity": "Say It Plainly",
+     "label": "Watch what your struggle turns you into",
+     "bytes": 18957
+    },
+    {
+     "path": "W7/L2/A1/08 - Moment 8 - Pride.pdf",
+     "thumb": "thumbs/W7/L2/A1/08 - Moment 8 - Pride.jpg",
+     "activity": "Say It Plainly",
+     "label": "Pride can win an argument with memory",
+     "bytes": 18572
+    },
+    {
+     "path": "W7/L2/A1/09 - Moment 9 - crowd.pdf",
+     "thumb": "thumbs/W7/L2/A1/09 - Moment 9 - crowd.jpg",
+     "activity": "Say It Plainly",
+     "label": "A crowd can lose its mind more readily than a person",
+     "bytes": 18882
+    },
+    {
+     "path": "W7/L2/A1/10 - Moment 10 - Right.pdf",
+     "thumb": "thumbs/W7/L2/A1/10 - Moment 10 - Right.jpg",
+     "activity": "Say It Plainly",
+     "label": "Right and wrong are readings we give to events",
+     "bytes": 18534
+    },
+    {
+     "path": "W7/L2/A1/11 - Moment 11 - act love.pdf",
+     "thumb": "thumbs/W7/L2/A1/11 - Moment 11 - act love.jpg",
+     "activity": "Say It Plainly",
+     "label": "An act of love is not weighed on the scale of good and evil",
+     "bytes": 18778
+    },
+    {
+     "path": "W7/L2/A1/12 - Moment 12 - great.pdf",
+     "thumb": "thumbs/W7/L2/A1/12 - Moment 12 - great.jpg",
+     "activity": "Say It Plainly",
+     "label": "A great moment renames what we thought was bad",
+     "bytes": 19031
+    },
+    {
+     "path": "W7/L2/A2/01 - Sign - 68.pdf",
+     "thumb": "thumbs/W7/L2/A2/01 - Sign - 68.jpg",
+     "activity": "Test Them on the Novel",
+     "label": "68",
+     "bytes": 17619
+    },
+    {
+     "path": "W7/L2/A2/02 - Sign - 108.pdf",
+     "thumb": "thumbs/W7/L2/A2/02 - Sign - 108.jpg",
+     "activity": "Test Them on the Novel",
+     "label": "108",
+     "bytes": 17717
+    },
+    {
+     "path": "W7/L2/A2/03 - Sign - 116.pdf",
+     "thumb": "thumbs/W7/L2/A2/03 - Sign - 116.jpg",
+     "activity": "Test Them on the Novel",
+     "label": "116",
+     "bytes": 17408
+    },
+    {
+     "path": "W7/L2/A2/04 - Sign - 146.pdf",
+     "thumb": "thumbs/W7/L2/A2/04 - Sign - 146.jpg",
+     "activity": "Test Them on the Novel",
+     "label": "146",
+     "bytes": 17658
+    },
+    {
+     "path": "W7/L2/A2/05 - Sign - 153.pdf",
+     "thumb": "thumbs/W7/L2/A2/05 - Sign - 153.jpg",
+     "activity": "Test Them on the Novel",
+     "label": "153",
+     "bytes": 17916
+    },
+    {
+     "path": "W7/L2/A2/06 - Sign - 156.pdf",
+     "thumb": "thumbs/W7/L2/A2/06 - Sign - 156.jpg",
+     "activity": "Test Them on the Novel",
+     "label": "156",
+     "bytes": 17834
+    },
+    {
+     "path": "W7/L2/A2/07 - Moment 1 - Victor.pdf",
+     "thumb": "thumbs/W7/L2/A2/07 - Moment 1 - Victor.jpg",
+     "activity": "Test Them on the Novel",
+     "label": "Victor, near death: “nor do I find it blamable”",
+     "bytes": 20065
+    },
+    {
+     "path": "W7/L2/A2/08 - Moment 2 - Justine.pdf",
+     "thumb": "thumbs/W7/L2/A2/08 - Moment 2 - Justine.jpg",
+     "activity": "Test Them on the Novel",
+     "label": "Justine: “I almost began to think that I was the monster that he said I was”",
+     "bytes": 21842
+    },
+    {
+     "path": "W7/L2/A2/09 - Moment 3 - Creature.pdf",
+     "thumb": "thumbs/W7/L2/A2/09 - Moment 3 - Creature.jpg",
+     "activity": "Test Them on the Novel",
+     "label": "The Creature: “Evil thenceforth became my good.”",
+     "bytes": 20328
+    },
+    {
+     "path": "W7/L2/A2/10 - Moment 4 - Victor.pdf",
+     "thumb": "thumbs/W7/L2/A2/10 - Moment 4 - Victor.jpg",
+     "activity": "Test Them on the Novel",
+     "label": "Victor: “Again do I vow vengeance”",
+     "bytes": 20339
+    },
+    {
+     "path": "W7/L2/A2/11 - Moment 5 - court.pdf",
+     "thumb": "thumbs/W7/L2/A2/11 - Moment 5 - court.jpg",
+     "activity": "Test Them on the Novel",
+     "label": "In court: “Elizabeth’s simple and powerful appeal”",
+     "bytes": 21693
+    },
+    {
+     "path": "W7/L2/A2/12 - Moment 6 - same.pdf",
+     "thumb": "thumbs/W7/L2/A2/12 - Moment 6 - same.jpg",
+     "activity": "Test Them on the Novel",
+     "label": "The same court: “the public indignation was turned with renewed violence”",
+     "bytes": 21310
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson3-did-victor-become-a-monster.html",
+   "week": 7,
+   "lesson": 3,
+   "title": "Did Victor Become a Monster?",
+   "folder": "W7/L3",
+   "combined": {
+    "path": "W7/L3/Lesson 3 - all cards.pdf",
+    "bytes": 225240
+   },
+   "files": [
+    {
+     "path": "W7/L3/Pics/01 - Works Cited.pdf",
+     "thumb": "thumbs/W7/L3/Pics/01 - Works Cited.jpg",
+     "activity": "Pictures",
+     "label": "Works Cited",
+     "bytes": 225240
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson4-who-decides-what-is-good.html",
+   "week": 7,
+   "lesson": 4,
+   "title": "Who Decides What Is Good?",
+   "folder": "W7/L4",
+   "combined": {
+    "path": "W7/L4/Lesson 4 - all cards.pdf",
+    "bytes": 183893
+   },
+   "files": [
+    {
+     "path": "W7/L4/Pics/01 - A Title Page.pdf",
+     "thumb": "thumbs/W7/L4/Pics/01 - A Title Page.jpg",
+     "activity": "Pictures",
+     "label": "A Title Page",
+     "bytes": 163950
+    },
+    {
+     "path": "W7/L4/A1/01 - Sign - The good is given.pdf",
+     "thumb": "thumbs/W7/L4/A1/01 - Sign - The good is given.jpg",
+     "activity": "Three Answers",
+     "label": "The good is given",
+     "bytes": 17838
+    },
+    {
+     "path": "W7/L4/A1/02 - Sign - The good is made.pdf",
+     "thumb": "thumbs/W7/L4/A1/02 - Sign - The good is made.jpg",
+     "activity": "Three Answers",
+     "label": "The good is made",
+     "bytes": 18029
+    },
+    {
+     "path": "W7/L4/A1/03 - Sign - A maker owes something.pdf",
+     "thumb": "thumbs/W7/L4/A1/03 - Sign - A maker owes something.jpg",
+     "activity": "Three Answers",
+     "label": "A maker owes something",
+     "bytes": 18994
+    },
+    {
+     "path": "W7/L4/A1/04 - Moment 1 - person.pdf",
+     "thumb": "thumbs/W7/L4/A1/04 - Moment 1 - person.jpg",
+     "activity": "Three Answers",
+     "label": "A person may want something else, yet there is a good to be found and aimed at.",
+     "bytes": 20375
+    },
+    {
+     "path": "W7/L4/A1/05 - Moment 2 - Ask.pdf",
+     "thumb": "thumbs/W7/L4/A1/05 - Moment 2 - Ask.jpg",
+     "activity": "Three Answers",
+     "label": "Ask of a moral word who first used it, and what they wanted.",
+     "bytes": 19572
+    },
+    {
+     "path": "W7/L4/A1/06 - Moment 3 - Someone.pdf",
+     "thumb": "thumbs/W7/L4/A1/06 - Moment 3 - Someone.jpg",
+     "activity": "Three Answers",
+     "label": "Someone who gives life and walks away has still left a debt behind.",
+     "bytes": 20533
+    },
+    {
+     "path": "W7/L4/A1/07 - Moment 4 - right.pdf",
+     "thumb": "thumbs/W7/L4/A1/07 - Moment 4 - right.jpg",
+     "activity": "Three Answers",
+     "label": "What is right holds whether or not a single person agrees.",
+     "bytes": 18689
+    },
+    {
+     "path": "W7/L4/A1/08 - Moment 5 - When old.pdf",
+     "thumb": "thumbs/W7/L4/A1/08 - Moment 5 - When old.jpg",
+     "activity": "Three Answers",
+     "label": "When the old reasons fail, people have to write new standards for themselves.",
+     "bytes": 19438
+    },
+    {
+     "path": "W7/L4/A1/09 - Moment 6 - Before.pdf",
+     "thumb": "thumbs/W7/L4/A1/09 - Moment 6 - Before.jpg",
+     "activity": "Three Answers",
+     "label": "Before you make something that can suffer, ask what you will have to do for it.",
+     "bytes": 20787
+    },
+    {
+     "path": "W7/L4/Walk/01 - Moment 1 - Victor.pdf",
+     "thumb": "thumbs/W7/L4/Walk/01 - Moment 1 - Victor.jpg",
+     "activity": "A Room of Voices",
+     "label": "In a fit of enthusiastic madness I created a rational creature and was bound towards him to assure, as far as was in my power, his happiness and well-being. This was my duty, but there was another still paramount to that. My duties towards the beings of my own species had greater claims to my attention because they included a greater proportion of happiness or misery.",
+     "bytes": 23370
+    },
+    {
+     "path": "W7/L4/Walk/02 - Moment 2 - Creature.pdf",
+     "thumb": "thumbs/W7/L4/Walk/02 - Moment 2 - Creature.jpg",
+     "activity": "A Room of Voices",
+     "label": "Oh, Frankenstein, be not equitable to every other and trample upon me alone, to whom thy justice, and even thy clemency and affection, is most due. Remember that I am thy creature; I ought to be thy Adam, but I am rather the fallen angel, whom thou drivest from joy for no misdeed. Everywhere I see bliss, from which I alone am irrevocably excluded.",
+     "bytes": 26046
+    },
+    {
+     "path": "W7/L4/Walk/03 - Moment 3 - Walton.pdf",
+     "thumb": "thumbs/W7/L4/Walk/03 - Moment 3 - Walton.jpg",
+     "activity": "A Room of Voices",
+     "label": "“Alas! Yes; I cannot withstand their demands. I cannot lead them unwillingly to danger, and I must return.”",
+     "bytes": 25531
+    },
+    {
+     "path": "W7/L4/Walk/04 - Moment 4 - Zarathus.pdf",
+     "thumb": "thumbs/W7/L4/Walk/04 - Moment 4 - Zarathus.jpg",
+     "activity": "A Room of Voices",
+     "label": "Behold the good and just! Whom do they hate most? Him who breaketh up their tables of values, the breaker, the law-breaker:—he, however, is the creator.",
+     "bytes": 25499
+    },
+    {
+     "path": "W7/L4/Walk/05 - Moment 5 - Genealog.pdf",
+     "thumb": "thumbs/W7/L4/Walk/05 - Moment 5 - Genealog.jpg",
+     "activity": "A Room of Voices",
+     "label": "Much rather has it been the good themselves, that is, the aristocratic, the powerful, the high-stationed, the high-minded, who have felt that they themselves were good, and that their actions were good, that is to say of the first order, in contradistinction to all the low, the low-minded, the vulgar, and the plebeian. It was out of this pathos of distance that they first arrogated the right to create values for their own profit, and to coin the names of such values: what had they to do with utility?",
+     "bytes": 24570
+    },
+    {
+     "path": "W7/L4/Walk/06 - Moment 6 - Aphorism.pdf",
+     "thumb": "thumbs/W7/L4/Walk/06 - Moment 6 - Aphorism.jpg",
+     "activity": "A Room of Voices",
+     "label": "What is done out of love always takes place beyond good and evil.",
+     "bytes": 25472
+    }
+   ]
+  },
+  {
+   "page": "m2-project1-choose.html",
+   "heading": "Project 1",
+   "title": "Choose Your Format",
+   "folder": "Project 1",
+   "combined": {
+    "path": "Project 1/Project 1 - all cards.pdf",
+    "bytes": 394191
+   },
+   "files": [
+    {
+     "path": "Project 1/Pics/01 - What an Artist Chose to Show.pdf",
+     "thumb": "thumbs/Project 1/Pics/01 - What an Artist Chose to Show.jpg",
+     "activity": "Pictures",
+     "label": "What an Artist Chose to Show",
+     "bytes": 385401
+    },
+    {
+     "path": "Project 1/A1/01 - Sign - Too broad.pdf",
+     "thumb": "thumbs/Project 1/A1/01 - Sign - Too broad.jpg",
+     "activity": "Sort the Questions",
+     "label": "Too broad",
+     "bytes": 16590
+    },
+    {
+     "path": "Project 1/A1/02 - Sign - A fact.pdf",
+     "thumb": "thumbs/Project 1/A1/02 - Sign - A fact.jpg",
+     "activity": "Sort the Questions",
+     "label": "A fact",
+     "bytes": 16857
+    },
+    {
+     "path": "Project 1/A1/03 - Sign - Arguable.pdf",
+     "thumb": "thumbs/Project 1/A1/03 - Sign - Arguable.jpg",
+     "activity": "Sort the Questions",
+     "label": "Arguable",
+     "bytes": 17603
+    },
+    {
+     "path": "Project 1/A1/04 - Moment 1 - Frankens.pdf",
+     "thumb": "thumbs/Project 1/A1/04 - Moment 1 - Frankens.jpg",
+     "activity": "Sort the Questions",
+     "label": "What is Frankenstein about?",
+     "bytes": 18729
+    },
+    {
+     "path": "Project 1/A1/05 - Moment 2 - Where.pdf",
+     "thumb": "thumbs/Project 1/A1/05 - Moment 2 - Where.jpg",
+     "activity": "Sort the Questions",
+     "label": "Where does Victor go to study?",
+     "bytes": 18874
+    },
+    {
+     "path": "Project 1/A1/06 - Moment 3 - Did.pdf",
+     "thumb": "thumbs/Project 1/A1/06 - Moment 3 - Did.jpg",
+     "activity": "Sort the Questions",
+     "label": "Did Victor owe the Creature care from its first night?",
+     "bytes": 19590
+    },
+    {
+     "path": "Project 1/A1/07 - Moment 4 - science.pdf",
+     "thumb": "thumbs/Project 1/A1/07 - Moment 4 - science.jpg",
+     "activity": "Sort the Questions",
+     "label": "Is science good or bad?",
+     "bytes": 17970
+    },
+    {
+     "path": "Project 1/A1/08 - Moment 5 - Does.pdf",
+     "thumb": "thumbs/Project 1/A1/08 - Moment 5 - Does.jpg",
+     "activity": "Sort the Questions",
+     "label": "Does Walton’s loneliness make him a better listener than Victor is?",
+     "bytes": 19927
+    },
+    {
+     "path": "Project 1/A1/09 - Moment 6 - whom.pdf",
+     "thumb": "thumbs/Project 1/A1/09 - Moment 6 - whom.jpg",
+     "activity": "Sort the Questions",
+     "label": "To whom does Walton write his letters?",
+     "bytes": 18857
+    }
+   ]
+  },
+  {
+   "page": "m2-project2-research-desk.html",
+   "heading": "Project 2",
+   "title": "The Research Desk",
+   "folder": "Project 2",
+   "combined": {
+    "path": "Project 2/Project 2 - all cards.pdf",
+    "bytes": 985396
+   },
+   "files": [
+    {
+     "path": "Project 2/Pics/01 - Two Title Pages.pdf",
+     "thumb": "thumbs/Project 2/Pics/01 - Two Title Pages.jpg",
+     "activity": "Pictures",
+     "label": "Two Title Pages",
+     "bytes": 161760
+    },
+    {
+     "path": "Project 2/Pics/02 - Two Title Pages.pdf",
+     "thumb": "thumbs/Project 2/Pics/02 - Two Title Pages.jpg",
+     "activity": "Pictures",
+     "label": "Two Title Pages",
+     "bytes": 419504
+    },
+    {
+     "path": "Project 2/Pics/03 - A Review from 1818.pdf",
+     "thumb": "thumbs/Project 2/Pics/03 - A Review from 1818.jpg",
+     "activity": "Pictures",
+     "label": "A Review from 1818",
+     "bytes": 437464
+    },
+    {
+     "path": "Project 2/A1/01 - Sign - Primary.pdf",
+     "thumb": "thumbs/Project 2/A1/01 - Sign - Primary.jpg",
+     "activity": "A Review from 1818",
+     "label": "Primary",
+     "bytes": 18293
+    },
+    {
+     "path": "Project 2/A1/02 - Sign - Secondary.pdf",
+     "thumb": "thumbs/Project 2/A1/02 - Sign - Secondary.jpg",
+     "activity": "A Review from 1818",
+     "label": "Secondary",
+     "bytes": 18042
+    },
+    {
+     "path": "Project 2/A1/03 - Moment 1 - review.pdf",
+     "thumb": "thumbs/Project 2/A1/03 - Moment 1 - review.jpg",
+     "activity": "A Review from 1818",
+     "label": "A review of the novel printed in March 1818",
+     "bytes": 19079
+    },
+    {
+     "path": "Project 2/A1/04 - Moment 2 - 2021.pdf",
+     "thumb": "thumbs/Project 2/A1/04 - Moment 2 - 2021.jpg",
+     "activity": "A Review from 1818",
+     "label": "A 2021 article on using the novel to teach ethics",
+     "bytes": 19020
+    },
+    {
+     "path": "Project 2/A1/05 - Moment 3 - Shelleys.pdf",
+     "thumb": "thumbs/Project 2/A1/05 - Moment 3 - Shelleys.jpg",
+     "activity": "A Review from 1818",
+     "label": "Shelley’s own introduction of 1831",
+     "bytes": 20264
+    },
+    {
+     "path": "Project 2/A1/06 - Moment 4 - 2018.pdf",
+     "thumb": "thumbs/Project 2/A1/06 - Moment 4 - 2018.jpg",
+     "activity": "A Review from 1818",
+     "label": "A 2018 editorial by a philosopher about the novel",
+     "bytes": 19633
+    },
+    {
+     "path": "Project 2/A1/07 - Moment 5 - account.pdf",
+     "thumb": "thumbs/Project 2/A1/07 - Moment 5 - account.jpg",
+     "activity": "A Review from 1818",
+     "label": "An account of galvanism written in Shelley’s lifetime",
+     "bytes": 21107
+    },
+    {
+     "path": "Project 2/A1/08 - Moment 6 - recent.pdf",
+     "thumb": "thumbs/Project 2/A1/08 - Moment 6 - recent.jpg",
+     "activity": "A Review from 1818",
+     "label": "A recent study of scientists shown in films",
+     "bytes": 19679
+    }
+   ]
+  },
+  {
+   "page": "m2-project3-build.html",
+   "heading": "Project 3",
+   "title": "Build It",
+   "folder": "Project 3",
+   "combined": {
+    "path": "Project 3/Project 3 - all cards.pdf",
+    "bytes": 543720
+   },
+   "files": [
+    {
+     "path": "Project 3/Pics/01 - A Primary Source on the Page.pdf",
+     "thumb": "thumbs/Project 3/Pics/01 - A Primary Source on the Page.jpg",
+     "activity": "Pictures",
+     "label": "A Primary Source on the Page",
+     "bytes": 543720
+    }
+   ]
+  },
+  {
+   "page": "m2-project4-revise.html",
+   "heading": "Project 4",
+   "title": "Revise",
+   "folder": "Project 4",
+   "combined": {
+    "path": "Project 4/Project 4 - all cards.pdf",
+    "bytes": 410870
+   },
+   "files": [
+    {
+     "path": "Project 4/Pics/01 - An Author on Her Changes.pdf",
+     "thumb": "thumbs/Project 4/Pics/01 - An Author on Her Changes.jpg",
+     "activity": "Pictures",
+     "label": "An Author on Her Changes",
+     "bytes": 400914
+    },
+    {
+     "path": "Project 4/A1/01 - Sign - Revising.pdf",
+     "thumb": "thumbs/Project 4/A1/01 - Sign - Revising.jpg",
+     "activity": "Revising or Polishing?",
+     "label": "Revising",
+     "bytes": 18304
+    },
+    {
+     "path": "Project 4/A1/02 - Sign - Polishing.pdf",
+     "thumb": "thumbs/Project 4/A1/02 - Sign - Polishing.jpg",
+     "activity": "Revising or Polishing?",
+     "label": "Polishing",
+     "bytes": 18183
+    },
+    {
+     "path": "Project 4/A1/03 - Moment 1 - Rewrite.pdf",
+     "thumb": "thumbs/Project 4/A1/03 - Moment 1 - Rewrite.jpg",
+     "activity": "Revising or Polishing?",
+     "label": "Rewrite the opening so the claim is clear",
+     "bytes": 19615
+    },
+    {
+     "path": "Project 4/A1/04 - Moment 2 - Even.pdf",
+     "thumb": "thumbs/Project 4/A1/04 - Moment 2 - Even.jpg",
+     "activity": "Revising or Polishing?",
+     "label": "Even out the sound levels in a recording",
+     "bytes": 18524
+    },
+    {
+     "path": "Project 4/A1/05 - Moment 3 - Add.pdf",
+     "thumb": "thumbs/Project 4/A1/05 - Moment 3 - Add.jpg",
+     "activity": "Revising or Polishing?",
+     "label": "Add the counter-view that was missing",
+     "bytes": 19771
+    },
+    {
+     "path": "Project 4/A1/06 - Moment 4 - Fix.pdf",
+     "thumb": "thumbs/Project 4/A1/06 - Moment 4 - Fix.jpg",
+     "activity": "Revising or Polishing?",
+     "label": "Fix a comma in the third paragraph",
+     "bytes": 19309
+    },
+    {
+     "path": "Project 4/A1/07 - Moment 5 - Cut.pdf",
+     "thumb": "thumbs/Project 4/A1/07 - Moment 5 - Cut.jpg",
+     "activity": "Revising or Polishing?",
+     "label": "Cut a scene that repeats a point",
+     "bytes": 17921
+    },
+    {
+     "path": "Project 4/A1/08 - Moment 6 - Set.pdf",
+     "thumb": "thumbs/Project 4/A1/08 - Moment 6 - Set.jpg",
+     "activity": "Revising or Polishing?",
+     "label": "Set the Works Cited spacing to double",
+     "bytes": 19865
+    }
+   ]
+  },
+  {
+   "page": "m2-project5-finish-and-submit.html",
+   "heading": "Project 5",
+   "title": "Finish and Submit",
+   "folder": "Project 5",
+   "combined": {
+    "path": "Project 5/Project 5 - all cards.pdf",
+    "bytes": 438025
+   },
+   "files": [
+    {
+     "path": "Project 5/Pics/01 - A Review With a Supplied Name.pdf",
+     "thumb": "thumbs/Project 5/Pics/01 - A Review With a Supplied Name.jpg",
+     "activity": "Pictures",
+     "label": "A Review With a Supplied Name",
+     "bytes": 438025
+    }
+   ]
+  }
+ ]
+}
