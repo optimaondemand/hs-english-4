@@ -1,0 +1,3302 @@
+{
+ "module": "English 4 · Ancient Wisdom",
+ "look": {
+  "accent": "#8A2E3B",
+  "paper": "#FBFAF7",
+  "ink": "#1F2F4A",
+  "muted": "#4A566B"
+ },
+ "lessons": [
+  {
+   "page": "w1-lesson1-the-pause-before-the-battle.html",
+   "title": "The Pause Before the Battle",
+   "ftitle": "Pause",
+   "week": 1,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Katar, a stabbing dagger, and sheath, India, 1700s (turned on its side)",
+       "credit": "Katar, a stabbing dagger, and sheath, India, 1700s (turned on its side). Cleveland Museum of Art, CC0.",
+       "alt": "A dagger with a gold-inlaid handle lying beside its red velvet sheath",
+       "short": "Katar a"
+      },
+      {
+       "type": "picture",
+       "img": "leaf",
+       "label": "Bhagavadgītā, Indo-Aryan Ms. 173, 1729",
+       "credit": "Bhagavadgītā, Indo-Aryan Ms. 173, 1729. South Asian Rare Book Collection, Asian Division, Library of Congress.",
+       "alt": "A manuscript leaf with black Sanskrit writing between red ruled margins, with red marks among the lines and page numbers at the right edge",
+       "short": "A manuscript"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-act-and-let-go.html",
+   "title": "Act, and Let Go",
+   "ftitle": "Act",
+   "week": 1,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Edward Lear, Hardwar, India, 1875 (detail)",
+       "credit": "Edward Lear, Hardwar, India, 1875 (detail). Cleveland Museum of Art, CC0.",
+       "alt": "A watercolor of pale mountains above the buildings and river steps of Hardwar",
+       "short": "Edward Lear"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "ftitle": "Writer's",
+   "week": 1,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Text from a page of a Razm-nama, a Persian book of the Mahabharata (detail), 1616–17",
+       "credit": "Text from a page of a Razm-nama, a Persian book of the Mahabharata (detail), 1616–17. Cleveland Museum of Art, CC0.",
+       "alt": "A page of Persian writing from a manuscript of the Mahabharata",
+       "short": "Text from a"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "despondent",
+       "pos": "adjective",
+       "text": "Dejected.",
+       "short": "despondent"
+      },
+      {
+       "type": "word",
+       "label": "inglorious",
+       "pos": "adjective",
+       "text": "Disgraceful.",
+       "short": "inglorious"
+      },
+      {
+       "type": "word",
+       "label": "garb",
+       "pos": "noun",
+       "text": "A style of clothing; an outward appearance.",
+       "short": "garb"
+      },
+      {
+       "type": "word",
+       "label": "steadfast",
+       "pos": "adjective",
+       "text": "Fixed or unchanging; firmly loyal or constant.",
+       "short": "steadfast"
+      },
+      {
+       "type": "word",
+       "label": "buckler",
+       "pos": "noun",
+       "text": "A small, round shield carried in the hand or worn on the arm.",
+       "short": "buckler"
+      },
+      {
+       "type": "word",
+       "label": "assail",
+       "pos": "verb",
+       "text": "To attack violently; to trouble or beset.",
+       "short": "assail"
+      },
+      {
+       "type": "word",
+       "label": "serenity",
+       "pos": "noun",
+       "text": "The state or quality of being serene: calm and untroubled.",
+       "short": "serenity"
+      },
+      {
+       "type": "word",
+       "label": "yoga",
+       "pos": "noun",
+       "text": "A Hindu discipline of the body and mind, including meditation, that seeks deep spiritual insight and calm.",
+       "short": "yoga"
+      }
+     ],
+     "folder": "Words"
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-the-steadfast-soul.html",
+   "title": "The Steadfast Soul",
+   "ftitle": "Steadfast",
+   "week": 1,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Vabhruvahana approaches Arjuna, from a Razm-nama, a Persian book of the Mahabharata (detail), about 1610–17",
+       "credit": "Vabhruvahana approaches Arjuna, from a Razm-nama, a Persian book of the Mahabharata (detail), about 1610–17. Cleveland Museum of Art, CC0.",
+       "alt": "A painted page: a seated king holding a bow, a young man bowing to him, and two bearded men seated nearby",
+       "short": "Vabhruvahana"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Drawings",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "drawn1",
+       "selector": "svg[aria-label^=\"A tortoise\"]",
+       "label": "Draws in",
+       "alt": "A tortoise with its feet drawn toward its shell",
+       "short": "Draws in"
+      },
+      {
+       "type": "picture",
+       "img": "drawn2",
+       "selector": "svg[aria-label^=\"Rivers\"]",
+       "label": "Takes in, and does not overflow",
+       "alt": "Rivers running into a level sea",
+       "short": "Takes in, and does not overflow"
+      }
+     ],
+     "folder": "Drawn",
+     "verify": []
+    },
+    {
+     "name": "One Step Leads to the Next",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "First"
+      },
+      {
+       "type": "sign",
+       "label": "Second"
+      },
+      {
+       "type": "sign",
+       "label": "Third"
+      },
+      {
+       "type": "sign",
+       "label": "Fourth"
+      },
+      {
+       "type": "sign",
+       "label": "Fifth"
+      },
+      {
+       "type": "sign",
+       "label": "Sixth"
+      },
+      {
+       "type": "moment",
+       "text": "fierce passion",
+       "short": "fierce",
+       "cite": "(Bhagavad Gita, ch. 2)"
+      },
+      {
+       "type": "moment",
+       "text": "“Lets noble purpose go”",
+       "short": "Lets noble",
+       "cite": "(Bhagavad Gita, ch. 2)"
+      },
+      {
+       "type": "moment",
+       "text": "Attraction",
+       "short": "Attraction",
+       "cite": "(Bhagavad Gita, ch. 2)"
+      },
+      {
+       "type": "moment",
+       "text": "“the memory--all betrayed--”",
+       "short": "the",
+       "cite": "(Bhagavad Gita, ch. 2)"
+      },
+      {
+       "type": "moment",
+       "text": "Recklessness",
+       "short": "Recklessness",
+       "cite": "(Bhagavad Gita, ch. 2)"
+      }
+     ],
+     "folder": "One Step L"
+    },
+    {
+     "name": "The Field Before the Battle",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The halted chariot"
+      },
+      {
+       "type": "sign",
+       "label": "The standards on one side"
+      },
+      {
+       "type": "sign",
+       "label": "The standards on the other side"
+      },
+      {
+       "type": "sign",
+       "label": "The conch shell"
+      },
+      {
+       "type": "sign",
+       "label": "The open ground between"
+      },
+      {
+       "type": "passage",
+       "place": "The halted chariot",
+       "paras": [
+        "Arjuna.\nWhat is his mark who hath that steadfast heart,\nConfirmed in holy meditation? How\nKnow we his speech, Kesava? Sits he, moves he\nLike other men?"
+       ],
+       "cite": "Bhagavad-Gita, Chapter II: Third Part",
+       "short": "Chariot"
+      },
+      {
+       "type": "passage",
+       "place": "The standards on one side",
+       "paras": [
+        "When one, O Pritha's Son!\nAbandoning desires which shake the mind--\nFinds in his soul full comfort for his soul,\nHe hath attained the Yog--that man is such!\nIn sorrows not dejected, and in joys\nNot overjoyed; dwelling outside the stress\nOf passion, fear, and anger; fixed in calms\nOf lofty contemplation;--such an one\nIs Muni, is the Sage, the true Recluse!"
+       ],
+       "cite": "Bhagavad-Gita, Chapter II: Third Part",
+       "short": "West host"
+      },
+      {
+       "type": "passage",
+       "place": "The standards on the other side",
+       "paras": [
+        "But, if one deals with objects of the sense\nNot loving and not hating, making them\nServe his free soul, which rests serenely lord,\nLo! such a man comes to tranquillity;\nAnd out of that tranquillity shall rise\nThe end and healing of his earthly pains,\nSince the will governed sets the soul at peace."
+       ],
+       "cite": "Bhagavad-Gita, Chapter II: Third Part",
+       "short": "East host"
+      },
+      {
+       "type": "passage",
+       "place": "The conch shell",
+       "paras": [
+        "And like the ocean, day by day receiving\nFloods from all lands, which never overflows\nIts boundary-line not leaping, and not leaving,\nFed by the rivers, but unswelled by those;--"
+       ],
+       "cite": "Bhagavad-Gita, Chapter II: Third Part",
+       "short": "Conch"
+      },
+      {
+       "type": "passage",
+       "place": "The conch shell",
+       "paras": [
+        "So is the perfect one! to his soul's ocean\nThe world of sense pours streams of witchery;\nThey leave him as they find, without commotion,\nTaking their tribute, but remaining sea."
+       ],
+       "cite": "Bhagavad-Gita, Chapter II: Third Part",
+       "short": "Conch"
+      },
+      {
+       "type": "passage",
+       "place": "The open ground between",
+       "paras": [
+        "He who shall draw\nAs the wise tortoise draws its four feet safe\nUnder its shield, his five frail senses back\nUnder the spirit's buckler from the world\nWhich else assails them, such an one, my Prince!\nHath wisdom's mark!"
+       ],
+       "cite": "Bhagavad-Gita, Chapter II: Third Part",
+       "short": "Ground"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-in-the-beginning.html",
+   "title": "In the Beginning",
+   "ftitle": "Beginning",
+   "week": 2,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Text from a page of a Latin Bible, southern France, about 1275–1300 (detail)",
+       "credit": "Text from a page of a Latin Bible, southern France, about 1275–1300 (detail). Cleveland Museum of Art, CC0.",
+       "alt": "A page of a handwritten Latin Bible with two columns of brown and red lettering",
+       "short": "Text from a"
+      },
+      {
+       "type": "picture",
+       "img": "marc",
+       "label": "Franz Marc, Genesis II, 1914, color woodcut",
+       "credit": "Franz Marc, Genesis II, 1914, color woodcut. Cleveland Museum of Art, CC0.",
+       "alt": "A color woodcut of animals in black, green and yellow, their heads and manes curving into the shapes around them",
+       "short": "A color"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Set Each Day in Its Place",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Day 1"
+      },
+      {
+       "type": "sign",
+       "label": "Day 2"
+      },
+      {
+       "type": "sign",
+       "label": "Day 3"
+      },
+      {
+       "type": "sign",
+       "label": "Day 4"
+      },
+      {
+       "type": "sign",
+       "label": "Day 5"
+      },
+      {
+       "type": "sign",
+       "label": "Day 6"
+      },
+      {
+       "type": "moment",
+       "text": "“Let the waters bring forth abundantly”",
+       "short": "Let the",
+       "cite": "(Gen. 1)"
+      },
+      {
+       "type": "moment",
+       "text": "“Let there be a firmament”",
+       "short": "Let there be",
+       "cite": "(Gen. 1)"
+      },
+      {
+       "type": "moment",
+       "text": "“Let the earth bring forth the living creature”",
+       "short": "Let the",
+       "cite": "(Gen. 1)"
+      },
+      {
+       "type": "moment",
+       "text": "“Let there be light”",
+       "short": "Let there be",
+       "cite": "(Gen. 1)"
+      },
+      {
+       "type": "moment",
+       "text": "“Let there be lights in the firmament of the heaven”",
+       "short": "Let there be",
+       "cite": "(Gen. 1)"
+      },
+      {
+       "type": "moment",
+       "text": "“let the dry land appear”",
+       "short": "let the dry",
+       "cite": "(Gen. 1)"
+      }
+     ],
+     "folder": "Set Each D"
+    },
+    {
+     "name": "Two Tellings",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Chapter 1"
+      },
+      {
+       "type": "sign",
+       "label": "Chapter 2"
+      },
+      {
+       "type": "moment",
+       "text": "“formed man of the dust of the ground”",
+       "short": "formed man"
+      },
+      {
+       "type": "moment",
+       "text": "“after our likeness”",
+       "short": "after our",
+       "cite": "(Gen. 1)"
+      },
+      {
+       "type": "moment",
+       "text": "“breathed into his nostrils the breath of life”",
+       "short": "breathed"
+      },
+      {
+       "type": "moment",
+       "text": "“let them have dominion over the fish of the sea”",
+       "short": "let them",
+       "cite": "(Gen. 1)"
+      },
+      {
+       "type": "moment",
+       "text": "“to see what he would call them”",
+       "short": "to see what"
+      },
+      {
+       "type": "moment",
+       "text": "“behold, it was very good”",
+       "short": "behold it",
+       "cite": "(Gen. 1)"
+      }
+     ],
+     "folder": "Two Tellin"
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-the-blessed-life.html",
+   "title": "The Blessed Life",
+   "ftitle": "Blessed",
+   "week": 2,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Sea of Galilee, lithograph after David Roberts, 1839 (detail)",
+       "credit": "Sea of Galilee, lithograph after David Roberts, 1839 (detail). Cleveland Museum of Art, CC0.",
+       "alt": "A painted view of a wide blue lake among bare brown hills under a pale sky",
+       "short": "Sea of"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Each Group Has Its Promise",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "“they shall be filled”"
+      },
+      {
+       "type": "sign",
+       "label": "“called the children of God”"
+      },
+      {
+       "type": "sign",
+       "label": "“they shall be comforted”"
+      },
+      {
+       "type": "sign",
+       "label": "“they shall see God”"
+      },
+      {
+       "type": "sign",
+       "label": "“they shall inherit the earth”"
+      },
+      {
+       "type": "sign",
+       "label": "“they shall obtain mercy”"
+      },
+      {
+       "type": "moment",
+       "text": "“Blessed are the meek”",
+       "short": "Blessed are",
+       "cite": "(Matt. 5)"
+      },
+      {
+       "type": "moment",
+       "text": "“Blessed are the merciful”",
+       "short": "Blessed are",
+       "cite": "(Matt. 5)"
+      },
+      {
+       "type": "moment",
+       "text": "“Blessed are they that mourn”",
+       "short": "Blessed are",
+       "cite": "(Matt. 5)"
+      },
+      {
+       "type": "moment",
+       "text": "“Blessed are the pure in heart”",
+       "short": "Blessed are",
+       "cite": "(Matt. 5)"
+      },
+      {
+       "type": "moment",
+       "text": "“hunger and thirst after righteousness”",
+       "short": "hunger and",
+       "cite": "(Matt. 5)"
+      },
+      {
+       "type": "moment",
+       "text": "“Blessed are the peacemakers”",
+       "short": "Blessed are",
+       "cite": "(Matt. 5)"
+      }
+     ],
+     "folder": "Each Group"
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "ftitle": "Writer's",
+   "week": 2,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A leaf of psalms in Latin from a book of hours, about 1530–35 (detail)",
+       "credit": "A leaf of psalms in Latin from a book of hours, about 1530–35 (detail). Cleveland Museum of Art, CC0.",
+       "alt": "A page of a handwritten prayer book with a painted border of leaves and flowers",
+       "short": "A leaf of"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "firmament",
+       "pos": "noun",
+       "text": "The vault or expanse of the heavens; the sky.",
+       "short": "firmament"
+      },
+      {
+       "type": "word",
+       "label": "sanctified",
+       "pos": "verb",
+       "text": "Set apart for sacred use; made holy.",
+       "short": "sanctified"
+      },
+      {
+       "type": "word",
+       "label": "meek",
+       "pos": "adjective",
+       "text": "Showing patience and humility; gentle.",
+       "short": "meek"
+      },
+      {
+       "type": "word",
+       "label": "righteousness",
+       "pos": "noun",
+       "text": "The quality of being morally upright and in accordance with virtue.",
+       "short": "righteousness"
+      },
+      {
+       "type": "word",
+       "label": "revile",
+       "pos": "verb",
+       "text": "To assail with scornful or abusive language.",
+       "short": "revile"
+      },
+      {
+       "type": "word",
+       "label": "jot",
+       "pos": "noun",
+       "text": "The smallest bit.",
+       "short": "jot"
+      },
+      {
+       "type": "word",
+       "label": "reconciled",
+       "pos": "verb",
+       "text": "Brought back into a close relationship.",
+       "short": "reconciled"
+      },
+      {
+       "type": "word",
+       "label": "anoint",
+       "pos": "verb",
+       "text": "To apply oil, especially in a religious ceremony as a sign of consecration.",
+       "short": "anoint"
+      }
+     ],
+     "folder": "Words"
+    },
+    {
+     "name": "Say It Aloud",
+     "cards": [
+      {
+       "type": "passage",
+       "place": "Say It Aloud",
+       "paras": [
+        "23:1 The LORD is my shepherd; I shall not want.\n23:2 He maketh me to lie down in green pastures: he leadeth me beside the still waters.\n23:3 He restoreth my soul: he leadeth me in the paths of righteousness for his name’s sake.\n23:4 Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.\n23:5 Thou preparest a table before me in the presence of mine enemies: thou anointest my head with oil; my cup runneth over.\n23:6 Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever."
+       ],
+       "cite": "Ps. 23",
+       "short": "Say It Aloud"
+      }
+     ],
+     "folder": "Say"
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-the-word-the-shepherd-and-hope.html",
+   "title": "The Word, the Shepherd, and Hope",
+   "ftitle": "Word, the",
+   "week": 2,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Charles-Émile Jacque, Landscape with a Flock of Sheep, 1800s (detail)",
+       "credit": "Charles-Émile Jacque, Landscape with a Flock of Sheep, 1800s (detail). Cleveland Museum of Art, CC0.",
+       "alt": "A chalk drawing of a flock of sheep and a shepherd beside a row of bare trees",
+       "short": "Charles-"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "The Valley",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The green pasture"
+      },
+      {
+       "type": "sign",
+       "label": "The still water"
+      },
+      {
+       "type": "sign",
+       "label": "The dark valley"
+      },
+      {
+       "type": "sign",
+       "label": "The rod and the staff"
+      },
+      {
+       "type": "sign",
+       "label": "The table in the open"
+      },
+      {
+       "type": "sign",
+       "label": "The house on the rise"
+      },
+      {
+       "type": "passage",
+       "place": "The green pasture",
+       "paras": [
+        "The LORD is my shepherd; I shall not want."
+       ],
+       "cite": "Psalm 23",
+       "short": "Pasture"
+      },
+      {
+       "type": "passage",
+       "place": "The green pasture",
+       "paras": [
+        "He maketh me to lie down in green pastures:"
+       ],
+       "cite": "Psalm 23",
+       "short": "Pasture"
+      },
+      {
+       "type": "passage",
+       "place": "The still water",
+       "paras": [
+        "he leadeth me beside the still waters."
+       ],
+       "cite": "Psalm 23",
+       "short": "Water"
+      },
+      {
+       "type": "passage",
+       "place": "The still water",
+       "paras": [
+        "He restoreth my soul: he leadeth me in the paths of righteousness for his name’s sake."
+       ],
+       "cite": "Psalm 23",
+       "short": "Water"
+      },
+      {
+       "type": "passage",
+       "place": "The dark valley",
+       "paras": [
+        "Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me;"
+       ],
+       "cite": "Psalm 23",
+       "short": "Valley"
+      },
+      {
+       "type": "passage",
+       "place": "The rod and the staff",
+       "paras": [
+        "thy rod and thy staff they comfort me."
+       ],
+       "cite": "Psalm 23",
+       "short": "Rod"
+      },
+      {
+       "type": "passage",
+       "place": "The table in the open",
+       "paras": [
+        "23:5 Thou preparest a table before me in the presence of mine enemies: thou anointest my head with oil; my cup runneth over."
+       ],
+       "cite": "Psalm 23",
+       "short": "Table"
+      },
+      {
+       "type": "passage",
+       "place": "The house on the rise",
+       "paras": [
+        "23:6 Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever."
+       ],
+       "cite": "Psalm 23",
+       "short": "House"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-learning-and-the-examined-self.html",
+   "title": "Learning and the Examined Self",
+   "ftitle": "Learning",
+   "week": 3,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "The Analects, printed at Sakai, Japan, 1533 (detail)",
+       "credit": "The Analects, printed at Sakai, Japan, 1533 (detail). National Diet Library, via the Library of Congress.",
+       "alt": "An open printed book with columns of Chinese characters on two facing pages",
+       "short": "The Analects"
+      },
+      {
+       "type": "picture",
+       "img": "page",
+       "label": "Lun yu (The Analects), Sakai, Japan, 1533",
+       "credit": "Lun yu (The Analects), Sakai, Japan, 1533. National Diet Library, via the Library of Congress, World Digital Library.",
+       "alt": "Two facing pages of a printed book: large black Chinese characters in ruled columns, small marks beside many of them, red dots, and short notes above the frame",
+       "short": "Two facing"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Six Ages",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "15"
+      },
+      {
+       "type": "sign",
+       "label": "30"
+      },
+      {
+       "type": "sign",
+       "label": "40"
+      },
+      {
+       "type": "sign",
+       "label": "50"
+      },
+      {
+       "type": "sign",
+       "label": "60"
+      },
+      {
+       "type": "sign",
+       "label": "70"
+      },
+      {
+       "type": "moment",
+       "text": "“I understood the laws of Providence”",
+       "short": "I understood",
+       "cite": "(Confucius, Analects)"
+      },
+      {
+       "type": "moment",
+       "text": "“I stood firm”",
+       "short": "I stood firm",
+       "cite": "(Confucius, Analects)"
+      },
+      {
+       "type": "moment",
+       "text": "“I could follow the promptings of my heart”",
+       "short": "I could",
+       "cite": "(Confucius, Analects)"
+      },
+      {
+       "type": "moment",
+       "text": "“my mind was bent on learning”",
+       "short": "my mind was",
+       "cite": "(Confucius, Analects)"
+      },
+      {
+       "type": "moment",
+       "text": "“my ears were attentive to the truth”",
+       "short": "my ears were",
+       "cite": "(Confucius, Analects)"
+      },
+      {
+       "type": "moment",
+       "text": "“I was free from delusions”",
+       "short": "I was free",
+       "cite": "(Confucius, Analects)"
+      }
+     ],
+     "folder": "Six Ages"
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-the-true-gentleman.html",
+   "title": "The True Gentleman",
+   "ftitle": "True",
+   "week": 3,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Mi Youren, Cloudy Mountains, 1130 (detail), painted some 1,600 years after Confucius",
+       "credit": "Mi Youren, Cloudy Mountains, 1130 (detail), painted some 1,600 years after Confucius. Cleveland Museum of Art, CC0.",
+       "alt": "A Chinese ink painting of dark hills rising out of bands of cloud",
+       "short": "Mi Youren"
+      },
+      {
+       "type": "picture",
+       "img": "stream",
+       "label": "Zhao Yong (about 1289–1362), Fishermen-Hermits in Stream and Mountain, painted some 1,800 years after Confucius",
+       "credit": "Cleveland Museum of Art. Bequest of Mrs. A. Dean Perry. CC0.",
+       "alt": "A tall Chinese painting: wooded hills at the top, a wide stretch of still water in the middle, two small boats with people, and tall trees on a rocky bank in front",
+       "short": "A tall"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Sea and Mountains",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "“is restless”",
+       "short": "is restless",
+       "cite": "(Confucius, Analects)"
+      },
+      {
+       "type": "moment",
+       "text": "“finds pleasure in the mountains”",
+       "short": "finds",
+       "cite": "(Confucius, Analects)"
+      },
+      {
+       "type": "moment",
+       "text": "“is happy”",
+       "short": "is happy",
+       "cite": "(Confucius, Analects)"
+      },
+      {
+       "type": "moment",
+       "text": "“is calm”",
+       "short": "is calm",
+       "cite": "(Confucius, Analects)"
+      },
+      {
+       "type": "moment",
+       "text": "“finds pleasure in the sea”",
+       "short": "finds",
+       "cite": "(Confucius, Analects)"
+      },
+      {
+       "type": "moment",
+       "text": "“is long-lived”",
+       "short": "is",
+       "cite": "(Confucius, Analects)"
+      }
+     ],
+     "folder": "Sea and Mo"
+    },
+    {
+     "name": "Three Marks in a Row",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The man of wisdom"
+      },
+      {
+       "type": "sign",
+       "label": "The man of natural goodness"
+      },
+      {
+       "type": "sign",
+       "label": "The man of valour"
+      },
+      {
+       "type": "moment",
+       "text": "“does not fret”",
+       "short": "does not",
+       "cite": "(Confucius, Analects)"
+      },
+      {
+       "type": "moment",
+       "text": "“does not fear”",
+       "short": "does not",
+       "cite": "(Confucius, Analects)"
+      },
+      {
+       "type": "moment",
+       "text": "“does not vacillate”",
+       "short": "does not",
+       "cite": "(Confucius, Analects)"
+      }
+     ],
+     "folder": "Three Mark"
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "ftitle": "Writer's",
+   "week": 3,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Guqin, a stringed instrument, made by Zhang Ruixiu of Suzhou, 1584, some 2,000 years after Confucius",
+       "credit": "Guqin, a stringed instrument, made by Zhang Ruixiu of Suzhou, 1584, some 2,000 years after Confucius. Cleveland Museum of Art, CC0.",
+       "alt": "A long, dark Chinese stringed instrument with a row of small inlaid dots and a silk tassel",
+       "short": "Guqin a"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "filial",
+       "pos": "adjective",
+       "text": "Of, relating to, or befitting a son or daughter.",
+       "short": "filial"
+      },
+      {
+       "type": "word",
+       "label": "valour",
+       "pos": "noun",
+       "text": "Courage and boldness, as in battle; bravery.",
+       "short": "valour"
+      },
+      {
+       "type": "word",
+       "label": "vacillate",
+       "pos": "verb",
+       "text": "To be unable to choose between courses of action or opinions; waver.",
+       "short": "vacillate"
+      },
+      {
+       "type": "word",
+       "label": "maxim",
+       "pos": "noun",
+       "text": "A short statement of a principle, general truth, or rule of conduct.",
+       "short": "maxim"
+      },
+      {
+       "type": "word",
+       "label": "solitude",
+       "pos": "noun",
+       "text": "The state of being alone or remote from others.",
+       "short": "solitude"
+      },
+      {
+       "type": "word",
+       "label": "delusion",
+       "pos": "noun",
+       "text": "A false belief or opinion.",
+       "short": "delusion"
+      },
+      {
+       "type": "word",
+       "label": "scrutinise",
+       "pos": "verb",
+       "text": "To examine or observe with great care.",
+       "short": "scrutinise"
+      },
+      {
+       "type": "word",
+       "label": "gung ho",
+       "pos": "adjective, slang",
+       "text": "Extremely enthusiastic and dedicated.",
+       "short": "gung ho"
+      }
+     ],
+     "folder": "Words"
+    },
+    {
+     "name": "Say It Aloud",
+     "cards": [
+      {
+       "type": "passage",
+       "place": "Say It Aloud",
+       "paras": [
+        "“At fifteen, my mind was bent on learning. At thirty, I stood firm. At forty, I was free from delusions. At fifty, I understood the laws of Providence. At sixty, my ears were attentive to the truth. At seventy, I could follow the promptings of my heart without overstepping the mean.”"
+       ],
+       "cite": "Confucius, Analects",
+       "short": "Say It Aloud"
+      }
+     ],
+     "folder": "Say"
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson4-virtue-among-neighbors.html",
+   "title": "Virtue Among Neighbors",
+   "ftitle": "Virtue",
+   "week": 3,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Wen Boren (Chinese, 1502–1575), Water Village, 1570 (detail), painted some 2,000 years after Confucius",
+       "credit": "Wen Boren (Chinese, 1502–1575), Water Village, 1570 (detail), painted some 2,000 years after Confucius. Cleveland Museum of Art, CC0.",
+       "alt": "A Chinese ink painting of bare trees, a house behind a fence, and hills beyond the water",
+       "short": "Wen Boren"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "A Lane in Lu",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The neighbors' gates"
+      },
+      {
+       "type": "sign",
+       "label": "The slips on the low table"
+      },
+      {
+       "type": "sign",
+       "label": "The stringed instrument"
+      },
+      {
+       "type": "sign",
+       "label": "The archery target"
+      },
+      {
+       "type": "sign",
+       "label": "The family gate and hall"
+      },
+      {
+       "type": "passage",
+       "place": "The neighbors' gates",
+       "paras": [
+        "It is the spirit of charity which makes a locality good to dwell in. He who selects a neighbourhood without regard to this quality cannot be considered wise."
+       ],
+       "cite": "Sayings from the Analects: Third Reading",
+       "short": "Gates"
+      },
+      {
+       "type": "passage",
+       "place": "The neighbors' gates",
+       "paras": [
+        "Virtue cannot live in solitude: neighbours are sure to grow up around it."
+       ],
+       "cite": "Sayings from the Analects: Third Reading",
+       "short": "Gates"
+      },
+      {
+       "type": "passage",
+       "place": "The slips on the low table",
+       "paras": [
+        "The Master said: To learn, and to practise on occasion what one has learnt--is this not true pleasure? The coming of a friend from a far-off land--is this not true joy?"
+       ],
+       "cite": "Sayings from the Analects: First Reading",
+       "short": "Slips"
+      },
+      {
+       "type": "passage",
+       "place": "The stringed instrument",
+       "paras": [
+        "A man without charity in his heart--what has he to do with ceremonies? A man without charity in his heart--what has he to do with music?"
+       ],
+       "cite": "Sayings from the Analects: Third Reading",
+       "short": "Qin"
+      },
+      {
+       "type": "passage",
+       "place": "The family gate and hall",
+       "paras": [
+        "Observe the bent of a man's will when his father is alive, and his actions after his father is dead. If during the three years of mourning he does not swerve from his father's principles, he may be pronounced a truly filial son."
+       ],
+       "cite": "Sayings from the Analects: First Reading",
+       "short": "Hall"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-the-grateful-elephant.html",
+   "title": "The Grateful Elephant",
+   "ftitle": "Grateful",
+   "week": 4,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Drawing of an Elephant (detail), Mughal India, about 1700",
+       "credit": "Drawing of an Elephant (detail), Mughal India, about 1700. Cleveland Museum of Art, CC0.",
+       "alt": "A drawing of an elephant in profile, with gold bands on its tusks",
+       "short": "Drawing of"
+      },
+      {
+       "type": "picture",
+       "img": "ramkali",
+       "label": "Royal Elephant Ramkali with a Mahout, about 1761",
+       "credit": "Royal Elephant Ramkali with a Mahout, about 1761. Cleveland Museum of Art, CC0.",
+       "alt": "A painting of a dark grey elephant trotting, with a driver seated on her neck, a red-edged saddle cloth, ropes with tassels and bells around her legs and neck",
+       "short": "A painting"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Who Does What for Whom?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Done for an elephant"
+      },
+      {
+       "type": "sign",
+       "label": "Done by an elephant"
+      },
+      {
+       "type": "moment",
+       "text": "“brought them their tools”",
+       "short": "brought them",
+       "cite": "(“The Grateful Elephant”)"
+      },
+      {
+       "type": "moment",
+       "text": "“This young elephant is my son.”",
+       "short": "This young",
+       "cite": "(“The Grateful Elephant”)"
+      },
+      {
+       "type": "moment",
+       "text": "“adorned the elephant with all the adornments”",
+       "short": "adorned the",
+       "cite": "(“The Grateful Elephant”)"
+      },
+      {
+       "type": "moment",
+       "text": "“the elephant with his trunk caressed the Future Buddha”",
+       "short": "the elephant",
+       "cite": "(“The Grateful Elephant”)"
+      },
+      {
+       "type": "moment",
+       "text": "“gave the elephant a morsel of food”",
+       "short": "gave the",
+       "cite": "(“The Grateful Elephant”)"
+      },
+      {
+       "type": "moment",
+       "text": "“had him treated as himself”",
+       "short": "had him",
+       "cite": "(“The Grateful Elephant”)"
+      },
+      {
+       "type": "moment",
+       "text": "“gave him half his kingdom”",
+       "short": "gave him",
+       "cite": "(“The Grateful Elephant”)"
+      },
+      {
+       "type": "moment",
+       "text": "“I will capture the king of Kosala!”",
+       "short": "I will",
+       "cite": "(“The Grateful Elephant”)"
+      }
+     ],
+     "folder": "Who Does W"
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-the-blind-men-and-the-elephant.html",
+   "title": "The Blind Men and the Elephant",
+   "ftitle": "Blind Men",
+   "week": 4,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Elephant, carved ivory, Japan, early 1900s",
+       "credit": "Elephant, carved ivory, Japan, early 1900s. Cleveland Museum of Art, CC0.",
+       "alt": "A small carved ivory elephant walking, its trunk curled upward",
+       "short": "Elephant"
+      },
+      {
+       "type": "picture",
+       "img": "itcho",
+       "label": "Blind monks examining an elephant, Hanabusa Itchō",
+       "credit": "Blind monks examining an elephant, Hanabusa Itchō. Library of Congress, Prints and Photographs Division.",
+       "alt": "A color print of small figures crowding around a pale elephant: some climb on its back, others hold its ears, tusks, trunk and tail",
+       "short": "A color"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Drawings",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "drawn1",
+       "selector": "svg[aria-label^=\"A drawing of an elephant\"]",
+       "label": "A drawing of an elephant with its parts labeled",
+       "alt": "A drawing of an elephant with its parts labeled: head, ear, tusk, trunk, belly, leg, back and tail",
+       "short": "A drawing of"
+      }
+     ],
+     "folder": "Drawn",
+     "verify": []
+    },
+    {
+     "name": "Eight Reports",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Head"
+      },
+      {
+       "type": "sign",
+       "label": "Ear"
+      },
+      {
+       "type": "sign",
+       "label": "Tusk"
+      },
+      {
+       "type": "sign",
+       "label": "Trunk"
+      },
+      {
+       "type": "sign",
+       "label": "Belly"
+      },
+      {
+       "type": "sign",
+       "label": "Leg"
+      },
+      {
+       "type": "sign",
+       "label": "Back"
+      },
+      {
+       "type": "sign",
+       "label": "Tail"
+      },
+      {
+       "type": "moment",
+       "text": "“a plow-share”",
+       "short": "a plow-share",
+       "cite": "(“Blind Men and Elephant”)"
+      },
+      {
+       "type": "moment",
+       "text": "“a mortar”",
+       "short": "a mortar",
+       "cite": "(“Blind Men and Elephant”)"
+      },
+      {
+       "type": "moment",
+       "text": "“a water-pot”",
+       "short": "a water-pot",
+       "cite": "(“Blind Men and Elephant”)"
+      },
+      {
+       "type": "moment",
+       "text": "“a granary”",
+       "short": "a granary",
+       "cite": "(“Blind Men and Elephant”)"
+      },
+      {
+       "type": "moment",
+       "text": "“a winnowing-basket”",
+       "short": "a",
+       "cite": "(“Blind Men and Elephant”)"
+      },
+      {
+       "type": "moment",
+       "text": "“a plow-pole”",
+       "short": "a plow-pole",
+       "cite": "(“Blind Men and Elephant”)"
+      }
+     ],
+     "folder": "Eight Repo"
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "ftitle": "Writer's",
+   "week": 4,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A palm-leaf book from Sri Lanka, about 1700",
+       "credit": "A palm-leaf book from Sri Lanka, about 1700. Cleveland Museum of Art, CC0.",
+       "alt": "A long, narrow book of palm leaves with a painted wooden cover",
+       "short": "A palm-leaf"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "admonition",
+       "pos": "noun",
+       "text": "Cautionary advice or warning; a mild but earnest correction.",
+       "short": "admonition"
+      },
+      {
+       "type": "word",
+       "label": "consort",
+       "pos": "noun",
+       "text": "A husband or wife, especially the spouse of a monarch.",
+       "short": "consort"
+      },
+      {
+       "type": "word",
+       "label": "adjoining",
+       "pos": "adjective",
+       "text": "Next to; sharing a border.",
+       "short": "adjoining"
+      },
+      {
+       "type": "word",
+       "label": "morsel",
+       "pos": "noun",
+       "text": "A small piece of food.",
+       "short": "morsel"
+      },
+      {
+       "type": "word",
+       "label": "winnow",
+       "pos": "verb",
+       "text": "To separate the chaff from grain by means of a current of air.",
+       "short": "winnow"
+      },
+      {
+       "type": "word",
+       "label": "wrangle",
+       "pos": "verb",
+       "text": "To quarrel noisily or angrily.",
+       "short": "wrangle"
+      },
+      {
+       "type": "word",
+       "label": "adorn",
+       "pos": "verb",
+       "text": "To enhance or decorate with or as if with ornaments.",
+       "short": "adorn"
+      },
+      {
+       "type": "word",
+       "label": "jataka",
+       "pos": "noun",
+       "text": "Any of a kind of Buddhist story about an earlier birth of the Buddha.",
+       "short": "jataka"
+      }
+     ],
+     "folder": "Words"
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-the-scale-of-grief.html",
+   "title": "Suffering, and the Scale of Grief",
+   "ftitle": "Suffering",
+   "week": 4,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A leaf from a Buddhist ordination text, Myanmar, 1800s: the Pali language in Burmese script",
+       "credit": "A leaf from a Buddhist ordination text, Myanmar, 1800s: the Pali language in Burmese script. Cleveland Museum of Art, CC0.",
+       "alt": "A gilded manuscript leaf with lines of heavy black letters between bands of red ornament",
+       "short": "A leaf from"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Who Is Speaking?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The editor explaining"
+      },
+      {
+       "type": "sign",
+       "label": "Words the editor quotes"
+      },
+      {
+       "type": "moment",
+       "text": "“He that shall become Buddha is born”",
+       "short": "He that",
+       "cite": "(Burlingame, Introduction)"
+      },
+      {
+       "type": "moment",
+       "text": "“foremost among men!”",
+       "short": "foremost",
+       "cite": "(Burlingame, Introduction)"
+      },
+      {
+       "type": "moment",
+       "text": "“These stories are said to have been related”",
+       "short": "These",
+       "cite": "(Burlingame, Introduction)"
+      },
+      {
+       "type": "moment",
+       "text": "“Therefore am I stricken with woe”",
+       "short": "Therefore am",
+       "cite": "(Burlingame, Introduction)"
+      },
+      {
+       "type": "moment",
+       "text": "“Buddha means Awakened or Enlightened”",
+       "short": "Buddha means",
+       "cite": "(Burlingame, Introduction)"
+      },
+      {
+       "type": "moment",
+       "text": "“it is impossible even to imagine a beginning”",
+       "short": "it is",
+       "cite": "(Burlingame, Introduction)"
+      },
+      {
+       "type": "moment",
+       "text": "“The bones left by a single person”",
+       "short": "The bones",
+       "cite": "(Burlingame, Introduction)"
+      }
+     ],
+     "folder": "Who Is Spe"
+    },
+    {
+     "name": "The King's Court",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The head"
+      },
+      {
+       "type": "sign",
+       "label": "An ear"
+      },
+      {
+       "type": "sign",
+       "label": "A tusk"
+      },
+      {
+       "type": "sign",
+       "label": "The trunk"
+      },
+      {
+       "type": "sign",
+       "label": "A hind leg and flank"
+      },
+      {
+       "type": "sign",
+       "label": "The tail"
+      },
+      {
+       "type": "passage",
+       "place": "The head",
+       "paras": [
+        "The blind men who had felt of the elephant’s head, said: “Your majesty, an elephant is like a water-pot.”"
+       ],
+       "cite": "Blind Men and Elephant",
+       "short": "Head"
+      },
+      {
+       "type": "passage",
+       "place": "An ear",
+       "paras": [
+        "The blind men who had felt of the elephant’s ears, said: “Your majesty, an elephant is like a winnowing-basket.”"
+       ],
+       "cite": "Blind Men and Elephant",
+       "short": "Ear"
+      },
+      {
+       "type": "passage",
+       "place": "A tusk",
+       "paras": [
+        "The blind men who had felt of the elephant’s tusks, said: “Your majesty, an elephant is like a plow-share.”"
+       ],
+       "cite": "Blind Men and Elephant",
+       "short": "Tusk"
+      },
+      {
+       "type": "passage",
+       "place": "The trunk",
+       "paras": [
+        "Those who had felt of the trunk, said: “An elephant is like a plow-pole.”"
+       ],
+       "cite": "Blind Men and Elephant",
+       "short": "Trunk"
+      },
+      {
+       "type": "passage",
+       "place": "A hind leg and flank",
+       "paras": [
+        "Those who had felt of the legs, said: “An elephant is like pillars.”"
+       ],
+       "cite": "Blind Men and Elephant",
+       "short": "Leg"
+      },
+      {
+       "type": "passage",
+       "place": "The tail",
+       "paras": [
+        "The blind men who had felt of the elephant’s tail, said: “Your majesty, an elephant is like a fan.”"
+       ],
+       "cite": "Blind Men and Elephant",
+       "short": "Tail"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson1-the-opening.html",
+   "title": "The Opening",
+   "ftitle": "Opening",
+   "week": 5,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Opening page of a Qur’an with sura 1, verses 1–7, Herat, 1500s (detail)",
+       "credit": "Opening page of a Qur’an with sura 1, verses 1–7, Herat, 1500s (detail). Cleveland Museum of Art, CC0.",
+       "alt": "Lines of sura 1 on a gold ground inside a painted border",
+       "short": "Opening page"
+      },
+      {
+       "type": "picture",
+       "img": "leaf",
+       "label": "Qur’an folio, right folio of a double-page frontispiece (detail)",
+       "credit": "Qur’an folio, right folio of a double-page frontispiece (detail). Cleveland Museum of Art, 1924.746.1.b, CC0. Also on the reading cover.",
+       "alt": "An illuminated page: five lines of Arabic writing on a gold ground with small flower shapes among the words, inside a painted border",
+       "short": "An"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Speaking Of, Speaking To",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Speaks of Allah"
+      },
+      {
+       "type": "sign",
+       "label": "Speaks to Allah"
+      },
+      {
+       "type": "moment",
+       "text": "“Thee only do we worship”",
+       "short": "Thee only do",
+       "cite": "(Qur’an, sura 1)"
+      },
+      {
+       "type": "moment",
+       "text": "“PRAISE be to God”",
+       "short": "PRAISE be to",
+       "cite": "(Qur’an, sura 1)"
+      },
+      {
+       "type": "moment",
+       "text": "“Guide Thou us”",
+       "short": "Guide Thou",
+       "cite": "(Qur’an, sura 1)"
+      },
+      {
+       "type": "moment",
+       "text": "“King on the day of reckoning!”",
+       "short": "King on the",
+       "cite": "(Qur’an, sura 1)"
+      },
+      {
+       "type": "moment",
+       "text": "“The compassionate, the merciful!”",
+       "short": "The",
+       "cite": "(Qur’an, sura 1)"
+      }
+     ],
+     "folder": "Speaking O"
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson2-the-best-of-forms.html",
+   "title": "The Best of Forms, and the Lowest of the Low",
+   "ftitle": "Best of",
+   "week": 5,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Wall tiles, Iznik, Turkey, 1600s (detail)",
+       "credit": "Wall tiles, Iznik, Turkey, 1600s (detail). Cleveland Museum of Art, 1915.651, CC0.",
+       "alt": "Painted wall tiles with blue and purple flowers",
+       "short": "Wall tiles"
+      },
+      {
+       "type": "picture",
+       "img": "sinai",
+       "label": "Near view of Mount Sinai",
+       "credit": "Near view of Mount Sinai. G. Eric and Edith Matson Photograph Collection, Library of Congress. No known restrictions on publication.",
+       "alt": "A black and white photograph of a high bare rocky mountain above a flat plain, with a person standing small in the foreground",
+       "short": "A black and"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "The Shape of Sura 95",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "1"
+      },
+      {
+       "type": "sign",
+       "label": "2"
+      },
+      {
+       "type": "sign",
+       "label": "3"
+      },
+      {
+       "type": "sign",
+       "label": "4"
+      },
+      {
+       "type": "sign",
+       "label": "5"
+      },
+      {
+       "type": "moment",
+       "text": "“the lowest of the low”",
+       "short": "the lowest",
+       "cite": "(Qur’an, sura 95)"
+      },
+      {
+       "type": "moment",
+       "text": "“I SWEAR by the FIG and by the olive,”",
+       "short": "I SWEAR by",
+       "cite": "(Qur’an, sura 95)"
+      },
+      {
+       "type": "moment",
+       "text": "“Save who believe and do the things that are right”",
+       "short": "Save who",
+       "cite": "(Qur’an, sura 95)"
+      },
+      {
+       "type": "moment",
+       "text": "“goodliest fabric”",
+       "short": "goodliest",
+       "cite": "(Qur’an, sura 95)"
+      }
+     ],
+     "folder": "The Shape"
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "ftitle": "Writer's",
+   "week": 5,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A leaf of a Qur’an (24:59–61), southern Spain, 1200s to 1300s (detail)",
+       "credit": "A leaf of a Qur’an (24:59–61), southern Spain, 1200s to 1300s (detail). Cleveland Museum of Art, 1933.440, CC0.",
+       "alt": "A leaf of a Qur’an with large flowing Arabic writing on parchment",
+       "short": "A leaf of"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "reckoning",
+       "pos": "noun",
+       "text": "A settlement of accounts.",
+       "short": "reckoning"
+      },
+      {
+       "type": "word",
+       "label": "inviolate",
+       "pos": "adjective",
+       "text": "Not violated or profaned; intact.",
+       "short": "inviolate"
+      },
+      {
+       "type": "word",
+       "label": "eternal",
+       "pos": "adjective",
+       "text": "Being without beginning or end.",
+       "short": "eternal"
+      },
+      {
+       "type": "word",
+       "label": "compassionate",
+       "pos": "adjective",
+       "text": "Feeling or showing compassion; sympathetic.",
+       "short": "compassionate"
+      },
+      {
+       "type": "word",
+       "label": "awe",
+       "pos": "verb",
+       "text": "To fill with awe: respect or reverence mixed with dread and wonder.",
+       "short": "awe"
+      },
+      {
+       "type": "word",
+       "label": "fabric",
+       "pos": "noun",
+       "text": "A cloth; also a method or style of construction, or a physical structure.",
+       "short": "fabric"
+      },
+      {
+       "type": "word",
+       "label": "hasten",
+       "pos": "verb",
+       "text": "To move or act swiftly.",
+       "short": "hasten"
+      },
+      {
+       "type": "word",
+       "label": "sura",
+       "pos": "noun",
+       "text": "Any of the 114 chapters or sections of the Qur’an.",
+       "short": "sura"
+      }
+     ],
+     "folder": "Words"
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson4-the-unity.html",
+   "title": "The Unity",
+   "ftitle": "Unity",
+   "week": 5,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Tile spandrel, Iznik, Turkey, about 1570–75 (detail), also on the reading cover",
+       "credit": "Tile spandrel, Iznik, Turkey, about 1570–75 (detail), also on the reading cover. Cleveland Museum of Art, 2004.70, CC0.",
+       "alt": "A painted tile with red roses and blue blossoms",
+       "short": "Tile"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Phrase and Idea",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Coming from a parent"
+      },
+      {
+       "type": "sign",
+       "label": "Being the only one"
+      },
+      {
+       "type": "sign",
+       "label": "Lasting through all time"
+      },
+      {
+       "type": "sign",
+       "label": "Fathering a child"
+      },
+      {
+       "type": "sign",
+       "label": "Having an equal"
+      },
+      {
+       "type": "moment",
+       "text": "“He is God alone”",
+       "short": "He is God",
+       "cite": "(Qur’an, sura 112)"
+      },
+      {
+       "type": "moment",
+       "text": "“there is none like unto Him”",
+       "short": "there is",
+       "cite": "(Qur’an, sura 112)"
+      },
+      {
+       "type": "moment",
+       "text": "“God the eternal!”",
+       "short": "God the",
+       "cite": "(Qur’an, sura 112)"
+      }
+     ],
+     "folder": "Phrase and"
+    },
+    {
+     "name": "The Straight Road",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The fig tree"
+      },
+      {
+       "type": "sign",
+       "label": "The olive tree"
+      },
+      {
+       "type": "sign",
+       "label": "The mountain on the horizon"
+      },
+      {
+       "type": "sign",
+       "label": "The fork in the road"
+      },
+      {
+       "type": "sign",
+       "label": "The gate of the town"
+      },
+      {
+       "type": "passage",
+       "place": "The fig tree",
+       "paras": [
+        "I SWEAR by the FIG"
+       ],
+       "cite": "Sura 95: The Fig",
+       "short": "Fig"
+      },
+      {
+       "type": "passage",
+       "place": "The olive tree",
+       "paras": [
+        "and by the olive,"
+       ],
+       "cite": "Sura 95: The Fig",
+       "short": "Olive"
+      },
+      {
+       "type": "passage",
+       "place": "The mountain on the horizon",
+       "paras": [
+        "By Mount Sinai,"
+       ],
+       "cite": "Sura 95: The Fig",
+       "short": "Mountain"
+      },
+      {
+       "type": "passage",
+       "place": "The fork in the road",
+       "paras": [
+        "That of goodliest fabric we created man,"
+       ],
+       "cite": "Sura 95: The Fig",
+       "short": "Fork"
+      },
+      {
+       "type": "passage",
+       "place": "The fork in the road",
+       "paras": [
+        "Then brought him down to be the lowest of the low;-"
+       ],
+       "cite": "Sura 95: The Fig",
+       "short": "Fork"
+      },
+      {
+       "type": "passage",
+       "place": "The fork in the road",
+       "paras": [
+        "Save who believe and do the things that are right, for theirs shall be a reward that faileth not."
+       ],
+       "cite": "Sura 95: The Fig",
+       "short": "Fork"
+      },
+      {
+       "type": "passage",
+       "place": "The gate of the town",
+       "paras": [
+        "And by this inviolate soil!"
+       ],
+       "cite": "Sura 95: The Fig",
+       "short": "Gate"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson1-the-ring-of-gyges.html",
+   "title": "The Ring of Gyges",
+   "ftitle": "Ring of",
+   "week": 6,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "The Acropolis from the Pnyx, Athens, Greece (detail), 1844",
+       "credit": "The Acropolis from the Pnyx, Athens, Greece (detail), 1844. Cleveland Museum of Art, CC0.",
+       "alt": "A brown wash drawing of the Acropolis of Athens, a walled hill with temples, above bare rocky ground",
+       "short": "The"
+      },
+      {
+       "type": "picture",
+       "img": "ring",
+       "label": "Ring with Hippocampus, 1916.101",
+       "credit": "Ring with Hippocampus, 1916.101. Cleveland Museum of Art, CC0.",
+       "alt": "A thin gold ring standing upright. On top, a small creature with a horse's head and forelegs sits between two curling waves",
+       "short": "A thin gold"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Best, Middle, Worst",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Best"
+      },
+      {
+       "type": "sign",
+       "label": "In the middle"
+      },
+      {
+       "type": "sign",
+       "label": "Worst"
+      },
+      {
+       "type": "moment",
+       "text": "“a mean or compromise”",
+       "short": "a mean or",
+       "cite": "(Plato, Republic, bk. 2)"
+      },
+      {
+       "type": "moment",
+       "text": "“to do injustice and not be punished”",
+       "short": "to do",
+       "cite": "(Plato, Republic, bk. 2)"
+      },
+      {
+       "type": "moment",
+       "text": "“to suffer injustice without the power of retaliation”",
+       "short": "to suffer",
+       "cite": "(Plato, Republic, bk. 2)"
+      },
+      {
+       "type": "moment",
+       "text": "“tolerated not as a good, but as the lesser evil”",
+       "short": "tolerated",
+       "cite": "(Plato, Republic, bk. 2)"
+      }
+     ],
+     "folder": "Best Middl"
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson2-the-allegory-of-the-cave.html",
+   "title": "The Allegory of the Cave",
+   "ftitle": "Allegory",
+   "week": 6,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Adolf von Heydeck, Vesuvius and the Bay of Naples from a Cave (detail), 1820",
+       "credit": "Adolf von Heydeck, Vesuvius and the Bay of Naples from a Cave (detail), 1820. Cleveland Museum of Art, CC0.",
+       "alt": "A watercolor looking out of a dark rocky cave toward buildings, water and a mountain in daylight",
+       "short": "Adolf von"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Drawings",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "drawn1",
+       "selector": "svg[aria-label^=\"A side view of the cave\"]",
+       "label": "A side view of the cave",
+       "alt": "A side view of the cave. On the left a wall with shadows of a vessel and an animal. Seated chained prisoners face it. Behind them a low wall with carried objects, then a fire. On the right a steep slope climbs to the cave mouth, with the sun above.",
+       "short": "A side view"
+      }
+     ],
+     "folder": "Drawn",
+     "verify": []
+    },
+    {
+     "name": "The Den, Part by Part",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "1 · Shadows"
+      },
+      {
+       "type": "sign",
+       "label": "2 · Chains"
+      },
+      {
+       "type": "sign",
+       "label": "3 · Low wall"
+      },
+      {
+       "type": "sign",
+       "label": "4 · Fire"
+      },
+      {
+       "type": "sign",
+       "label": "5 · Way up"
+      },
+      {
+       "type": "sign",
+       "label": "6 · Sun"
+      },
+      {
+       "type": "moment",
+       "text": "“which the fire throws on the opposite wall”",
+       "short": "which the",
+       "cite": "(Plato, Republic, bk. 7)"
+      },
+      {
+       "type": "moment",
+       "text": "“the guardian of all that is in the visible world”",
+       "short": "the guardian",
+       "cite": "(Plato, Republic, bk. 7)"
+      },
+      {
+       "type": "moment",
+       "text": "“a steep and rugged ascent”",
+       "short": "a steep and",
+       "cite": "(Plato, Republic, bk. 7)"
+      }
+     ],
+     "folder": "The Den Pa"
+    },
+    {
+     "name": "What His Eyes Can Bear",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "First"
+      },
+      {
+       "type": "sign",
+       "label": "Second"
+      },
+      {
+       "type": "sign",
+       "label": "Third"
+      },
+      {
+       "type": "sign",
+       "label": "Fourth"
+      },
+      {
+       "type": "sign",
+       "label": "Last"
+      },
+      {
+       "type": "moment",
+       "text": "“the objects themselves”",
+       "short": "the objects",
+       "cite": "(Plato, Republic, bk. 7)"
+      },
+      {
+       "type": "moment",
+       "text": "the sun, in his own place",
+       "short": "the sun in"
+      },
+      {
+       "type": "moment",
+       "text": "“the shadows best”",
+       "short": "the shadows",
+       "cite": "(Plato, Republic, bk. 7)"
+      },
+      {
+       "type": "moment",
+       "text": "the moon and the stars",
+       "short": "the moon and",
+       "cite": "(Plato, Republic, bk. 7)"
+      },
+      {
+       "type": "moment",
+       "text": "reflections in the water",
+       "short": "reflections"
+      }
+     ],
+     "folder": "What His E"
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "ftitle": "Writer's",
+   "week": 6,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Silver drinking cup, Greece, about the 200s BCE",
+       "credit": "Silver drinking cup, Greece, about the 200s BCE. Cleveland Museum of Art, CC0.",
+       "alt": "A shallow silver drinking cup with two curled handles",
+       "short": "Silver"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "compromise",
+       "pos": "noun",
+       "text": "A settlement of differences in which each side makes concessions.",
+       "short": "compromise"
+      },
+      {
+       "type": "word",
+       "label": "retaliation",
+       "pos": "noun",
+       "text": "Doing something in response to an action done to you, especially to injure in return.",
+       "short": "retaliation"
+      },
+      {
+       "type": "word",
+       "label": "illusion",
+       "pos": "noun",
+       "text": "An erroneous perception of reality.",
+       "short": "illusion"
+      },
+      {
+       "type": "word",
+       "label": "ascent",
+       "pos": "noun",
+       "text": "The act of rising or going upward; an upward slope.",
+       "short": "ascent"
+      },
+      {
+       "type": "word",
+       "label": "perplexed",
+       "pos": "adjective",
+       "text": "Filled with confusion or bewilderment; puzzled.",
+       "short": "perplexed"
+      },
+      {
+       "type": "word",
+       "label": "reluctantly",
+       "pos": "adverb",
+       "text": "In an unwilling way.",
+       "short": "reluctantly"
+      },
+      {
+       "type": "word",
+       "label": "dazzle",
+       "pos": "verb",
+       "text": "To dim the vision of, especially to blind with intense light.",
+       "short": "dazzle"
+      },
+      {
+       "type": "word",
+       "label": "allegory",
+       "pos": "noun",
+       "text": "A story or picture in which characters and events stand for abstract ideas.",
+       "short": "allegory"
+      }
+     ],
+     "folder": "Words"
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson4-the-return-to-the-cave.html",
+   "title": "The Return to the Cave",
+   "ftitle": "Return to",
+   "week": 6,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Adolphe Braun & Co., View of the Acropolis (detail), 1880s",
+       "credit": "Adolphe Braun & Co., View of the Acropolis (detail), 1880s. Cleveland Museum of Art, CC0.",
+       "alt": "A photograph of the Acropolis of Athens, a rocky hill with temple columns above the city",
+       "short": "Adolphe"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "His Own Key",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The prison-house"
+      },
+      {
+       "type": "sign",
+       "label": "The light of the fire"
+      },
+      {
+       "type": "sign",
+       "label": "The journey upwards"
+      },
+      {
+       "type": "sign",
+       "label": "The idea of good"
+      },
+      {
+       "type": "moment",
+       "text": "“the ascent of the soul into the intellectual world”",
+       "short": "the ascent",
+       "cite": "(Plato, Republic, bk. 7)"
+      },
+      {
+       "type": "moment",
+       "text": "“the world of sight”",
+       "short": "the world of",
+       "cite": "(Plato, Republic, bk. 7)"
+      },
+      {
+       "type": "moment",
+       "text": "“appears last of all, and is seen only with an effort”",
+       "short": "appears last",
+       "cite": "(Plato, Republic, bk. 7)"
+      },
+      {
+       "type": "moment",
+       "text": "“is the sun”",
+       "short": "is the sun",
+       "cite": "(Plato, Republic, bk. 7)"
+      }
+     ],
+     "folder": "His Own Ke"
+    },
+    {
+     "name": "Plato's Cave",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The wall of shadows"
+      },
+      {
+       "type": "sign",
+       "label": "The bench and chains"
+      },
+      {
+       "type": "sign",
+       "label": "The low wall and the fire"
+      },
+      {
+       "type": "sign",
+       "label": "The steep way up"
+      },
+      {
+       "type": "sign",
+       "label": "The mouth and the sun"
+      },
+      {
+       "type": "sign",
+       "label": "The way back down"
+      },
+      {
+       "type": "passage",
+       "place": "The wall of shadows",
+       "paras": [
+        "And suppose further that the prison had an echo which came from the other side, would they not be sure to fancy when one of the passers-by spoke that the voice which they heard came from the passing shadow?"
+       ],
+       "cite": "The Den",
+       "short": "Shadows"
+      },
+      {
+       "type": "passage",
+       "place": "The wall of shadows",
+       "paras": [
+        "To them, I said, the truth would be literally nothing but the shadows of the images."
+       ],
+       "cite": "The Den",
+       "short": "Shadows"
+      },
+      {
+       "type": "passage",
+       "place": "The bench and chains",
+       "paras": [
+        "Like ourselves, I replied; and they see only their own shadows, or the shadows of one another, which the fire throws on the opposite wall of the cave?"
+       ],
+       "cite": "The Den",
+       "short": "Bench"
+      },
+      {
+       "type": "passage",
+       "place": "The bench and chains",
+       "paras": [
+        "True, he said; how could they see anything but the shadows if they were never allowed to move their heads?"
+       ],
+       "cite": "The Den",
+       "short": "Bench"
+      },
+      {
+       "type": "passage",
+       "place": "The low wall and the fire",
+       "paras": [
+        "And do you see, I said, men passing along the wall carrying all sorts of vessels, and statues and figures of animals made of wood and stone and various materials, which appear over the wall? Some of them are talking, others silent."
+       ],
+       "cite": "The Den",
+       "short": "Wall"
+      },
+      {
+       "type": "passage",
+       "place": "The steep way up",
+       "paras": [
+        "And suppose once more, that he is reluctantly dragged up a steep and rugged ascent, and held fast until he is forced into the presence of the sun himself, is he not likely to be pained and irritated? When he approaches the light his eyes will be dazzled, and he will not be able to see anything at all of what are now called realities."
+       ],
+       "cite": "The Den",
+       "short": "Ascent"
+      },
+      {
+       "type": "passage",
+       "place": "The mouth and the sun",
+       "paras": [
+        "He will require to grow accustomed to the sight of the upper world. And first he will see the shadows best, next the reflections of men and other objects in the water, and then the objects themselves; then he will gaze upon the light of the moon and the stars and the spangled heaven; and he will see the sky and the stars by night better than the sun or the light of the sun by day?"
+       ],
+       "cite": "The Den",
+       "short": "Mouth"
+      },
+      {
+       "type": "passage",
+       "place": "The mouth and the sun",
+       "paras": [
+        "Last of all he will be able to see the sun, and not mere reflections of him in the water, but he will see him in his own proper place, and not in another; and he will contemplate him as he is."
+       ],
+       "cite": "The Den",
+       "short": "Mouth"
+      },
+      {
+       "type": "passage",
+       "place": "The way back down",
+       "paras": [
+        "Imagine once more, I said, such an one coming suddenly out of the sun to be replaced in his old situation; would he not be certain to have his eyes full of darkness?"
+       ],
+       "cite": "The Return to the Den",
+       "short": "Down"
+      },
+      {
+       "type": "passage",
+       "place": "The way back down",
+       "paras": [
+        "Any one who has common sense will remember that the bewilderments of the eyes are of two kinds, and arise from two causes, either from coming out of the light or from going into the light, which is true of the mind’s eye, quite as much as of the bodily eye; and he who remembers this when he sees any one whose vision is perplexed and weak, will not be too ready to laugh; he will first ask whether that soul of man has come out of the brighter life, and is unable to see because unaccustomed to the dark, or having turned from darkness to the day is dazzled by excess of light."
+       ],
+       "cite": "The Return to the Den",
+       "short": "Down"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson1-what-is-happiness-for.html",
+   "title": "What Is Happiness For?",
+   "ftitle": "What Is",
+   "week": 7,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Fragment of an Athenian jar with two musicians, about 530–520 BCE (detail)",
+       "credit": "Fragment of an Athenian jar with two musicians, about 530–520 BCE (detail). Cleveland Museum of Art, CC0.",
+       "alt": "A piece of a painted Greek jar showing two musicians holding lyres",
+       "short": "Fragment of"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Claim, Reason or Example?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Claim"
+      },
+      {
+       "type": "sign",
+       "label": "Reason"
+      },
+      {
+       "type": "sign",
+       "label": "Example"
+      },
+      {
+       "type": "moment",
+       "text": "“Happiness is manifestly something final and self-sufficient”",
+       "short": "Happiness is",
+       "cite": "(Aristotle, Ethics, bk. 1)"
+      },
+      {
+       "type": "moment",
+       "text": "“this we choose always for its own sake”",
+       "short": "this we",
+       "cite": "(Aristotle, Ethics, bk. 1)"
+      },
+      {
+       "type": "moment",
+       "text": "“a harp-player and a good harp-player”",
+       "short": "a",
+       "cite": "(Aristotle, Ethics, bk. 1)"
+      },
+      {
+       "type": "moment",
+       "text": "“a working of the Soul in the way of Excellence”",
+       "short": "a working of",
+       "cite": "(Aristotle, Ethics, bk. 1)"
+      },
+      {
+       "type": "moment",
+       "text": "“that plainly is shared with him even by vegetables”",
+       "short": "that plainly",
+       "cite": "(Aristotle, Ethics, bk. 1)"
+      },
+      {
+       "type": "moment",
+       "text": "“carpenter and cobbler”",
+       "short": "carpenter",
+       "cite": "(Aristotle, Ethics, bk. 1)"
+      }
+     ],
+     "folder": "Claim Reas"
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson2-we-become-what-we-repeatedly-do.html",
+   "title": "We Become What We Repeatedly Do",
+   "ftitle": "We Become",
+   "week": 7,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Jar attributed to the Berlin Painter, about 490 BCE (detail): a singer with a kithara, a large lyre",
+       "credit": "Jar attributed to the Berlin Painter, about 490 BCE (detail): a singer with a kithara, a large lyre. The Metropolitan Museum of Art, public domain.",
+       "alt": "A singer painted on a Greek jar, holding a large stringed instrument",
+       "short": "Jar"
+      },
+      {
+       "type": "picture",
+       "img": "loom",
+       "label": "Terracotta lekythos attributed to the Amasis Painter",
+       "credit": "Terracotta lekythos attributed to the Amasis Painter. The Metropolitan Museum of Art, 31.11.10, public domain (detail).",
+       "alt": "Two women in long dresses standing at an upright loom with weighted threads, one raising a rod in her hand and the other holding a shuttle",
+       "short": "Two women in"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "First Have It, or First Do It?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "We have it, then we use it"
+      },
+      {
+       "type": "sign",
+       "label": "We get it by doing it"
+      },
+      {
+       "type": "moment",
+       "text": "Building",
+       "short": "Building"
+      },
+      {
+       "type": "moment",
+       "text": "Hearing",
+       "short": "Hearing"
+      },
+      {
+       "type": "moment",
+       "text": "Playing the harp",
+       "short": "Playing the"
+      },
+      {
+       "type": "moment",
+       "text": "Being just",
+       "short": "Being just"
+      },
+      {
+       "type": "moment",
+       "text": "Being brave",
+       "short": "Being brave"
+      }
+     ],
+     "folder": "First Have"
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "ftitle": "Writer's",
+   "week": 7,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Silver coin of Kolophon, the lyre side, about 389–350 BCE",
+       "credit": "Silver coin of Kolophon, the lyre side, about 389–350 BCE. Cleveland Museum of Art, CC0.",
+       "alt": "A silver Greek coin stamped with a lyre",
+       "short": "Silver coin"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "ulterior",
+       "pos": "adjective",
+       "text": "Lying beyond or outside the area of immediate interest.",
+       "short": "ulterior"
+      },
+      {
+       "type": "word",
+       "label": "artisan",
+       "pos": "noun",
+       "text": "A person skilled in making a product by hand.",
+       "short": "artisan"
+      },
+      {
+       "type": "word",
+       "label": "truism",
+       "pos": "noun",
+       "text": "A statement that is obviously true or that is often presented as true.",
+       "short": "truism"
+      },
+      {
+       "type": "word",
+       "label": "habituation",
+       "pos": "noun",
+       "text": "Accustoming by frequent repetition or long exposure.",
+       "short": "habituation"
+      },
+      {
+       "type": "word",
+       "label": "equidistant",
+       "pos": "adjective",
+       "text": "At an equal distance from two or more points.",
+       "short": "equidistant"
+      },
+      {
+       "type": "word",
+       "label": "athletic",
+       "pos": "adjective",
+       "text": "Of or befitting athletics or athletes.",
+       "short": "athletic"
+      },
+      {
+       "type": "word",
+       "label": "ludicrous",
+       "pos": "adjective",
+       "text": "So absurd or incongruous as to be laughable.",
+       "short": "ludicrous"
+      },
+      {
+       "type": "word",
+       "label": "conversant",
+       "pos": "adjective",
+       "text": "Familiar or knowledgeable, as by study or experience.",
+       "short": "conversant"
+      }
+     ],
+     "folder": "Words"
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson4-the-highest-activity.html",
+   "title": "The Highest Activity",
+   "ftitle": "Highest",
+   "week": 7,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Silver coin of Athens, the owl side, 449–407 BCE",
+       "credit": "Silver coin of Athens, the owl side, 449–407 BCE. Cleveland Museum of Art, CC0.",
+       "alt": "A silver coin of Athens stamped with an owl and an olive sprig",
+       "short": "Silver coin"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Four Reasons",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Highest"
+      },
+      {
+       "type": "sign",
+       "label": "Most continuous"
+      },
+      {
+       "type": "sign",
+       "label": "Most pleasant"
+      },
+      {
+       "type": "sign",
+       "label": "Most self-sufficient"
+      },
+      {
+       "type": "moment",
+       "text": "“the Excellence of the best Principle”",
+       "short": "the",
+       "cite": "(Aristotle, Ethics, bk. 10)"
+      },
+      {
+       "type": "moment",
+       "text": "“we are better able to contemplate than to do anything else whatever”",
+       "short": "we are",
+       "cite": "(Aristotle, Ethics, bk. 10)"
+      },
+      {
+       "type": "moment",
+       "text": "“admirable for purity and permanence”",
+       "short": "admirable",
+       "cite": "(Aristotle, Ethics, bk. 10)"
+      },
+      {
+       "type": "moment",
+       "text": "“can contemplate and speculate even when quite alone”",
+       "short": "can",
+       "cite": "(Aristotle, Ethics, bk. 10)"
+      },
+      {
+       "type": "moment",
+       "text": "“the subjects with which it is conversant”",
+       "short": "the subjects",
+       "cite": "(Aristotle, Ethics, bk. 10)"
+      },
+      {
+       "type": "moment",
+       "text": "“the just man needs people towards whom”",
+       "short": "the just man",
+       "cite": "(Aristotle, Ethics, bk. 10)"
+      }
+     ],
+     "folder": "Four Reaso"
+    },
+    {
+     "name": "The Covered Walk",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The lyre"
+      },
+      {
+       "type": "sign",
+       "label": "The wall being built"
+      },
+      {
+       "type": "sign",
+       "label": "The wrestling ground"
+      },
+      {
+       "type": "sign",
+       "label": "The running track"
+      },
+      {
+       "type": "sign",
+       "label": "The seat under the tree"
+      },
+      {
+       "type": "passage",
+       "place": "The lyre",
+       "paras": [
+        "and we say that the work of any given subject, and of that subject good of its kind, are the same in kind (as, for instance, of a harp-player and a good harp-player, and so on in every case, adding to the work eminence in the way of excellence; I mean, the work of a harp-player is to play the harp, and of a good harp-player to play it well"
+       ],
+       "cite": "Ethics, Book I: Happiness",
+       "short": "Lyre"
+      },
+      {
+       "type": "passage",
+       "place": "The wall being built",
+       "paras": [
+        "But the Virtues we get by first performing single acts of working, which, again, is the case of other things, as the arts for instance; for what we have to make when we have learned how, these we learn how to make by making: men come to be builders, for instance, by building; harp-players, by playing on the harp: exactly so, by doing just actions we come to be just; by doing the actions of self-mastery we come to be perfected in self-mastery; and by doing brave actions brave."
+       ],
+       "cite": "Ethics, Book II: Habit",
+       "short": "Builders"
+      },
+      {
+       "type": "passage",
+       "place": "The wrestling ground",
+       "paras": [
+        "But the mean relatively to ourselves must not be so found ; for it does not follow, supposing ten minæ is too large a quantity to eat and two too small, that the trainer will order his man six; because for the person who is to take it this also may be too much or too little: for Milo it would be too little, but for a man just commencing his athletic exercises too much"
+       ],
+       "cite": "Ethics, Book II: The Mean",
+       "short": "Wrestling"
+      },
+      {
+       "type": "passage",
+       "place": "The running track",
+       "paras": [
+        "similarly too of the exercises themselves, as running or wrestling."
+       ],
+       "cite": "Ethics, Book II: The Mean",
+       "short": "Running"
+      },
+      {
+       "type": "passage",
+       "place": "The running track",
+       "paras": [
+        "So then it seems every one possessed of skill avoids excess and defect, but seeks for and chooses the mean, not the absolute but the relative."
+       ],
+       "cite": "Ethics, Book II: The Mean",
+       "short": "Running"
+      },
+      {
+       "type": "passage",
+       "place": "The seat under the tree",
+       "paras": [
+        "And the Self-Sufficiency which people speak of will attach chiefly to the Contemplative Working: of course the actual necessaries of life are needed alike by the man of science, and the just man, and all the other characters; but, supposing all sufficiently supplied with these, the just man needs people towards whom, and in concert with whom, to practise his justice; and in like manner the man of perfected self-mastery, and the brave man, and so on of the rest; whereas the man of science can contemplate and speculate even when quite alone, and the more entirely he deserves the appellation the more able is he to do so: it may be he can do better for having fellow-workers but still he is certainly most Self-Sufficient."
+       ],
+       "cite": "Ethics, Book X: Contemplation",
+       "short": "Seat"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson1-seven-answers.html",
+   "title": "Seven Answers",
+   "ftitle": "Seven",
+   "week": 8,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Writing box with phoenix in paulownia, Japan, late 1500s",
+       "credit": "Writing box with phoenix in paulownia, Japan, late 1500s. Cleveland Museum of Art, CC0.",
+       "alt": "A lacquer writing box decorated with a phoenix in a paulownia tree",
+       "short": "Writing box"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "The Hall of Seven",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The chariot wheel"
+      },
+      {
+       "type": "sign",
+       "label": "The staff and the cup"
+      },
+      {
+       "type": "sign",
+       "label": "The bamboo slips"
+      },
+      {
+       "type": "sign",
+       "label": "The carved elephant"
+      },
+      {
+       "type": "sign",
+       "label": "The fig and the olive"
+      },
+      {
+       "type": "sign",
+       "label": "The fire and the stone"
+      },
+      {
+       "type": "sign",
+       "label": "The lyre"
+      },
+      {
+       "type": "sign",
+       "label": "The middle of the hall"
+      },
+      {
+       "type": "passage",
+       "place": "The chariot wheel",
+       "paras": [
+        "Unto pure devotion\nDevote thyself: with perfect meditation\nComes perfect act, and the right-hearted rise--\nMore certainly because they seek no gain"
+       ],
+       "cite": "Bhagavad-Gita, Chapter II: Second Part",
+       "short": "Wheel"
+      },
+      {
+       "type": "passage",
+       "place": "The staff and the cup",
+       "paras": [
+        "23:4 Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me."
+       ],
+       "cite": "Psalm 23",
+       "short": "Staff"
+      },
+      {
+       "type": "passage",
+       "place": "The staff and the cup",
+       "paras": [
+        "23:5 Thou preparest a table before me in the presence of mine enemies: thou anointest my head with oil; my cup runneth over."
+       ],
+       "cite": "Psalm 23",
+       "short": "Staff"
+      },
+      {
+       "type": "passage",
+       "place": "The bamboo slips",
+       "paras": [
+        "Tzŭ Kung asked, saying: Is there any one maxim which ought to be acted upon throughout one's whole life?--The Master replied: Surely the maxim of charity is such:--Do not unto others what you would not they should do unto you."
+       ],
+       "cite": "Sayings from the Analects: Third Reading",
+       "short": "Slips"
+      },
+      {
+       "type": "passage",
+       "place": "The bamboo slips",
+       "paras": [
+        "Virtue cannot live in solitude: neighbours are sure to grow up around it."
+       ],
+       "cite": "Sayings from the Analects: Third Reading",
+       "short": "Slips"
+      },
+      {
+       "type": "passage",
+       "place": "The carved elephant",
+       "paras": [
+        "When the elephant was well, he thought: “I owe my life to these carpenters; now I ought to do something for them.” From that time on he helped the carpenters remove trees, rolled them over and held them for the carpenters while they were fashioning them, brought them their tools, and held the measuring-cord, taking it by the end and wrapping his trunk about it."
+       ],
+       "cite": "The Grateful Elephant",
+       "short": "Elephant"
+      },
+      {
+       "type": "passage",
+       "place": "The fig and the olive",
+       "paras": [
+        "That of goodliest fabric we created man,"
+       ],
+       "cite": "Sura 95: The Fig",
+       "short": "Fig"
+      },
+      {
+       "type": "passage",
+       "place": "The fig and the olive",
+       "paras": [
+        "Then brought him down to be the lowest of the low;-"
+       ],
+       "cite": "Sura 95: The Fig",
+       "short": "Fig"
+      },
+      {
+       "type": "passage",
+       "place": "The fig and the olive",
+       "paras": [
+        "Save who believe and do the things that are right, for theirs shall be a reward that faileth not."
+       ],
+       "cite": "Sura 95: The Fig",
+       "short": "Fig"
+      },
+      {
+       "type": "passage",
+       "place": "The fire and the stone",
+       "paras": [
+        "justice in her own nature has been shown to be best for the soul in her own nature. Let a man do what is just, whether he have the ring of Gyges or not, and even if in addition to the ring of Gyges he put on the helmet of Hades."
+       ],
+       "cite": "Socrates Answers",
+       "short": "Fire"
+      },
+      {
+       "type": "passage",
+       "place": "The lyre",
+       "paras": [
+        "But the Virtues we get by first performing single acts of working, which, again, is the case of other things, as the arts for instance; for what we have to make when we have learned how, these we learn how to make by making: men come to be builders, for instance, by building; harp-players, by playing on the harp: exactly so, by doing just actions we come to be just; by doing the actions of self-mastery we come to be perfected in self-mastery; and by doing brave actions brave."
+       ],
+       "cite": "Ethics, Book II: Habit",
+       "short": "Lyre"
+      },
+      {
+       "type": "passage",
+       "place": "The middle of the hall",
+       "paras": [
+        "23:1 The LORD is my shepherd; I shall not want."
+       ],
+       "cite": "Psalm 23 and Ethics, Book II: Habit",
+       "short": "Center"
+      },
+      {
+       "type": "passage",
+       "place": "The middle of the hall",
+       "paras": [
+        "exactly so, by doing just actions we come to be just;"
+       ],
+       "cite": "Psalm 23 and Ethics, Book II: Habit",
+       "short": "Center"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson2-from-notes-to-thesis.html",
+   "title": "From Notes to Thesis",
+   "ftitle": "From Notes",
+   "week": 8,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Lid of a pen and ink box, Isfahan, Iran, 1667–98",
+       "credit": "Lid of a pen and ink box, Isfahan, Iran, 1667–98. Cleveland Museum of Art, CC0.",
+       "alt": "A long lacquered pen box painted with a landscape",
+       "short": "Lid of a"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Sort Six Theses",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Arguable"
+      },
+      {
+       "type": "sign",
+       "label": "Reports or announces"
+      },
+      {
+       "type": "sign",
+       "label": "Too wide to test"
+      },
+      {
+       "type": "moment",
+       "text": "People have had different ideas about how to answer a wrong.",
+       "short": "People have"
+      },
+      {
+       "type": "moment",
+       "text": "This essay will discuss forgiveness, anger and punishment.",
+       "short": "This essay"
+      },
+      {
+       "type": "moment",
+       "text": "The right way to answer a wrong is to do what is good.",
+       "short": "The right"
+      },
+      {
+       "type": "moment",
+       "text": "Answering a wrong is about balance in all the important things.",
+       "short": "Answering a"
+      },
+      {
+       "type": "moment",
+       "text": "A wronged person ought to name the wrong aloud before forgiving it, even when silence would keep the peace.",
+       "short": "A wronged"
+      },
+      {
+       "type": "moment",
+       "text": "A wrong done in sudden anger deserves a gentler answer than a wrong planned in advance.",
+       "short": "A wrong done"
+      }
+     ],
+     "folder": "Sort Six T"
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson3-structure-and-evidence.html",
+   "title": "Structure and Evidence",
+   "ftitle": "Structure",
+   "week": 8,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Writing box with pine, camellia, and bamboo, Japan, 1400s",
+       "credit": "Writing box with pine, camellia, and bamboo, Japan, 1400s. Cleveland Museum of Art, CC0.",
+       "alt": "A black and gold lacquer writing box decorated with a pine tree",
+       "short": "Writing box"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    },
+    {
+     "name": "Dropped In or Built In?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Signal phrase"
+      },
+      {
+       "type": "sign",
+       "label": "Quotation"
+      },
+      {
+       "type": "sign",
+       "label": "Citation"
+      },
+      {
+       "type": "sign",
+       "label": "Explanation"
+      },
+      {
+       "type": "moment",
+       "text": "The Analects advises looking past the act:",
+       "short": "The Analects"
+      },
+      {
+       "type": "moment",
+       "text": "“scrutinise his motives”",
+       "short": "scrutinise",
+       "cite": "(Confucius, Analects)"
+      },
+      {
+       "type": "moment",
+       "text": "(Confucius, Analects).",
+       "short": "Confucius"
+      },
+      {
+       "type": "moment",
+       "text": "A friend who forgot a promise and one who broke it on purpose have not done the same thing, so one reply will not fit both.",
+       "short": "A friend who"
+      }
+     ],
+     "folder": "Dropped In"
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson4-revise-and-submit.html",
+   "title": "Revise and Submit",
+   "ftitle": "Revise",
+   "week": 8,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Inkstone in the form of a koto, Japan, 1600s",
+       "credit": "Inkstone in the form of a koto, Japan, 1600s. Cleveland Museum of Art, CC0.",
+       "alt": "A ceramic inkstone shaped like a koto, a stringed instrument",
+       "short": "Inkstone in"
+      }
+     ],
+     "verify": [],
+     "folder": "Pictures"
+    }
+   ]
+  }
+ ]
+}
